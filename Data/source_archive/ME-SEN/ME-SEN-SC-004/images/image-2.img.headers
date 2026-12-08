@@ -1,0 +1,24 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:37 GMT
+content-type: image/png
+server: cloudflare
+cache-control: max-age=0, must-revalidate, no-cache, no-store, private
+x-content-type-options: nosniff
+accept-ranges: bytes
+turbolinks-location: https://politicalemails.org/messages/2401268/share-image?v=gd-split-1-2843ef017b7875bb44d1
+x-ratelimit-limit: 60
+x-ratelimit-remaining: 59
+pragma: no-cache
+expires: 0
+surrogate-control: no-store
+cdn-cache-control: no-store
+set-cookie: XSRF-TOKEN=eyJpdiI6IjRpMEhqQlV4and0aGlGZW5CcFI2RVE9PSIsInZhbHVlIjoiU1dpakwwOW5YOFF1TnQvNHRQMldXNUd4WDNBQ0E5MHlPZkFkR3RBQ3ZhWEFYbDRqM2h2bFhHWjlDbndyMDdPYjVMWGhJK09HWDRsY1dpeVJIUEg4bVRlak96N0NHbDBySmg1VktzYXBiaUdtb0pNOTcrOXdVOVhyZzBDOTliZEMiLCJtYWMiOiIxMzk4MzcyYjIyNzAwZjllMDE5NDllOGNkYTZiMWY4ODllMGIxMjVjMmZjYmIzMjdmMDQ0NDQyMzE2NDk3NWM5IiwidGFnIjoiIn0%3D; expires=Tue, 01 Dec 2026 00:28:37 GMT; Max-Age=7200; path=/; secure; samesite=none
+set-cookie: archive_of_political_emails_session=eyJpdiI6ImlGVktTNlZqN1VPcDc4cEZXRlBVSlE9PSIsInZhbHVlIjoiUjVoeTVER1FUdFVLVnhKMEhzWFpaV0FWL0lib2didDEzVG5HZXZJV0RYSm5JeXQ5S3RJODY4R1FrMGRXOGdKWThkazhocEdHcW5zRGo1eEt1UHQ1K2QyU3NYWUswaVZqR05OaWMvd0QzT2FBd0habjBSZTIzTVFNTlRETXdMVTMiLCJtYWMiOiIwNTI5MTNkN2NjNTc0NmVkMzA3ZmI2MTUxNmE1NTlmZmQxOTczNGY1Y2IzZjExODFhZTFkM2JmMTU5OWY0OTM0IiwidGFnIjoiIn0%3D; expires=Tue, 01 Dec 2026 00:28:37 GMT; Max-Age=7200; path=/; secure; httponly; samesite=none
+vary: X-Forwarded-Proto
+last-modified: Mon, 30 Nov 2026 22:28:37 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: BYPASS
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sOA0F%2Fp9I0SNFK81bWpom3WKLE40DP3OKcn%2BgZ%2B%2Bf34FOgiI0PxdLu0z%2FRbJ3YbZs9o00fKVKLnW1Ii2KgAW6NUCZto4bGYuvBqDSY32a37s33mXHfGgw7FXTu9I75FXZUd5aMW1"}]}
+cf-ray: a62d49368ccee4ec-LAX
+alt-svc: h3=":443"; ma=86400
+

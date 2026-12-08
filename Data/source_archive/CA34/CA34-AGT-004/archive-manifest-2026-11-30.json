@@ -1,0 +1,64 @@
+{
+  "id": "CA34-AGT-004",
+  "race": "CA34",
+  "sheet": "Collection",
+  "url": "https://www.instagram.com/angela4congress/reel/De5PDOMBRq8/",
+  "legacy": [
+    "Data/source_archive/CA34/search-2026-11-04/CA34-AGT-004.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/865583862_18646333015031091_3503177261582070701_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=15ART-NAgGIQ7kNvwH7vMni&_nc_oc=Ado9tzk_glMMCNaYGKzwH0KF6KrrlziqGWn9SRGGlgcxObMhnrhpEjQ7b0CMGFK8BnM&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=1XAScJEYsTt08D6q7wxjUQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXcUzR1143VmRXbiZkPZzFh5ASzfohYH44SP0ievxDx5Q&oe=6B13DB0F",
+      "http_status": "200",
+      "final_url": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/865583862_18646333015031091_3503177261582070701_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=15ART-NAgGIQ7kNvwH7vMni&_nc_oc=Ado9tzk_glMMCNaYGKzwH0KF6KrrlziqGWn9SRGGlgcxObMhnrhpEjQ7b0CMGFK8BnM&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=1XAScJEYsTt08D6q7wxjUQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXcUzR1143VmRXbiZkPZzFh5ASzfohYH44SP0ievxDx5Q&oe=6B13DB0F",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-AGT-004/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "c1a3813f243f3ca0a00fb4a3e01dc3807a28a19fd6e0cd6254013e15bd049370"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/CA34/search-2026-11-04/CA34-AGT-004.txt",
+      "sha256": "5f6061099de6ec97d89fbe715dfb479deafc614298ac20f7f0c0ab84b72b531f"
+    }
+  ],
+  "limitations": [
+    "Social HTML/metadata may omit carousel slides, comments, or full caption. No image OCR or video transcription performed."
+  ],
+  "response": {
+    "url": "https://www.instagram.com/angela4congress/reel/De5PDOMBRq8/",
+    "http_status": "200",
+    "final_url": "https://www.instagram.com/angela4congress/reel/De5PDOMBRq8/",
+    "content_type": "text/html; charset=\"utf-8\"",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/CA34/CA34-AGT-004/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "b6d6d6f90855165117fd49041dd1300648b1b5d22d030c2a78b74a2ddd2ca7a5",
+  "page_title": "Instagram Instagram Down chevron icon",
+  "status": "social page captured; post completeness TODO",
+  "metadata": {
+    "og:type": "article",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@instagram",
+    "twitter:maxage": "86400",
+    "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/865583862_18646333015031091_3503177261582070701_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=15ART-NAgGIQ7kNvwH7vMni&_nc_oc=Ado9tzk_glMMCNaYGKzwH0KF6KrrlziqGWn9SRGGlgcxObMhnrhpEjQ7b0CMGFK8BnM&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=1XAScJEYsTt08D6q7wxjUQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXcUzR1143VmRXbiZkPZzFh5ASzfohYH44SP0ievxDx5Q&oe=6B13DB0F",
+    "twitter:title": "Angela Gonzales-Torres (@angela4congress) • Instagram reel",
+    "description": "1,238 likes, 35 comments - angela4congress on October 24, 2026: \"I’m running to make LA more affordable for everyone by taxing billionaires, getting big money out of politics, and putting people over endless wars.\". ",
+    "og:site_name": "Instagram",
+    "og:title": "Angela Gonzales-Torres on Instagram: \"I’m running to make LA more affordable for everyone by taxing billionaires, getting big money out of politics, and putting people over endless wars.\"",
+    "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/865583862_18646333015031091_3503177261582070701_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=15ART-NAgGIQ7kNvwH7vMni&_nc_oc=Ado9tzk_glMMCNaYGKzwH0KF6KrrlziqGWn9SRGGlgcxObMhnrhpEjQ7b0CMGFK8BnM&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=1XAScJEYsTt08D6q7wxjUQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXcUzR1143VmRXbiZkPZzFh5ASzfohYH44SP0ievxDx5Q&oe=6B13DB0F",
+    "og:url": "https://www.instagram.com/angela4congress/reel/De5PDOMBRq8/",
+    "og:description": "1,238 likes, 35 comments - angela4congress on October 24, 2026: \"I’m running to make LA more affordable for everyone by taxing billionaires, getting big money out of politics, and putting people over endless wars.\". "
+  },
+  "transcript_path": "Data/transcripts/CA34-AGT-004-page-text-2026-11-30.txt",
+  "transcript_sha256": "11e4fa9e74ef70486c35f13b134da7b4a6e7bf36fbc623ec33f87aafd5ba8557",
+  "reading_path": "Data/source_archive/CA34/CA34-AGT-004/offline-reading-2026-11-30.html"
+}

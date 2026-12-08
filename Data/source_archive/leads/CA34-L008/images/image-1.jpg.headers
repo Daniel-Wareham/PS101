@@ -1,0 +1,22 @@
+HTTP/2 200 
+x-everstore-unified-metadata: 1
+x-everstore-metadata-provenance: unified_born
+last-modified: Tue, 27 Oct 2026 15:38:58 GMT
+x-additional-error-detail: 
+content-type: image/jpeg
+content-length: 29977
+content-digest: adler32=2749519507
+x-crypto-project: 0
+cross-origin-resource-policy: cross-origin
+timing-allow-origin: *
+access-control-allow-origin: *
+cache-control: max-age=1209600, no-transform
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:46 GMT
+x-fb-edge-debug: VctqUJFB0zr2xHQ-Iw9q_oZCw_Owpyr7qoOggPxDCC52MQfv7XBQgXIYQQeXeZu5cmo62m6QDTO5Uff_kAZ31Z0vfzVCK4ZSJAsRGIx90D1WhbcghwXmkYnN-BvNNjNP
+x-fb-connection-quality: EXCELLENT; q=0.9, rtt=6, rtx=0, c=15, mss=1380, tbw=3331, tp=-1, tpl=-1, uplat=63, ullat=0
+alt-svc: h3=":443"; ma=86400
+no-vary-search: key-order, params=("_nc_gid" "oh" "oe" "_nc_oc" "_nc_ohc" "_nc_cat" "_nc_ht" "_nc_cb" "_nc_enc")
+x-fb-ptm-uuid: 8AA58D42C79849BA9F3808FF20F541CF
+x-robots-tag: noarchive, noindex
+

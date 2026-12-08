@@ -1,0 +1,44 @@
+{
+  "id": "L001",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://www.reddit.com/r/YAPms/comments/1w6knip/elons_super_pac_is_door_knocking_in_maine_with/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/reddit-L001-user-supplied.png",
+      "sha256": "4f8ddd66ef1d586d59a0bff0c7ca1103cba7c994119ceb650f319f4f99f6e7c2"
+    },
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/reddit-L001-america-pac-door-hanger.png",
+      "sha256": "b6d7f06066956dd4a94045d02640679966b0bb4a70569cd78401655e22795a74"
+    },
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/reddit-L001-notes.txt",
+      "sha256": "3da1603733122d3884c2b78a6fc36a3922c04add1d4152a98b3b26197713b6ef"
+    }
+  ],
+  "limitations": [
+    "Social HTML/metadata may omit carousel slides, comments, or full caption. No image OCR or video transcription performed."
+  ],
+  "response": {
+    "url": "https://www.reddit.com/r/YAPms/comments/1w6knip/elons_super_pac_is_door_knocking_in_maine_with/",
+    "http_status": "200",
+    "final_url": "https://www.reddit.com/r/YAPms/comments/1w6knip/elons_super_pac_is_door_knocking_in_maine_with/",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/L001/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "04b312e1cf5fae8604bb10cd6f7ceb289c70ac147d2618886e24759613d038c2",
+  "page_title": "Reddit",
+  "status": "social page captured; post completeness TODO",
+  "metadata": {},
+  "transcript_path": "Data/transcripts/L001-page-text-2026-11-30.txt",
+  "transcript_sha256": "6c7b9c198857aa067752b702c993a1223c29319495cd815f9ebfe0e9ba73bb4d",
+  "reading_path": "Data/source_archive/leads/L001/offline-reading-2026-11-30.html"
+}

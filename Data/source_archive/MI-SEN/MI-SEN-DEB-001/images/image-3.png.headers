@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Content-Type: image/png
+Content-Length: 266737
+Connection: keep-alive
+Server: AmazonS3
+Date: Mon, 30 Nov 2026 22:28:38 GMT
+Last-Modified: Wed, 11 Nov 2026 15:14:51 GMT
+ETag: "d7853f85d0e0ef1c8babfd4aedd1baa5"
+x-amz-server-side-encryption: AES256
+Cache-Control: public, max-age=31536000
+Accept-Ranges: bytes
+X-Cache: Miss from cloudfront
+Via: 1.1 06d59977fe0d9b197a714e6cf88d11ca.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: LAX53-P5
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: sXLqVlX4UMh48vVl1vfKgV-wHF7vgzv_AhdIpxcGCPOqxOfVOND1sQ==
+

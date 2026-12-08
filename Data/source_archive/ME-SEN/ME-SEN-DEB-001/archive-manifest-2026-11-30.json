@@ -1,0 +1,95 @@
+{
+  "id": "ME-SEN-DEB-001",
+  "race": "ME-SEN",
+  "sheet": "Collection",
+  "url": "https://www.youtube.com/watch?v=c7UM5-_GCx8",
+  "legacy": [
+    "Data/source_archive/ME-SEN/broader-search",
+    "Data/source_archive/ME-SEN/broader-search/debate-oct6-secondary.html"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://i.ytimg.com/vi/c7UM5-_GCx8/maxresdefault.jpg",
+      "http_status": "200",
+      "final_url": "https://i.ytimg.com/vi/c7UM5-_GCx8/maxresdefault.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-001/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "d8797443e7e1feb3097b51ebb22cf4ac8643edb05a45b9587c8bc2427c489a56"
+    }
+  ],
+  "media_links": [
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=en",
+    "https://www.youtube.com/about/",
+    "https://www.youtube.com/about/press/",
+    "https://www.youtube.com/about/copyright/",
+    "https://www.youtube.com/creators/",
+    "https://www.youtube.com/ads/",
+    "https://developers.google.com/youtube",
+    "https://www.youtube.com/about/policies/",
+    "https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26utm_medium%3DLeftNav%26utm_campaign%3Dytgen",
+    "https://tv.youtube.com/learn/nflsundayticket"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/debate-oct6-secondary.html",
+      "sha256": "ac427c8b8c693f390763975186d45414872e0457e50b0992fa2cbf5aa7b85489"
+    }
+  ],
+  "limitations": [
+    "Watch page saved where accessible; video recording not downloaded. Existing captions, if linked below, are retained separately.",
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.youtube.com/watch?v=c7UM5-_GCx8",
+    "http_status": "200",
+    "final_url": "https://www.youtube.com/watch?v=c7UM5-_GCx8",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-001/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "adaf2cbe38564ddf28c6d1e467ae1b17078063c79f77bb653f64403bc36fb38f",
+  "page_title": "Sen. Collins, Troy Jackson face off in CBS13/FOX23 U.S. Senate debate - YouTube",
+  "status": "video landing page only",
+  "metadata": {
+    "description": "WATCH LIVE: Senator Susan Collins and Troy Jackson face off in the CBS13/FOX23 U.S. Senate debate.STORY: https://bit.ly/4rV6iTk",
+    "og:site_name": "YouTube",
+    "og:url": "https://www.youtube.com/watch?v=c7UM5-_GCx8",
+    "og:title": "Sen. Collins, Troy Jackson face off in CBS13/FOX23 U.S. Senate debate",
+    "og:image": "https://i.ytimg.com/vi/c7UM5-_GCx8/maxresdefault.jpg",
+    "og:image:width": "1280",
+    "og:image:height": "720",
+    "og:description": "WATCH LIVE: Senator Susan Collins and Troy Jackson face off in the CBS13/FOX23 U.S. Senate debate.STORY: https://bit.ly/4rV6iTk",
+    "og:type": "video.other",
+    "og:video:url": "https://www.youtube.com/embed/c7UM5-_GCx8",
+    "og:video:secure_url": "https://www.youtube.com/embed/c7UM5-_GCx8",
+    "og:video:type": "text/html",
+    "og:video:width": "1280",
+    "og:video:height": "720",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@youtube",
+    "twitter:url": "https://www.youtube.com/watch?v=c7UM5-_GCx8",
+    "twitter:title": "Sen. Collins, Troy Jackson face off in CBS13/FOX23 U.S. Senate debate",
+    "twitter:description": "WATCH LIVE: Senator Susan Collins and Troy Jackson face off in the CBS13/FOX23 U.S. Senate debate.STORY: https://bit.ly/4rV6iTk",
+    "twitter:image": "https://i.ytimg.com/vi/c7UM5-_GCx8/maxresdefault.jpg",
+    "twitter:app:name:iphone": "YouTube",
+    "twitter:app:id:iphone": "544007664",
+    "twitter:app:name:ipad": "YouTube",
+    "twitter:app:id:ipad": "544007664",
+    "twitter:app:url:iphone": "vnd.youtube://www.youtube.com/watch?v=c7UM5-_GCx8&feature=applinks",
+    "twitter:app:url:ipad": "vnd.youtube://www.youtube.com/watch?v=c7UM5-_GCx8&feature=applinks",
+    "twitter:app:name:googleplay": "YouTube",
+    "twitter:app:id:googleplay": "com.google.android.youtube",
+    "twitter:app:url:googleplay": "https://www.youtube.com/watch?v=c7UM5-_GCx8",
+    "twitter:player": "https://www.youtube.com/embed/c7UM5-_GCx8",
+    "twitter:player:width": "1280",
+    "twitter:player:height": "720"
+  },
+  "reading_path": "Data/source_archive/ME-SEN/ME-SEN-DEB-001/offline-reading-2026-11-30.html"
+}

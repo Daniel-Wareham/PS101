@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: image/avif
+content-length: 4097
+date: Thu, 26 Nov 2026 08:14:30 GMT
+content-disposition: inline; filename=ReSXiaU-white-logo-41-xYfzfok.avif; filename*=UTF-8''ReSXiaU-white-logo-41-xYfzfok.avif
+cache-control: max-age=31536000
+x-cache: Hit from cloudfront
+via: 1.1 578e1bb411cedd3c861b73138bf43418.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+x-amz-cf-id: SE5UBsyBIwai49EeUuShzsFuGPtVSIqZKcFzdxpzNaYgQuJRQVBehA==
+age: 396847
+

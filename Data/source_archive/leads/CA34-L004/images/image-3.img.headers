@@ -1,0 +1,40 @@
+HTTP/2 302 
+cache-control: no-cache, max-age=21600, public
+content-language: en-US
+content-type: text/html; charset=utf-8
+location: /v3/surl/aHR0cHM6Ly9pbWFnZS5zaW1wbGVjYXN0Y2RuLmNvbS9pbWFnZXMvYTFhODdiNjctMjg2NS00MjM0LWEwODctYjM0MmFhMzBjMzU4L2FlNDJkNTFiLWRmOTktNGIxOS1iYjNmLTA5ZjI1NTk4YmNkZC8zMDAweDMwMDAvY3JpbWVqdW5raWUtbG9nby1yZWdpc3RlcmVkLmpwZz9haWQ9cnNzX2ZlZWQ=?ops=fit%28480%2C480%29&sn=eGtleWJhc2UyMDIxMTExMDoNQu7KMwkVFdB4LtP78Fhsbw8SN9H-bDI15eJsjvM94A%3D%3D&surrogate=1cOXl179JY-syhxYSCX6Q0eiIcGoV7te-ks9KjlRNxatJ_Z4OUVrWi7CeI_fY3CKNiS_1VygI19BgmtoR2ZBLYY1F3Hua3WKAiuNt4GcxfRtIp0Q86HYE4wnEFjsRC5IfSwqPOO1_AlH8peUUMIhecLksEDWHrbHe-0WuzaH5X4oX3Q067nkfTAAeTXvZCdNI5fMCranuBXMgdHB98mK_xbMHf6S9hGsFu8f1nfBnumO8Y40w4K5hGo3NKOAOzYiChJIPJ51da8klktADNnVQwL-NA2cBvfs0MujzWkqz81YufK-ti4jzgflqfDBG2W9gl2eHRYonZNZAio2NBatGqhVw57qsAKg4h6lOsUk0nKMpi9-m_FjiLclIkJLmkD5mpN39cXq2Y3-rmV8lNmwIFKtfWEe
+x-dest: http://mediaserver-20261114153211449:8000
+x-ihm-mediaserver: Ahshaj4o
+x-request-id: cortex-proxyd-fastly-7bbb6b7477-9sfcj/7OMloQqWnT-2223446
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:46 GMT
+x-served-by: cache-iad-kiad7000171-IAD, cache-bur-kbur8200053-BUR
+x-cache: HIT, HIT
+x-cache-hits: 4651, 51
+x-timer: S1796077726.214533,VS0,VE0
+x-age: 539485
+vary: Origin
+content-length: 786
+
+HTTP/2 200 
+cache-control: no-cache, max-age=21600, public
+content-language: en-US
+content-type: image/jpeg
+etag: "jpeg"
+last-modified: Wed, 25 Nov 2026 00:44:57 GMT
+x-dest: http://mediaserver-20261114153211449:8000
+x-ihm-mediaserver: Ahshaj4o
+x-img-engine: vips
+x-request-id: cortex-proxyd-fastly-7bbb6b7477-cfwvm/MAakXgsNDI-481914
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:46 GMT
+x-served-by: cache-iad-kcgs7270052-IAD, cache-bur-kbur8200053-BUR
+x-cache: HIT, HIT
+x-cache-hits: 244, 0
+x-timer: S1796077726.225913,VS0,VE1
+x-age: 487019
+vary: X-WEBP, Origin
+content-length: 21378
+

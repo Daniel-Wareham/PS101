@@ -1,0 +1,26 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:29:20 GMT
+content-type: image/png
+content-length: 41647
+cf-ray: a62d4a5039f80928-LAX
+cf-cache-status: HIT
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 868414
+cache-control: public, max-age=31536000
+etag: "645910a8-a2af"
+expires: Thu, 31 Dec 2037 23:55:55 GMT
+last-modified: Mon, 08 May 2023 15:09:28 GMT
+server: cloudflare
+ki-cf-cache-status: HIT
+x-content-type-options: nosniff
+x-edge-location-klb: 1
+ki-cache-tag: 9ce212d8-2382-448b-9fa7-3a2f47d83e8b,0752dd600464c6da2bcb6f9a7eba12282a2d9f9c7f8a57f378c722805bd45519
+ki-cache-type: CDN
+ki-edge: v=28.6.2;mv=99.9.9
+ki-origin: o1i
+set-cookie: __cf_bm=.07nsh1jhFZtkfu6P3A4QNCflkAfuphKJhzQampMlgU-1796077760.0394068-1.0.1.1-9wPPzgaNT63l2KoFg077fb7KHccvNXVSUedEXsnSAorJytLqW8_NhCKQwLi1yBWmqpZCjrpl5LPQ4uA3UkTn8y0oOpn0TcDgtTN4OM9oNguUa9WDYE8U9wBxNcf0lBFk; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=afpaction.com; Expires=Mon, 30 Nov 2026 22:59:20 GMT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=K0wkJCsAp1GsT%2FS%2F4WVK%2FYGmd9c75rxQ7Gy3dpcOkhGnvcoY5RvmUAHWw%2F%2BIMG2FgzEgPb%2FPW0qZkh599c%2BcYEafUDvwh95a%2FV%2FtM%2BF2Pn3VrDG2WXHvE%2FQbJ4DMtvk%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+alt-svc: h3=":443"; ma=86400
+

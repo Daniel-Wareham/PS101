@@ -1,0 +1,41 @@
+{
+  "id": "MI-SEN-AE-002",
+  "race": "MI-SEN",
+  "sheet": "Collection",
+  "url": "https://abdulforsenate.com/2026/09/new-ad-staccato-a-clear-coughtrast-in-michigans-senate-race/",
+  "legacy": [
+    "Data/source_archive/MI-SEN/initial-search/MI-SEN-AE-002.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/MI-SEN/initial-search/MI-SEN-AE-002.txt",
+      "sha256": "371b8078a275aff7340403e5b27b5cf06ac7b0cac399512b4d56bd925cd4278c"
+    }
+  ],
+  "limitations": [
+    "Response is unavailable/access challenge; raw response is diagnostic, not the source content.",
+    "Alternate reader text recovered; original layout/images unavailable. Reader crawl date may predate recovery date."
+  ],
+  "response": {
+    "url": "https://abdulforsenate.com/2026/09/new-ad-staccato-a-clear-coughtrast-in-michigans-senate-race/",
+    "http_status": "403",
+    "final_url": "https://abdulforsenate.com/2026/09/new-ad-staccato-a-clear-coughtrast-in-michigans-senate-race/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/MI-SEN/MI-SEN-AE-002/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "aa79ecedb8e2c1627f90efe2e8ed7cc89ad49bbee2ac30d5ed18341772821502",
+  "page_title": "Just a moment...",
+  "status": "text recovered; original HTML blocked",
+  "metadata": {},
+  "transcript_path": "Data/transcripts/MI-SEN-AE-002-recovered-page-text-2026-11-30.txt",
+  "transcript_sha256": "9ce6f8c61aebd696e81ef53247e92615c6184e74fca467a444cf2263ebd3c184",
+  "recovered_text_path": "Data/source_archive/MI-SEN/MI-SEN-AE-002/web-extraction-2026-11-30.txt",
+  "recovered_text_sha256": "b1b741ded71106cbc58c5341abe72a4111c58f07a48b4f47bad8e02279e0e67c",
+  "reading_path": "Data/source_archive/MI-SEN/MI-SEN-AE-002/offline-reading-2026-11-30.html"
+}

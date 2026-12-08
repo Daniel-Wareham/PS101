@@ -1,0 +1,167 @@
+[
+  {
+    "sheet": "Collection",
+    "cell": "V23",
+    "value": "included"
+  },
+  {
+    "sheet": "Collection",
+    "cell": "V25",
+    "value": "excluded"
+  },
+  {
+    "sheet": "Collection",
+    "cell": "Y23",
+    "value": "Targeted label search; not representative frequency sample Researcher decision 2026-12-01: Include MI-SEN-MR-002."
+  },
+  {
+    "sheet": "Collection",
+    "cell": "Y25",
+    "value": "Targeted label search; not representative frequency sample Researcher decision 2026-12-01: Excluded. Researcher limits review to Mike Rogers’s own remarks, which do not mention socialism. Other speakers’ label occurrences and earlier whole-release coding are retained as history and excluded from analysis."
+  },
+  {
+    "sheet": "Coding",
+    "cell": "J44",
+    "value": 0
+  },
+  {
+    "sheet": "Coding",
+    "cell": "K44",
+    "value": 1
+  },
+  {
+    "sheet": "Coding",
+    "cell": "P44",
+    "value": "Rogers attributes first phrase to unnamed supporters; second is his own characterization of El-Sayed rhetoric. Negative treatment clear in both. Inflation, fuel and utility prices supply affordability. Full linked interview not reviewed; no absent theme codes. Do not treat quoted supporters as independently authenticated. v0.4 scale migration: previous substantive 1 becomes 2; prior notes may refer to old numeric codes. Existing 0/TODO retained provisionally; review for passing mentions (1). Researcher decision 2026-12-01: Redistribution=0. Government_control=1 because Rogers mentions Republicans reducing regulation to help bring down gas prices. These values apply to the reviewed campaign-published text. Other codes and unresolved linked-video review are unchanged."
+  },
+  {
+    "sheet": "Coding",
+    "cell": "P45",
+    "value": "Rebeck rejects label for herself, not an El-Sayed self-description or Rogers quote. Negative distancing in contrast with nominee; implied opponent target remains TODO. Whitsett opposes public healthcare provision/control; this still codes theme presence. Lopatin depicts nominee as dangerous/unfit. Candidate and surrogate views remain distinct; claims not independently verified. Full press-conference video unreviewed. v0.4 scale migration: previous substantive 1 becomes 2; prior notes may refer to old numeric codes. Existing 0/TODO retained provisionally; review for passing mentions (1). Researcher decision 2026-12-01: Excluded. Researcher limits review to Mike Rogers’s own remarks, which do not mention socialism. Other speakers’ label occurrences and earlier whole-release coding are retained as history and excluded from analysis."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C27",
+    "value": "excluded"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D27",
+    "value": "Excluded. Researcher limits review to Mike Rogers’s own remarks, which do not mention socialism. Other speakers’ label occurrences and earlier whole-release coding are retained as history and excluded from analysis. No further coding required unless reopened."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C47",
+    "value": "excluded"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D47",
+    "value": "Excluded. Researcher limits review to Mike Rogers’s own remarks, which do not mention socialism. Other speakers’ label occurrences and earlier whole-release coding are retained as history and excluded from analysis. No further coding required unless reopened."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C25",
+    "value": "included; review pending"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D25",
+    "value": "Campaign-published interview excerpts. First phrase is Rogers quoting unnamed supporters; second is his own characterization of El-Sayed rhetoric. Keep voice distinctions. Video https://youtu.be/Zztks5uHp8o was not fetched. TODO: audio, final treatment and duplicate handling. Researcher decision 2026-12-01: Included. R1 redistribution=0 and government_control=1. Remaining label/audio/duplicate judgments are unchanged."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D46",
+    "value": "Rogers attributes first phrase to unnamed supporters; second is his own characterization of El-Sayed rhetoric. Negative treatment clear in both. Inflation, fuel and utility prices supply affordability. Full linked interview not reviewed; no absent theme codes. Do not treat quoted supporters as independently authenticated. Researcher decision 2026-12-01: R1 redistribution=0 and government_control=1 resolved. Item included. Remaining label/audio/duplicate judgments are unchanged."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "A15",
+    "value": "D-20261201-SAMPLE"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "B15",
+    "value": "2026-12-01T12:00:00.000Z"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "C15",
+    "value": "eligibility"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "D15",
+    "value": "MI-SEN-MR-002; MI-SEN-MR-004; CA34-AGT-002"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "E15",
+    "value": "Researcher inclusion and speech scope"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "F15",
+    "value": "Include MI-SEN-MR-002; exclude MI-SEN-MR-004; CA34-AGT-002 remains excluded."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "G15",
+    "value": "MR-004 review is limited to Rogers’s own remarks, which researcher finds do not mention socialism. Preserve surrogate statements as historical evidence, outside selected scope."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "H15",
+    "value": "v0.4"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "I15",
+    "value": "No further coding for excluded items unless reopened."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "A16",
+    "value": "D-20261201-THEMES"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "B16",
+    "value": "2026-12-01T12:00:00.000Z"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "C16",
+    "value": "disagreement"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "D16",
+    "value": "MI-SEN-MR-002-R1"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "E16",
+    "value": "Researcher theme judgments"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "F16",
+    "value": "Set redistribution=0; government_control=1."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "G16",
+    "value": "Rogers mentions Republicans reducing regulation to help bring down gas prices. Explicit researcher assessment under the mention/substantive scale."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "H16",
+    "value": "v0.4"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "I16",
+    "value": "Other codes and final-analysis flags unchanged."
+  }
+]

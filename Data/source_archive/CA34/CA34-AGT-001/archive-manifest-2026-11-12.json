@@ -1,0 +1,35 @@
+{
+  "item_id": "CA34-AGT-001",
+  "source_url": "https://www.angela4congress.com/about",
+  "archive_path": "Data/source_archive/CA34/CA34-AGT-001",
+  "html_path": "Data/source_archive/CA34/CA34-AGT-001/capture-2026-11-12.html",
+  "transcript_path": "Data/transcripts/CA34-AGT-001-2026-11-12.txt",
+  "capture_date": "2026-11-12",
+  "html_sha256": "c8b28ab1ced162413608c2183fcd24827642f112f2744f298c9bcc6ea602b301",
+  "transcript_sha256": "c793f1a25f9935e18dcc7e5cbe788b535fa16ba69162552e0a7e5e012762190a",
+  "text_chars": 2113,
+  "images": [
+    {
+      "url": "https://run.imgix.net/06be24b2-0f79-4e8b-946c-e788fb89576f/84c92d23-7aec-4145-8b78-aa889f872286/84c92d23-7aec-4145-8b78-aa889f872286.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=35&rect=126%2C50%2C3916%2C2671&auto=compress%2Cformat&fit=fillmax&w=2048&q=75&s=2aa547312072796348d40bab11d9d862",
+      "path": "Data/source_archive/CA34/CA34-AGT-001/images/image-1.png",
+      "alt": "undefined logo",
+      "saved": true,
+      "sha256": "564dd11dfec06ab9c3cf38d8c934d3e1b272617778a2b18cd6b5eb9f55015e94"
+    },
+    {
+      "url": "https://run.imgix.net/06be24b2-0f79-4e8b-946c-e788fb89576f/134d35b9-7cff-4c3f-a6e3-153a3ab62b30/134d35b9-7cff-4c3f-a6e3-153a3ab62b30.jpg?ixlib=js-3.8.0&bri=4&con=0&sat=0&high=0&shad=0&usm=25&rect=482%2C0%2C2036%2C2036&auto=compress%2Cformat&fit=fillmax&w=2048&q=75&s=37ca56b310a0c3c96eb37a58fee07e82",
+      "path": "Data/source_archive/CA34/CA34-AGT-001/images/image-2.jpg",
+      "alt": "hero image",
+      "saved": true,
+      "sha256": "a64f907976905617f3835088370890c68890b06cc477c708fe500b6e7befaf62"
+    },
+    {
+      "url": "https://run.imgix.net/06be24b2-0f79-4e8b-946c-e788fb89576f/771bef1b-ab8a-48a7-aef6-fed3ce88e7d8/95545b45-68cc-4b84-93a8-588935c33cbe.webp?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C0%2C3072%2C2332&auto=compress%2Cformat&fit=fillmax&w=2048&q=75&s=fc36d8874f5a3e822c0cf01be9327e21",
+      "path": "Data/source_archive/CA34/CA34-AGT-001/images/image-3.webp",
+      "alt": "Hero background image",
+      "saved": true,
+      "sha256": "00b1d0616206761563d2f6c3587cf1dc4fd91c8235002a3a2a8294b0f22891d1"
+    }
+  ],
+  "links": []
+}

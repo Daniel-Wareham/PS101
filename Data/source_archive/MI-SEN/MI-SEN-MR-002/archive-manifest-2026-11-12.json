@@ -1,0 +1,63 @@
+{
+  "item_id": "MI-SEN-MR-002",
+  "source_url": "https://rogersforsenate.com/news/mike-rogers-on-fox-business-we-dont-want-this-socialism-nonsense-in-our-state",
+  "archive_path": "Data/source_archive/MI-SEN/MI-SEN-MR-002",
+  "html_path": "Data/source_archive/MI-SEN/MI-SEN-MR-002/capture-2026-11-12.html",
+  "transcript_path": "Data/transcripts/MI-SEN-MR-002-2026-11-12.txt",
+  "capture_date": "2026-11-12",
+  "html_sha256": "33d3215950bbd3b2d4bdfa8a72afddfb31f488cff826eaaa5b7b3d8767d6fba1",
+  "transcript_sha256": "4180cd7621c75af51f0d27c631aacf351255bf57ed1861fed42817dd0d907703",
+  "text_chars": 3045,
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/63ec9816-7d6e-4228-9a65-7ccc3fee1670/Screenshot+2026-09-17+at+9.47.12%E2%80%AFAM.png",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-002/images/image-1.png",
+      "alt": "",
+      "saved": true,
+      "sha256": "399e510ccd31fde759cd8419d03dd6b70e54d1ff109b7b317ba836ccb317dc64"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/6a1061e1a27847426bbe8bd4/090d65ea-e204-4969-bd4d-8e3a3929371f/thirdPartyMemberAvatar-6a1061e1a27847426bbe8bd4-481f4629-401c-4d32-a4f9-1374bc91d076?format=300w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-002/images/image-2.img",
+      "alt": "",
+      "saved": true,
+      "sha256": "4f4a4ac699b93d22ef3133fc96e84314f6ab351096696d96c32dc44331dff5ef"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/c693c745-5b35-42b6-9ac9-4b97fecc29b0/RFS_230801_Logo_OnBlue.png?format=1500w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-002/images/image-3.png",
+      "alt": "Mike Rogers for Senate",
+      "saved": true,
+      "sha256": "b100841bfb7d9f3dba021b742265ef3df5246de1c3731a1acd56f1ad8f9bebdb"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/86485890-3493-47c1-98a2-0d09f4b2b19e/RFS_230801_Logo_OnBlue+%281%29.png",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-002/images/image-4.png",
+      "alt": "",
+      "saved": true,
+      "sha256": "af9a096a20d781af48b1295145056dd9f5f7d9390e33f7b2111f47c7fc431caf"
+    }
+  ],
+  "links": [
+    {
+      "label": "Hinson Peed",
+      "url": "https://rogersforsenate.com/news?author=6a1061e1a27847426bbe8bd4"
+    },
+    {
+      "label": "",
+      "url": "https://www.youtube.com/watch?v=Zztks5uHp8o&feature=youtu.be"
+    },
+    {
+      "label": "HERE",
+      "url": "https://youtu.be/Zztks5uHp8o"
+    },
+    {
+      "label": "RogersForSenate.com",
+      "url": "http://RogersForSenate.com"
+    },
+    {
+      "label": "Hinson Peed",
+      "url": "https://rogersforsenate.com/news?author=6a1061e1a27847426bbe8bd4"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "ME-SEN-SC-007",
+  "race": "ME-SEN",
+  "sheet": "Collection",
+  "url": "https://www.youtube.com/watch?v=hRLd5xuYOhs",
+  "legacy": [
+    "Data/source_archive/ME-SEN/broader-search",
+    "Data/source_archive/ME-SEN/broader-search/collins-cord-of-wood-transcript.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://i.ytimg.com/vi/hRLd5xuYOhs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGEgZSghMA8=&rs=AOn4CLCng0NY3l06s5XY-tABWjKSmR54Bg",
+      "http_status": "200",
+      "final_url": "https://i.ytimg.com/vi/hRLd5xuYOhs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGEgZSghMA8=&rs=AOn4CLCng0NY3l06s5XY-tABWjKSmR54Bg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-007/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "e3012cefa86d0c6ad1f9d79676ed343bec826c8e1b2a52d950b675df2376f984"
+    }
+  ],
+  "media_links": [
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=en",
+    "https://www.youtube.com/about/",
+    "https://www.youtube.com/about/press/",
+    "https://www.youtube.com/about/copyright/",
+    "https://www.youtube.com/creators/",
+    "https://www.youtube.com/ads/",
+    "https://developers.google.com/youtube",
+    "https://www.youtube.com/about/policies/",
+    "https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26utm_medium%3DLeftNav%26utm_campaign%3Dytgen",
+    "https://tv.youtube.com/learn/nflsundayticket"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/collins-cord-of-wood-transcript.txt",
+      "sha256": "243fbde0123dc8f188fa42eacf6847118ea812b83dad5b22608b46cfb2dc7d79"
+    }
+  ],
+  "limitations": [
+    "Watch page saved where accessible; video recording not downloaded. Existing captions, if linked below, are retained separately.",
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.youtube.com/watch?v=hRLd5xuYOhs",
+    "http_status": "200",
+    "final_url": "https://www.youtube.com/watch?v=hRLd5xuYOhs",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/ME-SEN/ME-SEN-SC-007/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "148d85700249d3597691e673f2622c436802d8883f1e7711fa827c6f2cb7568c",
+  "page_title": "Susan Collins - Cord of Wood - YouTube",
+  "status": "video landing page only",
+  "metadata": {
+    "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "og:site_name": "YouTube",
+    "og:url": "https://www.youtube.com/watch?v=hRLd5xuYOhs",
+    "og:title": "Susan Collins - Cord of Wood",
+    "og:image": "https://i.ytimg.com/vi/hRLd5xuYOhs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGEgZSghMA8=&rs=AOn4CLCng0NY3l06s5XY-tABWjKSmR54Bg",
+    "og:image:width": "1280",
+    "og:image:height": "720",
+    "og:description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "og:type": "video.other",
+    "og:video:url": "https://www.youtube.com/embed/hRLd5xuYOhs",
+    "og:video:secure_url": "https://www.youtube.com/embed/hRLd5xuYOhs",
+    "og:video:type": "text/html",
+    "og:video:width": "1280",
+    "og:video:height": "720",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@youtube",
+    "twitter:url": "https://www.youtube.com/watch?v=hRLd5xuYOhs",
+    "twitter:title": "Susan Collins - Cord of Wood",
+    "twitter:description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "twitter:image": "https://i.ytimg.com/vi/hRLd5xuYOhs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGEgZSghMA8=&rs=AOn4CLCng0NY3l06s5XY-tABWjKSmR54Bg",
+    "twitter:app:name:iphone": "YouTube",
+    "twitter:app:id:iphone": "544007664",
+    "twitter:app:name:ipad": "YouTube",
+    "twitter:app:id:ipad": "544007664",
+    "twitter:app:url:iphone": "vnd.youtube://www.youtube.com/watch?v=hRLd5xuYOhs&feature=applinks",
+    "twitter:app:url:ipad": "vnd.youtube://www.youtube.com/watch?v=hRLd5xuYOhs&feature=applinks",
+    "twitter:app:name:googleplay": "YouTube",
+    "twitter:app:id:googleplay": "com.google.android.youtube",
+    "twitter:app:url:googleplay": "https://www.youtube.com/watch?v=hRLd5xuYOhs",
+    "twitter:player": "https://www.youtube.com/embed/hRLd5xuYOhs",
+    "twitter:player:width": "1280",
+    "twitter:player:height": "720"
+  },
+  "reading_path": "Data/source_archive/ME-SEN/ME-SEN-SC-007/offline-reading-2026-11-30.html"
+}

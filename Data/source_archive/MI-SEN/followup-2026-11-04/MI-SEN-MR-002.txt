@@ -1,0 +1,9 @@
+{
+  "source": "https://rogersforsenate.com/news/mike-rogers-on-fox-business-we-dont-want-this-socialism-nonsense-in-our-state",
+  "displayed_date": "2026-09-17",
+  "speaker": "Mike Rogers",
+  "short_excerpt": "socialism nonsense; socialist kind of anti-American rhetoric",
+  "notes": "Campaign-published interview excerpts. First phrase is Rogers quoting unnamed supporters; second is his own characterization of El-Sayed rhetoric. Keep voice distinctions. Video https://youtu.be/Zztks5uHp8o was not fetched. TODO: audio, final treatment and duplicate handling.",
+  "capture": "Research excerpt/notes, not full archive",
+  "retrieved": "2026-11-04"
+}

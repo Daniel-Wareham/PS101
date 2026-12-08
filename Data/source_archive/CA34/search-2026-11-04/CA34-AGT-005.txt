@@ -1,0 +1,8 @@
+{
+  "url": "https://www.politicstacosandbeer.com/l-a-candidates-congress-city-hall/",
+  "displayed_date": "2026-09-26",
+  "summary_or_excerpt": "Publisher rush transcript; candidate segment approximately 08:13–28:00.",
+  "notes": "Third-party-hosted candidate speech, provisional inclusion. At 24:53 discusses seeking debate/town hall; at 26:33 mentions campaign postcards. No authenticated postcard or completed debate located. Transcript search no socialist match is inconclusive; audio and response-level units TODO. Separate host speech.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

@@ -1,0 +1,18 @@
+HTTP/2 200 
+content-type: image/jpeg
+content-length: 2490262
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 00:21:08 GMT
+server: AmazonS3
+last-modified: Tue, 18 Aug 2026 14:11:47 GMT
+x-amz-meta-content-type: image/jpeg
+x-amz-server-side-encryption: AES256
+x-amz-storage-class: REDUCED_REDUNDANCY
+etag: "a110a2f97eb738d181e5a477cf7fbd09"
+x-cache: Hit from cloudfront
+via: 1.1 decdbca6d1c29900b3f7901d2e2bc954.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P11
+x-amz-cf-id: QZ8De0SztKmNuJSkHBMZN9xio9dslEcnEknX7iobuCvBG_711ddKmg==
+age: 79654
+vary: Origin
+

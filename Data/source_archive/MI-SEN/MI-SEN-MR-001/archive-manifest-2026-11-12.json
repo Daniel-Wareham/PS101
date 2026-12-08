@@ -1,0 +1,56 @@
+{
+  "item_id": "MI-SEN-MR-001",
+  "source_url": "https://rogersforsenate.com/news/rep-posthumus-on-mike-rogers-healthcare-fix-a-patient-first-agenda",
+  "archive_path": "Data/source_archive/MI-SEN/MI-SEN-MR-001",
+  "html_path": "Data/source_archive/MI-SEN/MI-SEN-MR-001/capture-2026-11-12.html",
+  "transcript_path": "Data/transcripts/MI-SEN-MR-001-2026-11-12.txt",
+  "capture_date": "2026-11-12",
+  "html_sha256": "fd4000f68937ed4b5a202428ce6906d998247bb7bb5ac376f22eb6baefbdda65",
+  "transcript_sha256": "c653b76b28a9cce867d3e3f2e038ac0dab043dc5cedbee84dbc5b3ba98d7a899",
+  "text_chars": 5736,
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/6a1061e1a27847426bbe8bd4/090d65ea-e204-4969-bd4d-8e3a3929371f/thirdPartyMemberAvatar-6a1061e1a27847426bbe8bd4-481f4629-401c-4d32-a4f9-1374bc91d076?format=300w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-001/images/image-1.img",
+      "alt": "",
+      "saved": true,
+      "sha256": "4f4a4ac699b93d22ef3133fc96e84314f6ab351096696d96c32dc44331dff5ef"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/c693c745-5b35-42b6-9ac9-4b97fecc29b0/RFS_230801_Logo_OnBlue.png?format=1500w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-001/images/image-2.png",
+      "alt": "Mike Rogers for Senate",
+      "saved": true,
+      "sha256": "b100841bfb7d9f3dba021b742265ef3df5246de1c3731a1acd56f1ad8f9bebdb"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/86485890-3493-47c1-98a2-0d09f4b2b19e/RFS_230801_Logo_OnBlue+%281%29.png",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-001/images/image-3.png",
+      "alt": "",
+      "saved": true,
+      "sha256": "af9a096a20d781af48b1295145056dd9f5f7d9390e33f7b2111f47c7fc431caf"
+    }
+  ],
+  "links": [
+    {
+      "label": "Hinson Peed",
+      "url": "https://rogersforsenate.com/news?author=6a1061e1a27847426bbe8bd4"
+    },
+    {
+      "label": "Townhall",
+      "url": "https://townhall.com/columnists/bryan-posthumus/2026/09/26/mike-rogers-healthcare-fix-affordability-accessibility-and-transparency-n2683580"
+    },
+    {
+      "label": "here",
+      "url": "https://townhall.com/columnists/bryan-posthumus/2026/09/26/mike-rogers-healthcare-fix-affordability-accessibility-and-transparency-n2683580"
+    },
+    {
+      "label": "RogersForSenate.com",
+      "url": "http://rogersforsenate.com/"
+    },
+    {
+      "label": "Hinson Peed",
+      "url": "https://rogersforsenate.com/news?author=6a1061e1a27847426bbe8bd4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "hRUhZad+yFzovNaaPyxuOWDbX2NSrQ7TUNxy1EPheU8"
+fastly-io-transform-stats: ifsz=1818285 ofsz=4086 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/r/2026/11/26/2e69fe44-8b5b-44fe-834f-2473c41b58eb/thumbnail/96x96/c954299d3817170714b2e7dc1dc5b441/gettyimages-86207344.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 22774
+date: Mon, 30 Nov 2026 22:28:36 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 4086
+

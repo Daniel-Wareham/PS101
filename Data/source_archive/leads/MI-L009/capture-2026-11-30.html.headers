@@ -1,0 +1,11 @@
+HTTP/2 200 
+cache-control: public, max-age=300, must-revalidate
+content-type: text/html; charset=utf-8
+date: Mon, 30 Nov 2026 22:28:41 GMT
+etag: W/"2b9fe2-l39Hqvc9CqKwe0lXhaKpo/1Frag"
+last-modified: Sat, 28 Nov 2026 22:41:40 GMT
+strict-transport-security: max-age=63072000; includeSubDomains
+vary: Accept-Encoding
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

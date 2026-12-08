@@ -1,0 +1,11 @@
+HTTP/2 200 
+content-type: image/avif
+content-length: 4290
+date: Mon, 30 Nov 2026 22:28:37 GMT
+content-disposition: inline; filename=ThSsLBt-asset-mezzanine-16x9-5uJuMPZ.avif; filename*=UTF-8''ThSsLBt-asset-mezzanine-16x9-5uJuMPZ.avif
+cache-control: max-age=31536000
+x-cache: Miss from cloudfront
+via: 1.1 a1fc96a9424515e441cff31a66a066a8.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+x-amz-cf-id: vXpNDkhc2X39q35HN5BtyHL0CYXHGeww2u037L5U1lwC2PLx7Hovyw==
+

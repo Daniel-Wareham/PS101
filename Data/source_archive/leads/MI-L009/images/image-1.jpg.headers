@@ -1,0 +1,12 @@
+HTTP/2 200 
+accept-ranges: bytes
+cache-control: public, max-age=3600
+content-length: 87572
+content-type: image/jpeg
+date: Mon, 30 Nov 2026 22:28:42 GMT
+etag: W/"15614-1a1d19dfef8"
+last-modified: Thu, 12 Nov 2026 21:15:55 GMT
+strict-transport-security: max-age=63072000; includeSubDomains
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

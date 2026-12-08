@@ -1,0 +1,101 @@
+{
+  "id": "CA34-L010",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://progressactionfund.com/paf-in-the-washington-post-rep-jimmy-gomez-seeks-reelection-under-ethical-cloud-in-california/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://progressactionfund.com/wp-content/uploads/2018/10/22.svg",
+      "http_status": "200",
+      "final_url": "https://progressactionfund.com/wp-content/uploads/2018/10/22.svg",
+      "content_type": "image/svg+xml",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L010/images/image-1.svg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "6e23e5c756df6ba0b92ad51fc60ecc280994415704e2c3a302d487dcd47573e8"
+    },
+    {
+      "url": "https://progressactionfund.com/wp-content/uploads/2023/11/1200px-The_Logo_of_The_Washington_Post_Newspaper.svg-1024x160.png",
+      "http_status": "200",
+      "final_url": "https://progressactionfund.com/wp-content/uploads/2023/11/1200px-The_Logo_of_The_Washington_Post_Newspaper.svg-1024x160.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L010/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "c31f86bf8b041febc15d68422df7e59acff5d3699861b5705f2e7c4d24d806c1"
+    },
+    {
+      "url": "https://progressactionfund.com/wp-content/uploads/2019/01/PAFfoot-1024x190.png",
+      "http_status": "200",
+      "final_url": "https://progressactionfund.com/wp-content/uploads/2019/01/PAFfoot-1024x190.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L010/images/image-3.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "a120e1a07d3cccc7cb3720fb0fc25b5ef3bcb079eec8b9af646493d2a745135a"
+    },
+    {
+      "url": "https://progressactionfund.com/wp-content/uploads/2023/11/1200px-The_Logo_of_The_Washington_Post_Newspaper.svg.png",
+      "http_status": "200",
+      "final_url": "https://progressactionfund.com/wp-content/uploads/2023/11/1200px-The_Logo_of_The_Washington_Post_Newspaper.svg.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L010/images/image-4.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "f1896c46cda7f199fe853fa271c9b63ccdb0768f1c134208b899e64919e542a6"
+    }
+  ],
+  "media_links": [
+    "https://progressactionfund.com/youtube",
+    "https://progressactionfund.com/youtube"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://progressactionfund.com/paf-in-the-washington-post-rep-jimmy-gomez-seeks-reelection-under-ethical-cloud-in-california/",
+    "http_status": "200",
+    "final_url": "https://progressactionfund.com/paf-in-the-washington-post-rep-jimmy-gomez-seeks-reelection-under-ethical-cloud-in-california/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/CA34-L010/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "b63afacb2987751c281c6e3393c754a7ea1afee51b62d999ad6d906be923cc4d",
+  "page_title": "PAF in the Washington Post: Rep. Jimmy Gomez seeks reelection under ethical cloud in California - Progress Action Fund",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Four House members accused of sexual misconduct have resigned, retired or lost reelection this year. In November, voters in California will decide whether to return to Congress next session a fifth member facing allegations of harassment and assault. With just a few weeks remaining before the midterm elections, upstart progressive Angela Gonzales-Torres is racing to get the word out about an ethics investigation into Rep. Jimmy Gomez as she seeks to unseat her fellow Democrat.",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "PAF in the Washington Post: Rep. Jimmy Gomez seeks reelection under ethical cloud in California - Progress Action Fund",
+    "og:description": "Four House members accused of sexual misconduct have resigned, retired or lost reelection this year. In November, voters in California will decide whether to return to Congress next session a fifth member facing allegations of harassment and assault. With just a few weeks remaining before the midterm elections, upstart progressive Angela Gonzales-Torres is racing to get the word out about an ethics investigation into Rep. Jimmy Gomez as she seeks to unseat her fellow Democrat.",
+    "og:url": "https://progressactionfund.com/paf-in-the-washington-post-rep-jimmy-gomez-seeks-reelection-under-ethical-cloud-in-california/",
+    "og:site_name": "Progress Action Fund",
+    "og:image": "https://progressactionfund.com/wp-content/uploads/2023/11/1200px-The_Logo_of_The_Washington_Post_Newspaper.svg.png",
+    "og:image:width": "1200",
+    "og:image:height": "187",
+    "og:image:type": "image/png",
+    "twitter:card": "summary_large_image",
+    "twitter:creator": "@kyle@fundprogress.org",
+    "twitter:label1": "Written by",
+    "twitter:data1": "kyle@fundprogress.org",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "8 minutes"
+  },
+  "transcript_path": "Data/transcripts/CA34-L010-page-text-2026-11-30.txt",
+  "transcript_sha256": "ac48921fd69834c0bb4485af292d1cbd54824fe1346b5bce80305ff31c550bc0",
+  "reading_path": "Data/source_archive/leads/CA34-L010/offline-reading-2026-11-30.html"
+}

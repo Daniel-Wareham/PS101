@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:47 GMT
+content-type: text/html; charset=utf-8
+speculation-rules: "/cdn-cgi/speculation"
+server: cloudflare
+vary: Accept-Encoding
+vary: Cookie
+x-frame-options: DENY
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+set-cookie: AWSALB=EVbIT8jhH2kIhjTV3xYRi2yI/ZM87sjK1HUmKsmRxQVmoDgfCmtAZNykTWNUCQkONbFnA6NLqkqdvp/2wjQsSgiEff8767ikD/DE9dy9NCZ96+iyx/oVlWmwbCf+; Expires=Mon, 07 Dec 2026 22:28:46 GMT; Path=/
+set-cookie: AWSALBCORS=EVbIT8jhH2kIhjTV3xYRi2yI/ZM87sjK1HUmKsmRxQVmoDgfCmtAZNykTWNUCQkONbFnA6NLqkqdvp/2wjQsSgiEff8767ikD/DE9dy9NCZ96+iyx/oVlWmwbCf+; Expires=Mon, 07 Dec 2026 22:28:46 GMT; Path=/; SameSite=None; Secure
+set-cookie: __cf_bm=oJ_W41SgkGTxS1WApfNvav2BIAHxKBNTD2DMJB.TIo4-1796077726.8368316-1.0.1.1-hGAYH4OYN2WnsrGJLylEO34u9a2GdR1PlJWssFP64JL4pSFG465xohDJO3WjhG_mQhmJxMRFlKDs428pkKs2_oBkSoVggnQtlDpPQqOSRHeKw6m7zRXUWY.Ps5.5ymZ6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=quiverquant.com; Expires=Mon, 30 Nov 2026 22:58:47 GMT
+cf-cache-status: DYNAMIC
+cf-ray: a62d4980bad1de63-LAX
+

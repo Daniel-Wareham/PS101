@@ -1,0 +1,82 @@
+{
+  "id": "CA34-JG-001",
+  "race": "CA34",
+  "sheet": "Collection",
+  "url": "https://jimmygomezforcongress.com/media/",
+  "legacy": [
+    "Data/source_archive/CA34/search-2026-11-04/CA34-JG-001.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://jimmygomezforcongress.com/wp-content/themes/scotchpress/img/logo.png",
+      "http_status": "200",
+      "final_url": "https://jimmygomezforcongress.com/wp-content/themes/scotchpress/img/logo.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-JG-001/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "2087dee70a99a21d08a24e19a88391fc99f2b354f8b7a2fd052e7170d3d7f2b5"
+    },
+    {
+      "url": "https://jimmygomezforcongress.com/wp-content/uploads/2017/03/share_graphic2.jpg",
+      "http_status": "200",
+      "final_url": "https://jimmygomezforcongress.com/wp-content/uploads/2017/03/share_graphic2.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-JG-001/images/image-2.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "aafce097a2b21bf93d278113b5539d3b08212bb65f4db5282f2e7bc213e3f6bf"
+    }
+  ],
+  "media_links": [
+    "https://youtube.com/channel/UC3CATll2ZF0-nBwFU1db-xg",
+    "https://youtube.com/channel/UC3CATll2ZF0-nBwFU1db-xg",
+    "https://www.youtube.com/embed/s5O1wnJL_4c?si=z0Q18lkxHlSxi3jv&controls=0",
+    "https://youtube.com/channel/UC3CATll2ZF0-nBwFU1db-xg"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/CA34/search-2026-11-04/CA34-JG-001.txt",
+      "sha256": "c210969e01082b10b8d2c74e30bee47fe468b08317670bf5b38cc1305d018599"
+    }
+  ],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://jimmygomezforcongress.com/media/",
+    "http_status": "200",
+    "final_url": "https://jimmygomezforcongress.com/media/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/CA34/CA34-JG-001/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "a9917a38e0ac4e5719e13a677d7a132ea615dff506e56caeffa51d1be984c440",
+  "page_title": "Home - Jimmy Gomez for Congress · Progressive and Effective.",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Jimmy Gomez is a dad, educator, renters’ advocate, former union organizer, and your United States Representative. His progressive record speaks for itself—he is a fierce advocate for renters and working families, and he delivers real results for Los Angeles",
+    "og:locale": "en_US",
+    "og:type": "website",
+    "og:title": "Home - Jimmy Gomez for Congress",
+    "og:description": "Jimmy Gomez is a dad, educator, renters’ advocate, former union organizer, and your United States Representative. His progressive record speaks for itself—he is a fierce advocate for renters and working families, and he delivers real results for Los Angeles",
+    "og:url": "https://jimmygomezforcongress.com/",
+    "og:site_name": "Jimmy Gomez for Congress",
+    "og:image": "https://jimmygomezforcongress.com/wp-content/uploads/2017/03/share_graphic2.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "628",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@JimmyGomezCA"
+  },
+  "transcript_path": "Data/transcripts/CA34-JG-001-page-text-2026-11-30.txt",
+  "transcript_sha256": "f1fdae8850b84b15af7d7681b29c0e602469d1c20cfaca7bdadb0e48d0c8a844",
+  "reading_path": "Data/source_archive/CA34/CA34-JG-001/offline-reading-2026-11-30.html"
+}

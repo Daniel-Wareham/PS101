@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:47 GMT
+content-type: image/png
+content-length: 2737606
+set-cookie: __cf_bm=18YYei0XCQ_dY7cDhJt2zYjUmZhanYynENIWEm8hfmI-1796077727.546352-1.0.1.1-eN9OGTAUG2i4roQ6impZHSS5NG47RSqIUo4V5hBzVx0vDFFbhV2oweUIDGrn79pd8QqMpfbywaKXj5KQmSYJYJ82TUGXIBZTucW.nkLJ9BrFaV.HepnLPrkiqkyrKPuO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=quiverquant.com; Expires=Mon, 30 Nov 2026 22:58:47 GMT
+server: cloudflare
+last-modified: Fri, 03 Jun 2022 18:19:12 GMT
+etag: "629a50a0-29c5c6"
+accept-ranges: bytes
+age: 974
+expires: Tue, 01 Dec 2026 02:28:47 GMT
+cache-control: public, max-age=14400
+cf-cache-status: HIT
+speculation-rules: "/cdn-cgi/speculation"
+cf-ray: a62d49852db3a69a-LAX
+

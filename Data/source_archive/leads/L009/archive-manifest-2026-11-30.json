@@ -1,0 +1,67 @@
+{
+  "id": "L009",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://x.com/andrewperezdc/status/2106152582573854793/photo/1",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://abs.twimg.com/x-web/assets/og/default-og.a2e144f0cf66.jpg",
+      "http_status": "200",
+      "final_url": "https://abs.twimg.com/x-web/assets/og/default-og.a2e144f0cf66.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/L009/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "a2e144f0cf66dfb1deeb64740a631a5669f90be60428e916fa499a8faa543f3a"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/L009-user-door-hanger.png",
+      "sha256": "68f57c0d29e1d21f30b856f8bbbb427820a5de571d1407db1b6288045d91f50f"
+    },
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/L009-notes.txt",
+      "sha256": "b54ab6cac14a5de639002c617197b8fc8f940210d5577e49ce1349faed57da32"
+    }
+  ],
+  "limitations": [
+    "Social HTML/metadata may omit carousel slides, comments, or full caption. No image OCR or video transcription performed."
+  ],
+  "response": {
+    "url": "https://x.com/andrewperezdc/status/2106152582573854793/photo/1",
+    "http_status": "200",
+    "final_url": "https://x.com/andrewperezdc/status/2106152582573854793/photo/1",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/L009/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "2feb6eaef654de6ab16ada8b9ae278d41b21694d697f54ba2bacec547ca727de",
+  "page_title": "X on X / X",
+  "status": "social page captured; post completeness TODO",
+  "metadata": {
+    "og:site_name": "X (formerly Twitter)",
+    "og:locale": "en_US",
+    "og:image": "https://abs.twimg.com/x-web/assets/og/default-og.a2e144f0cf66.jpg",
+    "og:image:secure_url": "https://abs.twimg.com/x-web/assets/og/default-og.a2e144f0cf66.jpg",
+    "og:url": "https://x.com/andrewperezdc/status/2106152582573854793",
+    "og:type": "article",
+    "og:title": "X on X",
+    "twitter:title": "X on X",
+    "og:description": "X on X",
+    "description": "X on X",
+    "twitter:description": "X on X",
+    "twitter:card": "summary",
+    "twitter:site": "@x"
+  },
+  "transcript_path": "Data/transcripts/L009-page-text-2026-11-30.txt",
+  "transcript_sha256": "c35e8648e1d91d90b39211a3757940005b3537c3cc7825902f25f6cc541d8ce5",
+  "reading_path": "Data/source_archive/leads/L009/offline-reading-2026-11-30.html"
+}

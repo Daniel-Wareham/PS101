@@ -1,0 +1,40 @@
+HTTP/2 302 
+cache-control: no-cache, max-age=21600, public
+content-language: en-US
+content-type: text/html; charset=utf-8
+location: /v3/surl/aHR0cHM6Ly9pbWFnZS5zaW1wbGVjYXN0Y2RuLmNvbS9pbWFnZXMvYWUxODNmZTItYzYzNC00NThhLTkzZGQtNTc3MGYwNjc2Zjc3L2IwMTA4MDlhLWMzMTEtNDI1Yy05MzI1LTIyMzVjMjFlNjkzOS8zMDAweDMwMDAvN2YwNDIxZjczZDJjZTBjYTI3MmUzOTJjOTM3ZTFhMzAxMjg1ZDQ0ZmU3YzZkNzEwYzI4NDRkODBjMGM3YmIxYTNlOTgzOGFjMDNlZTgwZmM2NDE5OTg5MWNiOWQ1YzZlOWQ0NDkwZjUwODFmYjM3OWMwYWIyMzE3ZjJjYWRmMTQuanBlZz9haWQ9cnNzX2ZlZWQ=?ops=fit%28480%2C480%29&sn=eGtleWJhc2UyMDIxMTExMDrloSxD5ctm1p8mHjVGjHdtdREBdkqOKR0XUu2kwNovDQ%3D%3D&surrogate=1cOXl179JY-syhxYSCX6Q0eiIcGoV7te-ks9KjlRNxatJ_Z4OUVrWijIe43SanaMb_t7j-xvoit-xl5znr0ghtzkLqd2dCYz9YtSjtXh_dGc-u5dOsv0mKvQ-e9iPD7VIM5nYm7bm3nVspLbQLrOX42ZrQ4WJ-TGyGrrLzM2aU3jj1S1XSbN-QBQKIEnJBn1kXiggD5uUva6UZeaQ_2VsyxCsDCE65NUfd3h_yb7KD_3wh9kU7vJKATOpf3htNWDnXfZWzWNZP9JGcxtasKw1GdwPxvG23fQ6PfgiDdqOd8jvXsigUSWapIOBpeMKEV53VgQAO-ZboIYW0YUfr0TxAcM9JszF9U3qHiDN3FZZ2yGvTFihjdM_zQbLTusXEUHpf-C4BgsPse_Eh_puMJR5Jf9ZCiVaAGNrbRVNwX_ukFUpGnF6ZssKLFvP1DWxskV2KOyAN8l-e0_9GCYPpvgbh7y2y1YM63wFHYvi64lnwc-wlgw-I9CfRfH93H8OPKPgfdigJYbQndKd7nZyu_XREb_DE6w0d0_O-NtNY_YOa4KAW4PNooN2FsL_xAq5nOYvh1wzsPUbhnJzMTXaQ%3D%3D
+x-dest: http://mediaserver-20261114153211449:8000
+x-ihm-mediaserver: Ahshaj4o
+x-request-id: cortex-proxyd-fastly-7bbb6b7477-nzpmn/8nleKTCUpO-1268638
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:46 GMT
+x-served-by: cache-iad-kcgs7200103-IAD, cache-bur-kbur8200070-BUR
+x-cache: HIT, HIT
+x-cache-hits: 4661, 46
+x-timer: S1796077726.068358,VS0,VE0
+x-age: 539487
+vary: Origin
+content-length: 1110
+
+HTTP/2 200 
+cache-control: no-cache, max-age=21600, public
+content-language: en-US
+content-type: image/jpeg
+etag: "jpeg"
+last-modified: Fri, 23 Oct 2026 16:29:21 GMT
+x-dest: http://mediaserver-20261015141808528:8000
+x-ihm-mediaserver: Ahshaj4o
+x-img-engine: vips
+x-request-id: cortex-proxyd-7cc6f4fdfc-9p8fn/WSA2XAFHQH-128417054
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:46 GMT
+x-served-by: cache-iad-khef600039-IAD, cache-bur-kbur8200070-BUR
+x-cache: HIT, HIT
+x-cache-hits: 5982, 0
+x-timer: S1796077726.073953,VS0,VE1
+x-age: 539470
+vary: X-WEBP, Origin
+content-length: 23263
+

@@ -1,0 +1,46 @@
+HTTP/1.1 301 Moved Permanently
+Connection: keep-alive
+Content-Length: 0
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: Content-Length, Timing-Allow-Origin
+Cache-Control: public, max-age=604800
+Content-Type: image/png
+Location: https://images.squarespace-cdn.com/content/65ef633c0132364ea5b0285f/1777836509324-GZCQMM16MUP8P9FC7K2E/Screen+Shot+2026-05-03+at+3.50.06+PM.png?content-type=image%2Fpng
+Pragma: cache
+Server: Squarespace
+Timing-Allow-Origin: *
+Timing-Allow-Origin: *
+X-Content-Type-Options: nosniff
+X-Contextid: X4ncliWN/NiuwKVwg
+X-Frame-Options: SAMEORIGIN
+Via: 1.1 varnish, 1.1 varnish
+Accept-Ranges: bytes
+Age: 0
+Date: Mon, 30 Nov 2026 22:28:44 GMT
+X-Served-By: cache-dfw-kdal2120104-DFW, cache-bur-kbur8200026-BUR
+X-Cache: MISS, MISS
+X-Cache-Hits: 0, 0
+X-Timer: S1796077724.215361,VS0,VE134
+Vary: Accept-Encoding
+Tracepoint: Fastly
+
+HTTP/2 200 
+timing-allow-origin: *
+access-control-expose-headers: Content-Length, Timing-Allow-Origin
+x-sqsp-is-public: true
+content-type: image/webp
+access-control-allow-origin: *
+cache-control: max-age=31536000,s-maxage=31536000
+via: 1.1 google, 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 0
+date: Mon, 30 Nov 2026 22:28:45 GMT
+x-served-by: cache-iad-kiad7000177-IAD, cache-bur-kbur8200105-BUR
+x-cache: MISS, MISS
+x-cache-hits: 0, 0
+x-timer: S1796077724.381149,VS0,VE958
+vary: Accept-Encoding
+server-timing: time-elapsed;dur=958;desc=webp
+tracepoint: Fastly
+content-length: 373304
+

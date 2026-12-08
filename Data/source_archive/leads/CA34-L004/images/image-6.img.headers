@@ -1,0 +1,20 @@
+HTTP/2 200 
+cache-control: no-cache, max-age=21600, public
+content-language: en-US
+content-type: image/jpeg
+last-modified: Mon, 30 Nov 2026 22:28:46 GMT
+x-dest: http://mediaserver-20261114153211449:8000
+x-ihm-mediaserver: Ahshaj4o
+x-img-engine: vips
+x-request-id: cortex-proxyd-fastly-7bbb6b7477-j2ssc/rkV3IW50CL-288591
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:46 GMT
+x-served-by: cache-iad-kcgs7200178-IAD, cache-bur-kbur8200039-BUR
+x-cache: MISS, MISS
+x-cache-hits: 0, 0
+x-timer: S1796077727.522236,VS0,VE156
+x-age: 0
+vary: X-WEBP, Origin
+content-length: 223358
+

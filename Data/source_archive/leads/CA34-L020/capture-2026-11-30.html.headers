@@ -1,0 +1,18 @@
+HTTP/2 200 
+server: nginx
+date: Mon, 30 Nov 2026 22:28:49 GMT
+content-type: text/html; charset=UTF-8
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+host-header: Newspack
+link: <https://prospect.org/wp-json/>; rel="https://api.w.org/"
+link: <https://prospect.org/wp-json/wp/v2/posts/145395>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://prospect.org/?p=145395>; rel=shortlink
+vary: accept, content-type, cookie
+last-modified: Mon, 30 Nov 2026 22:28:49 GMT
+cache-control: max-age=420, must-revalidate
+x-nananana: Batcache-Set
+x-ac: 1.sjc _atomic_bur MISS
+alt-svc: clear
+server-timing: a8c-cdn, dc;desc=sjc, cache;desc=MISS;dur=1014.0
+

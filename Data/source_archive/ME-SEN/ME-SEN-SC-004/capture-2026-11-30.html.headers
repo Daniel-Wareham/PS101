@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:34 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+vary: Accept-Encoding
+vary: X-Forwarded-Proto,Accept-Encoding
+cache-control: max-age=0, must-revalidate, public, s-maxage=3600
+turbolinks-location: https://politicalemails.org/messages/2401268
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HBKDrIfiWrrjs%2BmBYdbZuHulSpI2gQxr22dD3tkycy19F1%2FWP9e14aK63LTEmWeFVQHrzkJAwKC8DncH5tt43v3XgDL4ZMHdCUhH1hsyZi2AsCzwkv0IaTG3ZX4V%2BRC0oH14oJB8"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+age: 118
+last-modified: Mon, 30 Nov 2026 22:26:36 GMT
+cf-cache-status: HIT
+cf-ray: a62d4935a8577eb9-LAX
+alt-svc: h3=":443"; ma=86400
+

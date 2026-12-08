@@ -1,0 +1,21 @@
+{
+  "item_id": "ME-SEN-TJ-003",
+  "source_url": "https://www.jacksonformaine.com/news/100-days-100-events-1-day-to-go-jackson-builds-campaign-to-take-on-collins-30-years-in-dc",
+  "archive_path": "Data/source_archive/ME-SEN/ME-SEN-TJ-003",
+  "html_path": "Data/source_archive/ME-SEN/ME-SEN-TJ-003/original.html",
+  "transcript_path": "Data/transcripts/ME-SEN-TJ-003.txt",
+  "capture_date": "2026-11-03",
+  "html_sha256": "cbe3fc0a0cdae276c797446d763521793e72aa0ac51bdf21a0e9f72fc06adf19",
+  "transcript_sha256": "b3b0084b3c194ce4685a92593bd106b81a549f9cfe33a3a735047f8054322552",
+  "text_chars": 4933,
+  "images": [
+    {
+      "url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/2eda858e-62fb-473f-9e57-b637a5909240/2eda858e-62fb-473f-9e57-b637a5909240.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C0%2C1940%2C765&auto=compress%2Cformat&fit=fillmax&w=2048&q=75&s=c34d495b9d9304bccb1d72b7d712e22c",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-003/images/image-1.png",
+      "alt": "Troy Jackson for U.S. Senate in Maine",
+      "saved": true,
+      "sha256": "584ee3278ef5685a36c4c5169c66e7b0a36a17897ed245ec38822f213fe46a3d"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "ME-SEN-SC-001",
+  "source_url": "https://susancollins.com/press-release/press-release-collins-for-senator-slams-11th-hour-lie-from-schumer-pac/",
+  "archive_path": "Data/source_archive/ME-SEN/ME-SEN-SC-001",
+  "html_path": "Data/source_archive/ME-SEN/ME-SEN-SC-001/original.html",
+  "transcript_path": "Data/transcripts/ME-SEN-SC-001.txt",
+  "capture_date": "2026-11-03",
+  "html_sha256": "c2c172544d0acfb7a0b2d49da6d53bd32040b1409264ca57419be62e91888cde",
+  "transcript_sha256": "87dd5f6f715b7ccb24333f1259d791130e46fc485823eef0960459352c3ea3d6",
+  "text_chars": 3644,
+  "images": [
+    {
+      "url": "https://susancollins.com/wp-content/uploads/2025/08/SusanCollins_Horizinal-White_Logo-1024x180.png",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-001/images/image-1.png",
+      "alt": "Collins for Senator",
+      "saved": true,
+      "sha256": "b24bf50880d31cde0d973e7d08b09125ad452df2b032bc1ee2fba0dc9b1c2d85"
+    },
+    {
+      "url": "https://susancollins.com/wp-content/uploads/2026/01/Collins_MooseEmailGIF-Headturn_720x720_v1.gif",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-001/images/image-2.gif",
+      "alt": "TV Starter 3.0",
+      "saved": true,
+      "sha256": "662b7e65c950f125ab3d40f8fe139930ae8aa074bd45f62c8e5573ded964f966"
+    }
+  ],
+  "links": [
+    {
+      "label": "ad",
+      "url": "https://host2.adimpact.com/admo/viewer/d3baee0b-0dad-4804-90ca-e2b21f49efcf"
+    },
+    {
+      "label": "Claim that Maine Sen. Susan Collins acted to help her husband\u2019s firm falls short",
+      "url": "https://www.politifact.com/factchecks/2020/oct/05/sara-gideon/claim-maine-sen-susan-collins-acted-help-her-husba/"
+    },
+    {
+      "label": "checkthetruth.com",
+      "url": "http://checkthetruth.com/"
+    },
+    {
+      "label": "factcheck.org",
+      "url": "https://www.factcheck.org/2026/08/collins-did-not-support-obbbas-medicaid-cuts-as-democratic-ad-claims/"
+    },
+    {
+      "label": "Daily Caller",
+      "url": "https://dailycaller.com/2026/04/01/chuck-schumer-ad-susan-collins-senate-maine-medicaid-cuts/"
+    },
+    {
+      "label": "Politifact",
+      "url": "https://politifact.com/factchecks/2026/sep/28/winsenate/susan-collins-jeffrey-epstein-files-pac-donor/"
+    },
+    {
+      "label": "Factcheck.org",
+      "url": "https://www.factcheck.org/2026/07/democratic-group-makes-false-claim-in-insider-trading-ad-attacking-susan-collins/"
+    },
+    {
+      "label": "Fox News:",
+      "url": "https://www.foxnews.com/politics/schumer-linked-pac-accuses-senator-stock-greed-financial-disclosure-contradicts-claim"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:41 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+cf-cache-status: BYPASS
+vary: Accept-Encoding
+vary: Accept-Encoding,Cookie
+link: <https://newlinesmag.com/wp-json/>; rel="https://api.w.org/"
+link: <https://newlinesmag.com/wp-json/wp/v2/posts/87673>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://newlinesmag.com/?p=87673>; rel=shortlink
+x-powered-by: WP Engine
+x-cacheable: SHORT
+cache-control: max-age=600, stale-if-error=86400
+x-cache: HIT: 2
+x-cache-group: normal
+set-cookie: nlm_pre_login_cookie=https%3A%2F%2Fnewlinesmag.com%2Freportage%2Fmichigan-senate-race-tests-the-power-of-islamophobia%2F; expires=Mon, 30 Nov 2026 22:35:20 GMT; Max-Age=3600; path=/
+set-cookie: __cf_bm=2_61x9yWI29cCyLJo.X.1JYBHHcx1UR9i8Eg7N1InxA-1796077721.194627-1.0.1.1-rGtD18CzxPLc..AkcBqXB3tVsPRB2SfvBjVWuk1Fjxt_sxwtWXzt3fj4QzDOoVhh_qVi8rd6lXMUdqp7EM.3rgnNKAT7n6rLZrLJL5caPJePC.2BHcTnilne8G2y5yyW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=newlinesmag.com; Expires=Mon, 30 Nov 2026 22:58:41 GMT
+cf-ray: a62d495d7f8998a2-LAX
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,8 @@
+{
+  "url": "https://www.instagram.com/jimmygomezca/p/DfSN0UMKDIF/",
+  "displayed_date": "2026-11-03",
+  "summary_or_excerpt": "Caption lists endorsements and asks for votes.",
+  "notes": "Campaign-linked account and explicit election request. Browser time 2026-11-03T15:35:26.000Z. Caption contains no socialist label; attached image review TODO.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

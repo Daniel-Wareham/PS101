@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "bP9/o13a6etswqXYVdf/sjYfK8gNR/sxMlADQZW2VXc"
+fastly-io-transform-stats: ifsz=101608 ofsz=2934 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/r/2026/11/29/a4ea6577-3e41-40bd-9900-d8ed104a1089/thumbnail/1200x630/d32f13fdebedcd7b4897318b7faa1de1/ukraine-video-whitaker.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 80895
+date: Mon, 30 Nov 2026 22:28:36 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 2934
+

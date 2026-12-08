@@ -1,0 +1,36 @@
+SOURCE: https://x.com/MikeRogersForMI/status/2107172612325466272
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+Mike Rogers
+@MikeRogersForMI
+Morgan Spector: Anti-Israel Hollywood Millionaire and self-identifying Socialist
+Mike Rogers
+@MikeRogersForMI
+Oct 5
+Gina Gershon: Hollywood celebrity, millionaire, and radical Left Pete Buttigieg for President activist
+6:14 PM · Oct 5, 2026·13.8K
+Views
+30
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:site_name": "X (formerly Twitter)",
+  "og:locale": "en_US",
+  "og:url": "https://x.com/MikeRogersForMI/status/2107172612325466272",
+  "og:type": "article",
+  "og:title": "Mike Rogers (@MikeRogersForMI) on X",
+  "twitter:title": "Mike Rogers (@MikeRogersForMI) on X",
+  "og:description": "Morgan Spector: Anti-Israel Hollywood Millionaire and self-identifying Socialist",
+  "description": "Morgan Spector: Anti-Israel Hollywood Millionaire and self-identifying Socialist",
+  "twitter:description": "Morgan Spector: Anti-Israel Hollywood Millionaire and self-identifying Socialist",
+  "og:image": "https://pbs.twimg.com/media/HT4uUuMXwAANeFN?format=webp&name=large",
+  "og:image:secure_url": "https://pbs.twimg.com/media/HT4uUuMXwAANeFN?format=webp&name=large",
+  "og:image:type": "image/webp",
+  "og:image:width": "976",
+  "og:image:height": "651",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@x",
+  "twitter:creator": "@MikeRogersForMI",
+  "twitter:image": "https://pbs.twimg.com/media/HT4uUuMXwAANeFN?format=webp&name=large"
+}

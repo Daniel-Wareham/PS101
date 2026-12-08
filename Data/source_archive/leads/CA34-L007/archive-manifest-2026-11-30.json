@@ -1,0 +1,69 @@
+{
+  "id": "CA34-L007",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://www.californiadsa.org/voterguide",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/63af4e6cec808e1d6b9ba20d/1728973694010-Q62GXQ6EL67ZIU070ALM/voter-guide-cadsa.jpg",
+      "http_status": "200",
+      "final_url": "https://images.squarespace-cdn.com/content/v1/63af4e6cec808e1d6b9ba20d/1728973694010-Q62GXQ6EL67ZIU070ALM/voter-guide-cadsa.jpg",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L007/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "90ebb2387c59b0812f50b942b979edbf4ff77a79375d88bb858aee287fe9d074"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/63af4e6cec808e1d6b9ba20d/4890ca2c-2581-493a-95c2-4a8c65fe633a/cadsa-vg_footer2.png",
+      "http_status": "200",
+      "final_url": "https://images.squarespace-cdn.com/content/v1/63af4e6cec808e1d6b9ba20d/4890ca2c-2581-493a-95c2-4a8c65fe633a/cadsa-vg_footer2.png",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L007/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "79add712c4468b9f93ff1a15815637acc26b86afce2fe750bf7d2f768ded05e6"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/watch?v=iweOSPbU73Y",
+    "https://drive.google.com/file/d/1MyjG14GgXU_xbjF3PlEzus7hLMhBsDmS/",
+    "https://drive.google.com/file/d/1dDNQ_qO0o8H3CWfUWyKB9YFazwegQPGZ/view?usp=sharing"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.californiadsa.org/voterguide",
+    "http_status": "200",
+    "final_url": "https://www.californiadsa.org/voterguide",
+    "content_type": "text/html;charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/CA34-L007/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "0c8d36a79be4a87bfc187637a201a566322bf82611219d0549a796b0a1ed736d",
+  "page_title": "Voter Guide — California DSA",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:site_name": "California DSA",
+    "og:title": "Voter Guide — California DSA",
+    "og:url": "https://www.californiadsa.org/voterguide",
+    "og:type": "website",
+    "twitter:title": "Voter Guide — California DSA",
+    "twitter:url": "https://www.californiadsa.org/voterguide",
+    "twitter:card": "summary",
+    "description": ""
+  },
+  "transcript_path": "Data/transcripts/CA34-L007-page-text-2026-11-30.txt",
+  "transcript_sha256": "4752391a5f8f3d8c02942f328abdc21cbf5a1be4d3ff486c207e3d7a84e4aa82",
+  "reading_path": "Data/source_archive/leads/CA34-L007/offline-reading-2026-11-30.html"
+}

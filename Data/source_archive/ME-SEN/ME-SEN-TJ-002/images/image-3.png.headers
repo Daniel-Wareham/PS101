@@ -1,0 +1,18 @@
+HTTP/2 200 
+x-imgix-id: a8f0e2119aefc45cafd6f26f7a643b98ec2640c1
+cache-control: public, max-age=31536000
+last-modified: Wed, 25 Nov 2026 19:21:22 GMT
+server: imgix
+date: Mon, 30 Nov 2026 22:28:35 GMT
+age: 443234
+accept-ranges: bytes
+content-type: image/jpeg
+access-control-allow-origin: *
+timing-allow-origin: *
+cross-origin-resource-policy: cross-origin
+x-content-type-options: nosniff
+x-served-by: cache-chi-kigq8000053-CHI, cache-bur-kbur8200110-BUR
+x-cache: HIT, HIT
+alt-svc: h3=":443";ma=86400,h3-29=":443";ma=86400,h3-27=":443";ma=86400
+content-length: 75269
+

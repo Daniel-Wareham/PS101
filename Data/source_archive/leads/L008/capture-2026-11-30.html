@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home - FCC Public Inspection Files</title>
+
+        <script type="text/javascript" src="/ruxitagentjs_ICANVfqru_10347260902154543.js" data-dtconfig="rid=RID_2418|rpid=1842870590|domain=fcc.gov|reportUrl=/rb_706199aa-11a3-4ff8-ba63-645d681c25d1|app=e791532a5aeaf2a7|cuc=m6usf5hq|srtbv=4|owasp=1|mel=100000|featureHash=ICANVfqru|dpvc=1|lastModification=1795635214737|tp=500,50,0|rdnt=1|uxrgce=1|srbbv=3|agentUri=/ruxitagentjs_ICANVfqru_10347260902154543.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,700italic,400,300,700%7CLato:500" rel="stylesheet" type="text/css">
+    <link href="/js/vendor/openlayers/theme/default/style.css" rel="stylesheet">
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+    <!-- link href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" rel="stylesheet" -->
+    <link href="/css/dropzone.min.css" rel="stylesheet">
+    <link href="/css/dropzone.basic.min.css" rel="stylesheet">
+    <link href="/css/icon-styles.css" rel="stylesheet">
+    <link href="/css/admin-theme.css" rel="stylesheet">    
+    <link href="/css/app-theme.css" rel="stylesheet">  
+    <link href="/css/daterangepicker.css" rel="stylesheet">
+    <link href="//cdn.datatables.net/1.10.10/css/jquery.dataTables.min.css" rel="stylesheet">
+    <link href="https://code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css" rel="stylesheet">
+    <link href='https://api.tiles.mapbox.com/mapbox.js/v3.3.1/mapbox.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+    </head>
+<body>
+    <div class="page row-offcanvas row-offcanvas-right">
+                <header class="site-header">
+<div class="jumpLinks"> <a href="#skiptarget1" class="sr-only focusable">Skip to main content</a> <a href="#skiptarget3" class="sr-only focusable">Skip to footer and contact information</a> </div>
+    <nav aria-label="Main">
+        <div class="navbar navbar-default navbar-primary">
+            <div class="container">
+                <div class="navbar-header">
+                    <h1 class="navbar-brand">
+                        <a title="Home" href="/" class="navbar-logo">
+                            <span class="sr-only">Federal Communications Commission</span>
+                        </a>
+                    </h1>
+                </div>
+                <ul id="menu-primary" class="nav navbar-nav nav-offcanvas-right">
+                    <li class="active">
+                        <a aria-controls="browse-by-category" data-toggle="tab" href="#browse-by-category">
+                            <div class="text-prefix">Licensing &amp; Databases</div>
+                            <strong class="title-emphasis">Public Inspection File</strong>
+                        </a>
+                    </li>
+                </ul>
+                <div class="navbar-controls">
+                    <div class="navbar-search nav-offcanvas nav-offcanvas-top">
+                                                <form action="/find" method="POST" role="search" id="search-form-header" class="navbar-form navbar-right form-search form-search-header">
+                            <div class="input-group">
+                                <label for="txt-search" class="sr-only">Search</label>
+                                <input type="text" placeholder="Search" id="txt-search" value="" name="search" class="form-control" required>
+                                <span class="input-group-btn">
+                                    <button type="submit" class="btn btn-default">
+                                        <span class="btn-search-inner"></span>
+                                        <span class="sr-only">Submit (goes to Search results page)</span>
+                                    </button>
+                                </span>
+                            </div>
+                        </form>
+                                            </div>
+                    <button data-toggle-direction="top" data-toggle="offcanvas" class="btn navbar-btn btn-toggle-search" type="button">
+                        <span class="btn-inner btn-inner-search">Search</span>
+                    </button>
+                    <button data-toggle-direction="right" data-toggle="offcanvas" class="btn navbar-btn btn-toggle-menu" type="button">
+                        <span class="btn-inner btn-inner-menu"><span class="sr-only">Menu</span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+            <div class="navbar-secondary navbar-default yamm nav-offcanvas nav-offcanvas-right">
+                <div id="menu-secondary" class="tab-content">
+                    <div class="container tab-pane active" id="browse-by-category">
+                        <ul class="nav nav-tabs menu-secondary">
+                            <li class="dropdown dropdown-left yamm-fw">
+                                <a href="/" class="dropdown-toggle">
+                                    <span class="link-title dropdown-link-title">Home</span>
+                                </a>
+                            </li>
+                            <li class="dropdown dropdown-left yamm-fw">
+                                <a href="/about" class="dropdown-toggle">
+                                    <span class="link-title dropdown-link-title">About PIF</span>
+                                </a>
+                            </li>
+                            <li class="dropdown dropdown-left yamm-fw">
+                                <a href="/broadcasters" class="dropdown-toggle">
+                                    <span class="link-title dropdown-link-title">For Filers</span>
+                                </a>
+                            </li>
+                            <li class="dropdown dropdown-left yamm-fw">
+                                <a href="/developer" class="dropdown-toggle">
+                                    <span class="link-title dropdown-link-title">Developer</span>
+                                </a>
+                            </li>
+                            <li class="dropdown dropdown-left yamm-fw">
+                                <a href="/faq" class="dropdown-toggle">
+                                    <span class="link-title dropdown-link-title">FAQ</span>
+                                    <span class="sr-only">(Frequently Asked Questions)</span>
+                                </a>
+                            </li>
+                            <li class="dropdown dropdown-left yamm-fw">
+                                <a href="https://www.fcc.gov/sites/default/files/lms-how-to-file-pleadings-and-appeals.pdf" class="dropdown-toggle">
+                                    <span class="link-title dropdown-link-title">Filing Comments / Petitions</span>
+                                </a>
+                            </li>
+                            <li class="dropdown dropdown-left yamm-fw signin-right">
+                                <a href="/opifadmin/login" class="dropdown-toggle">
+                                    <span class="link-title dropdown-link-title">Sign in</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <!--.nav-tabs -->
+                    </div>
+                </div>
+            </div>
+             
+        <!-- .secondary-menu -->
+    </nav>
+</header>
+        <div class="clearfix"></div>
+        <main class="container" id="skiptarget1">
+            <div class="row">
+                                <div>
+                    <div class="main-content">
+                        <h2>Public Inspection Files</h2>
+                        <p>This site provides summary information about, and access to, the “public inspection file” (or “public file”) for the following types of entities:  licensed full-service radio and television broadcast stations, Class A television stations, cable television systems, direct broadcast satellite (“DBS”) providers, and satellite radio (also referred to as “Satellite Digital Audio Radio Services” or “SDARS”) licensees.</p>
+                        <p>The Commission first adopted rules requiring broadcast stations to keep a public file more than 40 years ago and certain political programming files have been public for nearly 75 years. The public file for broadcast stations contains a variety of information about each station’s  operations and service to its community of license, including information about political time sold or given away by each station, quarterly lists of the most significant programs each station aired concerning issues of importance to its community, data on ownership of each station and active applications each station has filed with the Commission.   The Commission adopted the public inspection file requirement to "make information to which the public already has a right more readily available, so that the public will be encouraged to play a more active part in dialogue with broadcast licensees."</p>
+                        <p>Cable, DBS, and SDARS entities also have public and political file requirements.  These entities’ political file requirements are substantially similar to those of television and radio broadcasters.  Apart from the political file, however, cable, DBS, and SDARS entities’ other public file requirements differ somewhat from the public file requirements applicable to broadcasters. </p>
+
+
+                        <p><a href="/about"><strong>View the complete list of the items</strong></a> that must be placed in the file.</p>
+                        <br>
+                        <hr>
+                        <h3>FIND A TV / FM / AM STATION, CABLE SYSTEM,<br>DBS PROVIDER, OR SDARS LICENSEE</h3>
+                        <p>For broadcast stations, you may enter a call sign (e.g., WXYZ), network affiliation (e.g., NBC), channel number (e.g., 26), or facility ID number (e.g., 123456).  For CABLE systems, you may enter PSID or a ZIP code.  For DBS providers or SDARS licensees, you may enter the name of the entity.</p>
+                        <br>
+                        <form action="/find" method="POST" id="home-search-form" class="form-inline" role="search" name="frmSearch">
+                            <div class="form-group">
+                                <label class="sr-only" for="home-search">Search Stations and Systems</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" id="home-search" name="search" placeholder="Search Stations and Systems" required>
+                                    <div class="input-group-btn">
+                                        <button type="submit" class="btn btn-primary">
+                                            <span class="glyphicon glyphicon-search"></span>
+                                            <span class="sr-only">Submit Search</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                        
+                    </div>
+                </div>
+                                
+            </div>
+        </main>
+        
+        <div id="helpDesk">For help or assistance please contact us at 1-877-480-3201 or 1-717-338-2824 (TTY) or you may submit requests online via <a href="https://esupport.fcc.gov/request.htm">e-support</a>.</div>
+                <footer class="page-footer" id="skiptarget3" role="contentinfo">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="row">
+                        <div class="col-md-4 col-sm-12">
+                            <div class="row">
+                                <div class="col-md-12 col-sm-6">
+                                    <address class="contact-info">
+                                        Federal Communications Commission
+                                        <br> 45 L Street NE
+                                        <br> Washington, DC 20554
+                                        <br>
+                                    </address>
+                                     <ul class="contact-info contact-phone">
+                                        <li><a href="tel:+18882255322" class="phone-link">Phone: 1-888-225-5322</a></li>
+                                        <li><a href="tel:+18444322275" class="phone-link">ASL Video Call: 1-844-432-2275</a></li>
+                                        <li><a href="tel:+18664180232" class="phone-link">Fax: 1-866-418-0232</a></li>
+                                    </ul>
+                                    <a href="https://www.fcc.gov/about/contact" class="contact-link btn-mobile" target="_blank">
+                                        Contact Us  <span class="sr-only">(opens new window)</span>
+                                    </a>
+                                    <br>
+                                    <a href="https://www.fcc.gov/visiting-fcc-facilities">Visiting FCC Facilities <span class="sr-only">(opens new window)</span>
+                                    </a>
+                                    <ul class="footer-links social-media-links">
+                                        <li><a target="_blank" title="Twitter" href="https://twitter.com/fcc" class="social-media twitter">Twitter <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" title="Facebook" href="https://www.facebook.com/FCC" class="social-media facebook">Facebook <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" title="Youtube" href="https://www.youtube.com/user/fccdotgovvideo" class="social-media youtube">Youtube <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" title="Flickr" href="https://www.flickr.com/photos/fccdotgov" class="social-media flickr">Flickr <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" title="Instagram" href="https://www.instagram.com/fcc" class="social-media instagram">Instagram <span class="sr-only">(opens new window)</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-12 col-sm-6">
+                                    <span class="fcc-seal hide-text">Seal of Federal Communications Commission</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-8 visible-md-block visible-lg-block">
+                            <div class="row">
+                                <div class="col-xs-4">
+                                   <ul class="footer-links footer-links-sitemap">
+                                        <li><a target="_blank" href="https://www.fcc.gov/general/website-notices">Website Policies &amp; Notices <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/general/privacy-policy">Privacy Policy <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/general/foia-0">FOIA <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/general/no-fear-act-data">No Fear Act Data <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/digitalstrategy">Digital Strategy <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/general/open-government-fcc">Open Government Directive <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/general/plain-writing-fcc">Plain Writing Act <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/general/rss-feeds-and-email-updates-fcc">RSS Feeds &amp; Email Updates <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/accessibility/program">Accessibility <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/vulnerability-disclosure-policy">Vulnerability Disclosure<br>Policy <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.usa.gov">USA.gov <span class="sr-only">(opens new window)</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-xs-4">
+                                    <h6 class="footer-heading">Categories</h6>
+                                    <ul class="footer-links footer-links-categories">
+                                        <li><a target="_blank" href="https://www.fcc.gov/about/overview">About the FCC <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/proceedings-actions">Proceedings &amp; Actions <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/licensing">Licensing &amp; Databases <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/reports-research">Reports &amp; Research <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/news-events">News &amp; Events <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/consumers">For Consumers <span class="sr-only">(opens new window)</span></a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-xs-4">
+                                    <h6 class="footer-heading">Bureaus &amp; Offices</h6>
+                                    <ul class="footer-links footer-links-bureaus-offices">
+                                        <li><a target="_blank" href="https://www.fcc.gov/consumer-and-governmental-affairs">Consumer <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/enforcement">Enforcement <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/inspector-general">Inspector General <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/media">Media <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/public-safety-and-homeland-security">Public Safety <span class="sr-only">(opens new window)</span></a></li>
+                                         <li><a target="_blank" href="https://www.fcc.gov/space">Space <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/wireless-telecommunications">Wireless <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/wireline-competition">Wireline <span class="sr-only">(opens new window)</span></a></li>
+                                        <li><a target="_blank" href="https://www.fcc.gov/offices-bureaus">Offices <span class="sr-only">(opens new window)</span></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+    </div>
+
+            <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+<script>
+window.jQuery || document.write('<script src="https://code.jquery.com/jquery-3.7.0.min.js"><\/script>')
+</script>
+<script src='https://api.tiles.mapbox.com/mapbox.js/v3.3.1/mapbox.js'></script>
+<script src="//api.tiles.mapbox.com/mapbox.js/plugins/leaflet-pip/v0.1.0/leaflet-pip.min.js"></script>
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js"></script> -->
+<script src="/js/vendor/bootstrap.min.js"></script>
+<script src="/js/vendor/bootstrap-toolkit.min.js"></script>
+<script src="/js/vendor/bootstrap-tabdrop.js"></script>
+<script src="/js/vendor/bootstrap-hover-dropdown.min.js"></script>
+<script src="/js/vendor/dropzone.min.js"></script>
+<script src="/js/vendor/jquery.floatThead.min.js"></script>
+<script src="/js/vendor/jquery.stickytabs.js"></script>
+<script src="/js/libs/jquery.history.js"></script>
+<script src="/js/vendor/moment.js"></script>
+<script src="/js/vendor/moment-timezone-with-data.js"></script>
+<script src="/js/vendor/daterangepicker.js"></script>
+<script src="/js/menus.js"></script>
+<script src="/js/theme.js"></script>
+<script src="/js/app.js"></script>
+<script src="//cdn.datatables.net/1.10.10/js/jquery.dataTables.min.js"></script>
+<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16888309-1', 'auto');
+  ga('send', 'pageview');
+
+  $('.menu-secondary').find('a').eq(0).addClass('active');
+    $('#entLogo, #cLogo').one('error', function() { this.src = '/img/logoMissing.png'; this.alt = 'logo not available'; });
+
+  $(function() {
+    $('.dropdown-toggle.active').attr('aria-current','page');
+  });
+
+/*
+  $('#search-form-header-not, #home-search-form-not').on('submit', function(e) {
+      e.preventDefault();
+      var vals = $(this).serializeArray();
+      window.location.href = 'find/' + vals[0]['value'] + '/page-offset-0/order-best-match/filter-[]/';
+  })
+*/  
+  //History.pushState({fID: folder_id, fPath: folder_path, fType: folder_type, pType: 'full', pUrl: "<?=$_G->url;?>"}, "FCC Public Inspection File", curl);
+
+
+</script>
+
+            
+            
+    
+    <script type="text/javascript"  src="/hDNYEtaT681enxt--m0v/rOuYzSbQcpXpQQ/PQ44bDJNCAE/CxQ/Rd1g-fQ"></script></body>
+
+</html>

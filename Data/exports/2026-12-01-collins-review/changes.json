@@ -1,0 +1,107 @@
+[
+  {
+    "sheet": "Collection",
+    "cell": "V6",
+    "value": "excluded"
+  },
+  {
+    "sheet": "Collection",
+    "cell": "Y6",
+    "value": "Batch 1: first three press releases in each campaign news-index order; same-date ties follow page order. Final sample inclusion TODO. Researcher decision 2026-12-01: Excluded because the researcher finds no mention of socialism. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "Collection",
+    "cell": "V7",
+    "value": "excluded"
+  },
+  {
+    "sheet": "Collection",
+    "cell": "Y7",
+    "value": "Batch 1: first three press releases in each campaign news-index order; same-date ties follow page order. Final sample inclusion TODO. Researcher decision 2026-12-01: Excluded because the researcher finds no mention of socialism. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C6",
+    "value": "excluded"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D6",
+    "value": "Excluded because the researcher finds no mention of socialism. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C7",
+    "value": "excluded"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D7",
+    "value": "Excluded because the researcher finds no mention of socialism. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C43",
+    "value": "excluded"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D43",
+    "value": "Excluded because the researcher finds no mention of socialism. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C44",
+    "value": "excluded"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D44",
+    "value": "Excluded because the researcher finds no mention of socialism. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "A17",
+    "value": "D-20261201-COLLINS"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "B17",
+    "value": "2026-12-01T12:00:00.000Z"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "C17",
+    "value": "eligibility"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "D17",
+    "value": "ME-SEN-SC-002; ME-SEN-SC-003"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "E17",
+    "value": "Researcher sample exclusions"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "F17",
+    "value": "Exclude both items."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "G17",
+    "value": "Researcher finds neither item mentions socialism. Preserve sources and historical coding."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "H17",
+    "value": "v0.4"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "I17",
+    "value": "No further coding unless reopened."
+  }
+]

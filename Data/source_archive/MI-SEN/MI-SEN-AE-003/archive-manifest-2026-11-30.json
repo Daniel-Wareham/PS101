@@ -1,0 +1,41 @@
+{
+  "id": "MI-SEN-AE-003",
+  "race": "MI-SEN",
+  "sheet": "Collection",
+  "url": "https://abdulforsenate.com/2026/10/mike%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Frogers-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fis-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fwatching-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fyou/",
+  "legacy": [
+    "Data/source_archive/MI-SEN/initial-search/MI-SEN-AE-003.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/MI-SEN/initial-search/MI-SEN-AE-003.txt",
+      "sha256": "b8d6491ee18cc3ce8b02fc8cad842cb73ebd0daf1b12dcba1333854aed566c3f"
+    }
+  ],
+  "limitations": [
+    "Response is unavailable/access challenge; raw response is diagnostic, not the source content.",
+    "Alternate reader text recovered; original layout/images unavailable. Reader crawl date may predate recovery date."
+  ],
+  "response": {
+    "url": "https://abdulforsenate.com/2026/10/mike%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Frogers-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fis-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fwatching-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fyou/",
+    "http_status": "403",
+    "final_url": "https://abdulforsenate.com/2026/10/mike%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Frogers-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fis-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fwatching-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fyou/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/MI-SEN/MI-SEN-AE-003/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "f13aa39f7579ce8c96807c16b8b5e2291972c9cb884c844c9dfcfb473fa113d7",
+  "page_title": "Just a moment...",
+  "status": "text recovered; original HTML blocked",
+  "metadata": {},
+  "transcript_path": "Data/transcripts/MI-SEN-AE-003-recovered-page-text-2026-11-30.txt",
+  "transcript_sha256": "b21b5ed7b4ee3685992efe6d48980e285d3968c38b591a2fc2d756134b6b3216",
+  "recovered_text_path": "Data/source_archive/MI-SEN/MI-SEN-AE-003/web-extraction-2026-11-30.txt",
+  "recovered_text_sha256": "3f915ae03104eb2a06ef704cdc29b75cca9c8112556b09546eeac52b2752abb7",
+  "reading_path": "Data/source_archive/MI-SEN/MI-SEN-AE-003/offline-reading-2026-11-30.html"
+}

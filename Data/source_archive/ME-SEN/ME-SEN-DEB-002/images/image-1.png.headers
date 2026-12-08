@@ -1,0 +1,11 @@
+HTTP/2 200 
+content-type: image/avif
+content-length: 5557
+date: Mon, 30 Nov 2026 22:28:37 GMT
+content-disposition: inline; filename=MYiLdqn-show-white-logo-FV2gZsK.avif; filename*=UTF-8''MYiLdqn-show-white-logo-FV2gZsK.avif
+cache-control: max-age=31536000
+x-cache: Miss from cloudfront
+via: 1.1 bc95e24fb29c42b6e84ed15af61ebd1e.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+x-amz-cf-id: 8xjmCcCGhvGNhQ9n71V5ofEr0DO0m3fKPMRi0aaqeAG4_RYf_7Rybg==
+

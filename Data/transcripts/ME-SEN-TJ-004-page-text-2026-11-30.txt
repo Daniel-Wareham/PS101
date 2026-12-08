@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/troyjackson207/p/DdMfMtsFDOk/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/806299391_18131608738736862_4462876183886897084_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H9hXY9DlYdQQ7kNvwH-62SC&_nc_oc=Adpmk9SnVzNRXclELyJ3fK0DiDmz1M0Fc2NQwBJU49mhWGsd1r_8xqrhnTdR7ha6K5s&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=tbbdfYQT1PJL-HjQ1-gkMQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV5agAgnqrY2RZ_zGEcfosmDgYf9gmrX9Fe7ln_v443zA&oe=6B13B659",
+  "twitter:title": "Troy Jackson (@troyjackson207) • Instagram photo",
+  "description": "1,433 likes, 150 comments - troyjackson207 on September 12, 2026: \"Folks… what this campaign is about is pretty simple.\n\nIf you work hard, you ought to be able to take your kid to the doctor.\n\nYou oughta be able to buy groceries without doing math in the damn aisle.\n\nYou oughta be able to retire with the Social Security and Medicare you paid into.\n\nAnd you oughta be able to keep more of what you earn.\n\nBillionaires shouldn't be paying less in taxes than a teacher or a logger.\n\nIt's time your hard work pays off.\n\nA union if you want one.\n\nA secure retirement.\n\nAnd a government that answers to you instead of billionaires and corporations.\n\nThat's my pledge to working Mainers.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Troy Jackson on Instagram: \"Folks… what this campaign is about is pretty simple.\n\nIf you work hard, you ought to be able to take your kid to the doctor.\n\nYou oughta be able to buy groceries without doing math in the damn aisle.\n\nYou oughta be able to retire with the Social Security and Medicare you paid into.\n\nAnd you oughta be able to keep more of what you earn.\n\nBillionaires shouldn't be paying less in taxes than a teacher or a logger.\n\nIt's time your hard work pays off.\n\nA union if you want one.\n\nA secure retirement.\n\nAnd a government that answers to you instead of billionaires and corporations.\n\nThat's my pledge to working Mainers.\"",
+  "og:image": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/806299391_18131608738736862_4462876183886897084_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H9hXY9DlYdQQ7kNvwH-62SC&_nc_oc=Adpmk9SnVzNRXclELyJ3fK0DiDmz1M0Fc2NQwBJU49mhWGsd1r_8xqrhnTdR7ha6K5s&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=tbbdfYQT1PJL-HjQ1-gkMQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV5agAgnqrY2RZ_zGEcfosmDgYf9gmrX9Fe7ln_v443zA&oe=6B13B659",
+  "og:url": "https://www.instagram.com/troyjackson207/p/DdMfMtsFDOk/",
+  "og:description": "1,433 likes, 150 comments - troyjackson207 on September 12, 2026: \"Folks… what this campaign is about is pretty simple.\n\nIf you work hard, you ought to be able to take your kid to the doctor.\n\nYou oughta be able to buy groceries without doing math in the damn aisle.\n\nYou oughta be able to retire with the Social Security and Medicare you paid into.\n\nAnd you oughta be able to keep more of what you earn.\n\nBillionaires shouldn't be paying less in taxes than a teacher or a logger.\n\nIt's time your hard work pays off.\n\nA union if you want one.\n\nA secure retirement.\n\nAnd a government that answers to you instead of billionaires and corporations.\n\nThat's my pledge to working Mainers.\". "
+}

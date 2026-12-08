@@ -1,0 +1,31 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:49 GMT
+content-type: text/html; charset=UTF-8
+x-content-type-options: nosniff
+x-xss-protection: 1
+x-fw-dynamic: TRUE
+cf-edge-cache: cache,platform=wordpress
+x-fw-version: 5.0.0
+x-fw-hash: ddh44myk7z
+x-fw-server: Flywheel/5.1.0
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+link: <https://progressactionfund.com/wp-json/>; rel="https://api.w.org/"
+link: <https://progressactionfund.com/wp-json/wp/v2/posts/10688>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://progressactionfund.com/?p=10688>; rel=shortlink
+referrer-policy: no-referrer-when-downgrade
+server: cloudflare
+x-cacheable: YES
+fastly-restarts: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=s9KU%2FwO6uRouHRVt%2F6UBAfOis%2BUUnGRnYHqEq0qGefzWIlBPpj5Iubv2ejnU9Rq2UldUERKju8M73Xd4Y8YWiOQupltLOT1yS9MapIvP8IQ1cxifwdFH29lWWOcb1SRxfi25NFcXQ26Z"}]}
+x-served-by: cache-bur-kbur8200092-BUR, cache-bur-kbur8200024-BUR
+x-cache: MISS, MISS
+x-cache-hits: 0, 0
+x-timer: S1796077727.000293,VS0,VE2254
+vary: Accept-Encoding
+x-fw-serve: TRUE
+x-fw-static: NO
+x-fw-type: FLYWHEEL_BOT
+cf-cache-status: DYNAMIC
+cf-ray: a62d4981899da63a-LAX
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,8 @@
+{
+  "url": "https://www.instagram.com/angela4congress/p/DfRH4JKlEKh/",
+  "displayed_date": "2026-11-02",
+  "summary_or_excerpt": "Caption highlights coalition and asks readers to vote by November 3.",
+  "notes": "Public caption inspected in browser; no socialist label in caption. Carousel not fully reviewed. Prior audit timestamp 2026-11-03T05:23:52Z corresponds to November 2 in Los Angeles.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

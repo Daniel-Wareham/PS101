@@ -9,7 +9,7 @@
 
 How do candidates and their opponents use the “socialist” label in campaign messaging during the 2026 midterm elections?
 
-The project will use a comparative content analysis of two congressional races.
+The project will use a comparative content analysis of three congressional races: CA-34, Maine Senate, and Michigan Senate. The researcher authorized full research on all three and a potential three-race final report on November 3, 2026.
 
 ## Importance
 
@@ -17,13 +17,16 @@ Campaigns can attach different meanings to the same ideological label. [1] Resea
 
 ## Case selection and source collection
 
-- Select two races after a short availability audit. Require a self-identified or DSA-endorsed candidate and accessible material from both sides.
-- Use the same fixed campaign window for both races: October 1–November 3, 2026.
-- Collect 30–50 items in total across both races, including candidates and opponents, from official websites, press releases, advertisements, and campaign accounts.
+- Retain all three races after the availability audit. Eligibility now includes explicit socialist/democratic-socialist self-identification, past/current DSA endorsement (including local chapters), or the researcher-authorized opponent-label comparison case Abdul El-Sayed. Keep the basis for each case explicit; inclusion does not establish El-Sayed's socialist self-identification.
+- Active shortlist as of November 3: CA-34 (Angela Gonzales-Torres / Jimmy Gomez), Maine Senate (Troy Jackson / Susan Collins), and Michigan Senate (Abdul El-Sayed / Mike Rogers). MI-12 was removed by request; NY-14 and CO-01 were removed because of expected Democratic dominance. See the availability audit and verification report.
+- Collect official campaign communications only. Exclude legislative-office communications, outside-group messages, party-committee messages and reader comments. A campaign-linked personal account can provide campaign communications, but each post must be checked for authorship and relevance.
+- Expanded source search authorized November 3: include candidate speech in debates/interviews, official social accounts, online ad creatives and publicly documented mailers/signs. Third-party hosts do not establish campaign authorship. Preserve debate moderators' words as context, not candidate label use; determine response-level units before counting. Keep unknown sponsors and incomplete materials as TODO for researcher review.
+- Prefer October 1–November 3, 2026. As authorized November 3, earlier 2026 campaign material may also be considered; retain publication dates and distinguish primary from general-election messaging. Mark current undated pages separately. Choose a common analytical window before comparing date-based frequencies.
+- Collect materials from all three races, including candidates and opponents, from official websites, press releases, advertisements, and campaign accounts. TODO: set the total sample size and allocation across six campaigns. The previous 30–50 total target applied to two races and has not yet been revised.
 - Record source URLs and publication dates, and retain copies of the material.
 - If a race lacks material, replace it using the same criteria and document the decision.
 
-The collection target follows the current deck. The earlier discussion clarified that 30–50 means the total across both races, rather than a target for each campaign.
+The existing deck's two-race scope and 30–50 total target are historical. The current three-race scope supersedes that scope; a new collection target remains TODO.
 
 ## Coding the campaign messages
 
@@ -75,7 +78,7 @@ Public campaign materials, library access, and a spreadsheet. The design does no
 
 ## Interpretation and limitations
 
-Two selected races cannot represent all midterm campaigns. Message counts reflect the collected material rather than voter exposure or persuasion. The project can identify framing patterns but cannot establish voters’ motivations or message effects. [1]
+Three selected races cannot represent all midterm campaigns. Message counts reflect the collected material rather than voter exposure or persuasion. The project can identify framing patterns but cannot establish voters’ motivations or message effects. [1]
 
 ## Generative AI disclosure and records
 

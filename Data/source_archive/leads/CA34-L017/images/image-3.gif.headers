@@ -1,0 +1,10 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:48 GMT
+content-type: image/gif
+content-length: 43
+server: openresty
+last-modified: Thu, 22 Oct 2026 20:02:13 GMT
+etag: "6ada6bc5-2b"
+expires: Tue, 01 Dec 2026 22:28:48 GMT
+cache-control: max-age=86400
+

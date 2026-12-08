@@ -1,0 +1,24 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:43 GMT
+content-type: image/jpeg
+content-length: 19332
+x-cff: B
+etag: "588346ffbc56c6989ae0751d62284b3b2f44a6d5"
+x-cache-status: HIT
+access-control-allow-origin: *
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type
+expires: Mon, 07 Dec 2026 20:31:04 GMT
+cache-control: max-age=604800
+x-img: thmbor5
+cache-tag: img
+x-cf3: H
+cf4age: 7059
+x-cf-tsc: 1796077724
+cf4ttl: 597740.562
+x-cf2: M
+accept-ranges: bytes
+server: CFS 1124
+x-cf1: 34177:fN.lax1:co:nots:cacheN.lax1-01:M
+x-cf-reqid: a3244c5e24fa8f2e33398688b944a51f
+

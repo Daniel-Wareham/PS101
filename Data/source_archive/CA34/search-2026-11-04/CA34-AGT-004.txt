@@ -1,0 +1,8 @@
+{
+  "url": "https://www.instagram.com/angela4congress/reel/De5PDOMBRq8/",
+  "displayed_date": "2026-10-24",
+  "summary_or_excerpt": "Caption discusses taxing billionaires, campaign money and wars.",
+  "notes": "Public caption inspected; no socialist label in caption. Header names angela4congress and five others; collaboration partners/payer TODO. Video not transcribed. Date from post image metadata, exact time TODO.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "ME-SEN-TJ-002",
+  "race": "ME-SEN",
+  "sheet": "Collection",
+  "url": "https://www.jacksonformaine.com/news/jackson-spends-final-days-ahead-of-election-rallying-mainers-across-the-state",
+  "legacy": [
+    "Data/source_archive/ME-SEN/ME-SEN-TJ-002",
+    "Data/transcripts/ME-SEN-TJ-002.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/93f0ef90-9fb2-4b38-aa44-21dfc1b20c5b/93f0ef90-9fb2-4b38-aa44-21dfc1b20c5b.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C0%2C1484%2C832&w=1500&s=b3b81c379875cc389ccd625ec3b6051e",
+      "http_status": "200",
+      "final_url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/93f0ef90-9fb2-4b38-aa44-21dfc1b20c5b/93f0ef90-9fb2-4b38-aa44-21dfc1b20c5b.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C0%2C1484%2C832&w=1500&s=b3b81c379875cc389ccd625ec3b6051e",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-002/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "5fff2f270239610bade535acaebbfd5a8e31c71f5fd6a57446ae7e5f6483a81c"
+    },
+    {
+      "url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/90e37624-314a-4718-9dbb-cfc2e09bece3/90e37624-314a-4718-9dbb-cfc2e09bece3.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C0%2C1864%2C1050&w=1500&s=4a0abf314fbaaccdb2b8aa2888288efe",
+      "http_status": "200",
+      "final_url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/90e37624-314a-4718-9dbb-cfc2e09bece3/90e37624-314a-4718-9dbb-cfc2e09bece3.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C0%2C1864%2C1050&w=1500&s=4a0abf314fbaaccdb2b8aa2888288efe",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-002/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "307010c3ff4883565ae5b366a30f5d9f15b9658cf2b0157b84308e0876fc1240"
+    },
+    {
+      "url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/ba879a42-1c21-4587-8068-6c99e6269981/ba879a42-1c21-4587-8068-6c99e6269981.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=f33519f3694a9dc233567ae88bbb002c",
+      "http_status": "200",
+      "final_url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/ba879a42-1c21-4587-8068-6c99e6269981/ba879a42-1c21-4587-8068-6c99e6269981.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=f33519f3694a9dc233567ae88bbb002c",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-002/images/image-3.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "af0f0894edee269c07d0af762ddb6e01e91a83e575030a2b1c8c5aefbdfae5fa"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/@troyjacksonformaine",
+    "https://www.youtube.com/@troyjacksonformaine",
+    "https://youtu.be/2__R9wyawk4?si=gdMmh10HTKZbusST",
+    "https://www.youtube.com/@troyjacksonformaine"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/transcripts/ME-SEN-TJ-002.txt",
+      "sha256": "638f1558de9967aeccd546c4519b97de96a22e5a5b41e342c73a02a38e253feb"
+    }
+  ],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.jacksonformaine.com/news/jackson-spends-final-days-ahead-of-election-rallying-mainers-across-the-state",
+    "http_status": "200",
+    "final_url": "https://www.jacksonformaine.com/news/jackson-spends-final-days-ahead-of-election-rallying-mainers-across-the-state",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-002/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "dd0a17384e4be737b77423a2c5874adee6183129318cf33dd4929ca4b76eb72a",
+  "page_title": "Jackson Spends Final Days Ahead Of Election Rallying Mainers Across The State",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Troy Jackson campaigned across Maine, spending the final days before Election day with voters. From Halloween celebrations, to canvass launches, to meet and greets and town halls, Jackson met voters…",
+    "og:title": "Jackson Spends Final Days Ahead Of Election Rallying Mainers Across The State",
+    "og:description": "Troy Jackson campaigned across Maine, spending the final days before Election day with voters. From Halloween celebrations, to canvass launches, to meet and greets and town halls, Jackson met voters…",
+    "og:type": "website",
+    "og:site_name": "Troy Jackson for Maine",
+    "og:image": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/ba879a42-1c21-4587-8068-6c99e6269981/ba879a42-1c21-4587-8068-6c99e6269981.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=f33519f3694a9dc233567ae88bbb002c",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Jackson Spends Final Days Ahead Of Election Rallying Mainers Across The State",
+    "twitter:description": "Troy Jackson campaigned across Maine, spending the final days before Election day with voters. From Halloween celebrations, to canvass launches, to meet and greets and town halls, Jackson met voters…",
+    "twitter:image": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/ba879a42-1c21-4587-8068-6c99e6269981/ba879a42-1c21-4587-8068-6c99e6269981.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=f33519f3694a9dc233567ae88bbb002c"
+  },
+  "transcript_path": "Data/transcripts/ME-SEN-TJ-002-page-text-2026-11-30.txt",
+  "transcript_sha256": "98989af86c575f7deb6887110478471272fa8b317f3e026dd6cfc1c0c90b0241",
+  "reading_path": "Data/source_archive/ME-SEN/ME-SEN-TJ-002/offline-reading-2026-11-30.html"
+}

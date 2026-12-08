@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: daiquiri/5
+date: Sun, 01 Nov 2026 13:46:27 GMT
+content-type: image/jpeg
+content-length: 107730
+access-control-allow-origin: *
+x-correlation-key: 2JSO5RWGMEAQMOD34G7ZPYTIMQ
+etag: "MSwxLjEwNC4xLDI2LjQuMSwxNzkzNTQwNzg3NjYyLHByb2R1Y3Rpb24zNDMsLixkMTJiMGI1ZC1iYjVlLTQ4OTYtOWYxZS02ZWZlODRkMjhhYTMsLg=="
+cache-control: max-age=15574339, no-transform
+last-modified: Sun, 01 Nov 2026 13:46:27 GMT
+timing-allow-origin: *
+apple-timing-app: 416 ms
+x-content-type-options: nosniff
+x-xss-protection: 0
+x-frame-options: DENY
+x-b3-traceid: cd332bf6f8cb1612
+strict-transport-security: max-age=31536000; includeSubDomains
+access-control-expose-headers: Content-Length,Content-Type,ETag,Cache-Control,Expires,Last-Modified
+x-apple-jingle-correlation-key: 2JSO5RWGMEAQMOD34G7ZPYTIMQ
+x-daiquiri-instance: daiquiri:13624002:mr85p00it-hyhk03094901:7987:26HOTFIX47:daiquiri-amp-processing-shared-int-001-mr
+x-daiquiri-debug-worker-pid: 60088
+age: 2536944
+via: https/1.1 usspk3-dccdn-lx-0103.ts.apple.com (acdn/26.17695), https/1.1 usspk3-dccdn-bx-0107.ts.apple.com (acdn/26.17695), http/1.1 usmsc2-3p-pst-019.ts.apple.com (acdn/1.17758), https/1.1 usmsc2-3p-pac-019.ts.apple.com (acdn/1.17758), https/1.1 usmsc2-3p-pfe-006.ts.apple.com (acdn/28.17863), https/1.1 uslax1-edge-mx-006.ts.apple.com (acdn/1.17758), https/1.1 uslax1-edge-fx-004.ts.apple.com (acdn/1.17758)
+x-cache: miss, miss, hit-fresh applecdn, miss applecdn, miss applecdn, miss applecdn, miss applecdn
+cdnuuid: fe8694f8-a587-476b-8661-097f13057c31-931770974
+x-daiquiri-instance: daiquiri:11338003:mr47p00it-qujn05120301:7987:26HOTFIX47:daiquiri-amp-all-l7shared-int-001-mr
+x-daiquiri-debug-worker-pid: 114602
+alt-svc: h3=":443"; ma=93600
+

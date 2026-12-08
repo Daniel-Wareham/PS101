@@ -1,0 +1,88 @@
+{
+  "id": "L003",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://www.thegatewaypundit.com/2026/10/oops-troy-jackson-campaign-mailer-features-woman-town/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://www.thegatewaypundit.com/wp-content/uploads/2026/07/troy-jackson-1200x630.jpg",
+      "http_status": "200",
+      "final_url": "https://www.thegatewaypundit.com/wp-content/uploads/2026/07/troy-jackson-1200x630.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/L003/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "459511f7162805ee16c666906c1ad6b1ee48a6fed527b0ac9257d938fad27c3b"
+    },
+    {
+      "url": "https://www.thegatewaypundit.com/wp-content/uploads/2024/06/cropped-ebd6d36a7b844709256be8fe61728918-384x384.jpeg",
+      "http_status": "200",
+      "final_url": "https://www.thegatewaypundit.com/wp-content/uploads/2024/06/cropped-ebd6d36a7b844709256be8fe61728918-384x384.jpeg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/L003/images/image-2.jpeg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "51944977eaeed30b23f133205c20b748a3151a77d3b2c3eb499f6246f22ba364"
+    },
+    {
+      "url": "https://www.thegatewaypundit.com/wp-content/uploads/2026/07/troy-jackson-1600x900.jpg",
+      "http_status": "200",
+      "final_url": "https://www.thegatewaypundit.com/wp-content/uploads/2026/07/troy-jackson-1600x900.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/L003/images/image-3.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ad94890764c7000b888cca0fd4c87ccbf719840e2979d6d10d7c9d9301e7e735"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/@GatewayPunditVideo"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.thegatewaypundit.com/2026/10/oops-troy-jackson-campaign-mailer-features-woman-town/",
+    "http_status": "200",
+    "final_url": "https://www.thegatewaypundit.com/2026/10/oops-troy-jackson-campaign-mailer-features-woman-town/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/L003/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "c3ec08e29bc06c4c3c77c026e0108e3ec70ab32728de888d07b792586e478200",
+  "page_title": "OOPS! Troy Jackson Campaign Mailer Features Woman From a Town in Maine That DOESN’T EXIST * The Gateway Pundit * by Mike LaChance Rumble",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "The Troy Jackson campaign is just not competent.",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "OOPS! Troy Jackson Campaign Mailer Features Woman From a Town in Maine That DOESN’T EXIST * The Gateway Pundit * by Mike LaChance",
+    "og:description": "The Troy Jackson campaign is just not competent.",
+    "og:url": "https://www.thegatewaypundit.com/2026/10/oops-troy-jackson-campaign-mailer-features-woman-town/",
+    "og:site_name": "The Gateway Pundit",
+    "og:image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/07/troy-jackson-1200x630.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@gatewaypundit",
+    "twitter:creator": "@gatewaypundit",
+    "twitter:title": "OOPS! Troy Jackson Campaign Mailer Features Woman From a Town in Maine That DOESN’T EXIST * The Gateway Pundit * by Mike LaChance",
+    "twitter:description": "The Troy Jackson campaign is just not competent.",
+    "twitter:image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/07/troy-jackson-1600x900.jpg"
+  },
+  "transcript_path": "Data/transcripts/L003-page-text-2026-11-30.txt",
+  "transcript_sha256": "62d13ad2602176bf0ae1f1c6fb2a700c4b3cba523e637ac641a5f3cde889e373",
+  "reading_path": "Data/source_archive/leads/L003/offline-reading-2026-11-30.html"
+}

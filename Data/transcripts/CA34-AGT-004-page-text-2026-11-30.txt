@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/angela4congress/reel/De5PDOMBRq8/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/865583862_18646333015031091_3503177261582070701_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=15ART-NAgGIQ7kNvwH7vMni&_nc_oc=Ado9tzk_glMMCNaYGKzwH0KF6KrrlziqGWn9SRGGlgcxObMhnrhpEjQ7b0CMGFK8BnM&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=1XAScJEYsTt08D6q7wxjUQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXcUzR1143VmRXbiZkPZzFh5ASzfohYH44SP0ievxDx5Q&oe=6B13DB0F",
+  "twitter:title": "Angela Gonzales-Torres (@angela4congress) • Instagram reel",
+  "description": "1,238 likes, 35 comments - angela4congress on October 24, 2026: \"I’m running to make LA more affordable for everyone by taxing billionaires, getting big money out of politics, and putting people over endless wars.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Angela Gonzales-Torres on Instagram: \"I’m running to make LA more affordable for everyone by taxing billionaires, getting big money out of politics, and putting people over endless wars.\"",
+  "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/865583862_18646333015031091_3503177261582070701_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=15ART-NAgGIQ7kNvwH7vMni&_nc_oc=Ado9tzk_glMMCNaYGKzwH0KF6KrrlziqGWn9SRGGlgcxObMhnrhpEjQ7b0CMGFK8BnM&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=1XAScJEYsTt08D6q7wxjUQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXcUzR1143VmRXbiZkPZzFh5ASzfohYH44SP0ievxDx5Q&oe=6B13DB0F",
+  "og:url": "https://www.instagram.com/angela4congress/reel/De5PDOMBRq8/",
+  "og:description": "1,238 likes, 35 comments - angela4congress on October 24, 2026: \"I’m running to make LA more affordable for everyone by taxing billionaires, getting big money out of politics, and putting people over endless wars.\". "
+}

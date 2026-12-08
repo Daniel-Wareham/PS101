@@ -1,0 +1,19 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:41 GMT
+content-type: image/jpeg
+content-length: 75879
+accept-ranges: bytes
+last-modified: Thu, 06 Aug 2026 11:41:42 GMT
+x-rgw-object-type: Normal
+etag: "8514fc225821257682944488b28abac2"
+cache-control: max-age=31536000
+x-amz-request-id: tx000003a420c6a2372d557-006b0cd926-15a905bdc-nyc3c
+vary: Origin, Access-Control-Request-Headers, Access-Control-Request-Method
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-do-cdn-uuid: d498a9c5-afb3-44fc-87d1-5f52a4cbb809
+set-cookie: __cf_bm=a9Fkv4bIvCskoYsuDnbCwCG51cexRDShVqYxap4D_1s-1796077721.5408962-1.0.1.1-5NZS_kKyHbEHk9gpXTOu6NEeyrl4xyLkxvhAzMikQYTac.nsYLURDGg8U6okLoT0vDyxSdtlH7srAz78zsdGc6Um6CZrjQ2HRbm7F5980kW2bTAYgBzE3EjCCt3aMfPv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=image.jewishinsider.com; Expires=Mon, 30 Nov 2026 22:58:41 GMT
+age: 73586
+cf-cache-status: HIT
+server: cloudflare
+cf-ray: a62d495f9b2fb103-LAX
+

@@ -1,0 +1,57 @@
+{
+  "id": "MI-L003",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://www.instagram.com/abdulelsayed/p/Deox7eroGKP/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/854479446_18646008259051587_1018065453235982287_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6Niqu2LYF8oQ7kNvwFVexrN&_nc_oc=Adoz8jdrGYPHq0xYWJf_kyrUX2fbuuC4zvrz5poeymmAkYiCYjNVsvcMuBa3aH5_Edc&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=rXQGbHrXUW7Z3II7mBIswQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXPPQcrzcmO2PbWChHh_xsOWjQYQmcb3A5Vyqidfyilvg&oe=6B13E551",
+      "http_status": "200",
+      "final_url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/854479446_18646008259051587_1018065453235982287_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6Niqu2LYF8oQ7kNvwFVexrN&_nc_oc=Adoz8jdrGYPHq0xYWJf_kyrUX2fbuuC4zvrz5poeymmAkYiCYjNVsvcMuBa3aH5_Edc&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=rXQGbHrXUW7Z3II7mBIswQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXPPQcrzcmO2PbWChHh_xsOWjQYQmcb3A5Vyqidfyilvg&oe=6B13E551",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L003/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "7d03e7add71c474fa1bb44e1ae3ee75a2043c296a52756226803c46cfb14ff0a"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [],
+  "limitations": [
+    "Social HTML/metadata may omit carousel slides, comments, or full caption. No image OCR or video transcription performed."
+  ],
+  "response": {
+    "url": "https://www.instagram.com/abdulelsayed/p/Deox7eroGKP/",
+    "http_status": "200",
+    "final_url": "https://www.instagram.com/abdulelsayed/p/Deox7eroGKP/",
+    "content_type": "text/html; charset=\"utf-8\"",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L003/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "67163171133bf63ecc7c521f628dbda43fb875206b1fa99bfb154ec4543c3e33",
+  "page_title": "Instagram Instagram Down chevron icon",
+  "status": "social page captured; post completeness TODO",
+  "metadata": {
+    "og:type": "article",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@instagram",
+    "twitter:maxage": "86400",
+    "twitter:image": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/854479446_18646008259051587_1018065453235982287_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6Niqu2LYF8oQ7kNvwFVexrN&_nc_oc=Adoz8jdrGYPHq0xYWJf_kyrUX2fbuuC4zvrz5poeymmAkYiCYjNVsvcMuBa3aH5_Edc&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=rXQGbHrXUW7Z3II7mBIswQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXPPQcrzcmO2PbWChHh_xsOWjQYQmcb3A5Vyqidfyilvg&oe=6B13E551",
+    "twitter:title": "Dr. Abdul El-Sayed (@abdulelsayed) • Instagram photos and videos",
+    "description": "624K likes, 6,125 comments - abdulelsayed on October 18, 2026: \"Michigan through and through.\". ",
+    "og:site_name": "Instagram",
+    "og:title": "Dr. Abdul El-Sayed on Instagram: \"Michigan through and through.\"",
+    "og:image": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/854479446_18646008259051587_1018065453235982287_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6Niqu2LYF8oQ7kNvwFVexrN&_nc_oc=Adoz8jdrGYPHq0xYWJf_kyrUX2fbuuC4zvrz5poeymmAkYiCYjNVsvcMuBa3aH5_Edc&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=rXQGbHrXUW7Z3II7mBIswQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXPPQcrzcmO2PbWChHh_xsOWjQYQmcb3A5Vyqidfyilvg&oe=6B13E551",
+    "og:url": "https://www.instagram.com/abdulelsayed/p/Deox7eroGKP/",
+    "og:description": "624K likes, 6,125 comments - abdulelsayed on October 18, 2026: \"Michigan through and through.\". "
+  },
+  "transcript_path": "Data/transcripts/MI-L003-page-text-2026-11-30.txt",
+  "transcript_sha256": "3e5bc9b88f81c634724238a4bf4bd24d1d74daa721fdd47f22b1355a4911ecf1",
+  "reading_path": "Data/source_archive/leads/MI-L003/offline-reading-2026-11-30.html"
+}

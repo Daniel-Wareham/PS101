@@ -1,0 +1,113 @@
+{
+  "id": "MI-L008",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://newlinesmag.com/reportage/michigan-senate-race-tests-the-power-of-islamophobia/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://newlinesmag.com/wp-content/themes/cgpolicy/images/NEW-NL-Logo-Horizontal-Black-Grey.svg",
+      "http_status": "200",
+      "final_url": "https://newlinesmag.com/wp-content/themes/cgpolicy/images/NEW-NL-Logo-Horizontal-Black-Grey.svg",
+      "content_type": "image/svg+xml",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L008/images/image-1.svg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "0d2840f15da3e5dfcbcfe68011d744f4e548b6a06b1ed1d1c3a040d2b3d00d7e"
+    },
+    {
+      "url": "https://newlinesmag.com/wp-content/themes/cgpolicy/images/NEW-NL-Logo-Black.svg",
+      "http_status": "404",
+      "final_url": "https://newlinesmag.com/wp-content/themes/cgpolicy/images/NEW-NL-Logo-Black.svg",
+      "content_type": "text/html",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L008/images/image-2.svg",
+      "reused_capture": true,
+      "saved": false
+    },
+    {
+      "url": "https://newlinesmag.com/wp-content/uploads/Minnah-Arshad-web-150x150.jpg",
+      "http_status": "200",
+      "final_url": "https://newlinesmag.com/wp-content/uploads/Minnah-Arshad-web-150x150.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L008/images/image-3.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "264e280a5eefba6435e7022b6a2096ab013b2b8bf6ace0ec5b7b04a0e38dbe2b"
+    },
+    {
+      "url": "https://newlinesmag.com/wp-content/uploads/GettyImages-2289210432-web.jpg",
+      "http_status": "200",
+      "final_url": "https://newlinesmag.com/wp-content/uploads/GettyImages-2289210432-web.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L008/images/image-4.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "7a85a11b30c86b34e71aae3c22e0c08ff53c9e90045c7c24c46ab2b95b9137b6"
+    },
+    {
+      "url": "https://newlinesmag.com/wp-content/themes/cgpolicy/images/NEW-NL-Logo-Stacked-White-Grey.svg",
+      "http_status": "200",
+      "final_url": "https://newlinesmag.com/wp-content/themes/cgpolicy/images/NEW-NL-Logo-Stacked-White-Grey.svg",
+      "content_type": "image/svg+xml",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L008/images/image-5.svg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "440372d340bdd576170a4127f9e026933c736c5e2bccc58fd6e9338dccfc8b0a"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/@newlinesmagazine"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Image unavailable: https://newlinesmag.com/wp-content/themes/cgpolicy/images/NEW-NL-Logo-Black.svg",
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://newlinesmag.com/reportage/michigan-senate-race-tests-the-power-of-islamophobia/",
+    "http_status": "200",
+    "final_url": "https://newlinesmag.com/reportage/michigan-senate-race-tests-the-power-of-islamophobia/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L008/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "818fd4d0c39b5660cc62476b888bea72ef0e02c6eadc14e23ae31f08f702c343",
+  "page_title": "Michigan Senate Race Tests the Power of Islamophobia - New Lines Magazine",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Did the barrage of attacks on Abdul El-Sayed in the final stretch of campaigning work, or did it backfire?",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Michigan Senate Race Tests the Power of Islamophobia",
+    "og:description": "Did the barrage of attacks on Abdul El-Sayed in the final stretch of campaigning work, or did it backfire?",
+    "og:url": "https://newlinesmag.com/reportage/michigan-senate-race-tests-the-power-of-islamophobia/",
+    "og:site_name": "New Lines Magazine",
+    "og:image": "https://newlinesmag.com/wp-content/uploads/GettyImages-2289210432-web.jpg",
+    "og:image:width": "1920",
+    "og:image:height": "1281",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:creator": "@newlinesmag",
+    "twitter:site": "@newlinesmag",
+    "twitter:label1": "Written by",
+    "twitter:data1": "Minnah Arshad",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "13 minutes"
+  },
+  "transcript_path": "Data/transcripts/MI-L008-page-text-2026-11-30.txt",
+  "transcript_sha256": "b9c34205137d248a641c74d1f82e2d4c33c8d47997412112c150bb3f7f15e7c4",
+  "reading_path": "Data/source_archive/leads/MI-L008/offline-reading-2026-11-30.html"
+}

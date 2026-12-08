@@ -1,0 +1,89 @@
+{
+  "changed_cells": [
+    [
+      "Collection",
+      "V6"
+    ],
+    [
+      "Collection",
+      "Y6"
+    ],
+    [
+      "Collection",
+      "V7"
+    ],
+    [
+      "Collection",
+      "Y7"
+    ],
+    [
+      "Decisions",
+      "A17"
+    ],
+    [
+      "Decisions",
+      "B17"
+    ],
+    [
+      "Decisions",
+      "C17"
+    ],
+    [
+      "Decisions",
+      "D17"
+    ],
+    [
+      "Decisions",
+      "E17"
+    ],
+    [
+      "Decisions",
+      "F17"
+    ],
+    [
+      "Decisions",
+      "G17"
+    ],
+    [
+      "Decisions",
+      "H17"
+    ],
+    [
+      "Decisions",
+      "I17"
+    ],
+    [
+      "TODO review",
+      "C6"
+    ],
+    [
+      "TODO review",
+      "D6"
+    ],
+    [
+      "TODO review",
+      "C7"
+    ],
+    [
+      "TODO review",
+      "D7"
+    ],
+    [
+      "TODO review",
+      "C43"
+    ],
+    [
+      "TODO review",
+      "D43"
+    ],
+    [
+      "TODO review",
+      "C44"
+    ],
+    [
+      "TODO review",
+      "D44"
+    ]
+  ],
+  "unrelated_values_and_styles_preserved": true
+}

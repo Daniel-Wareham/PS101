@@ -1,0 +1,84 @@
+{
+  "id": "CA34-AGT-005",
+  "race": "CA34",
+  "sheet": "Collection",
+  "url": "https://www.politicstacosandbeer.com/l-a-candidates-congress-city-hall/",
+  "legacy": [
+    "Data/source_archive/CA34/search-2026-11-04/CA34-AGT-005.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://storage.ghost.io/c/c4/77/c4771bf8-d919-4b30-ab92-2e99a5c7df9c/content/images/size/w360/2026/11/kpfk_261121_HERO.jpg",
+      "http_status": "200",
+      "final_url": "https://storage.ghost.io/c/c4/77/c4771bf8-d919-4b30-ab92-2e99a5c7df9c/content/images/size/w360/2026/11/kpfk_261121_HERO.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-AGT-005/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "403152ccfafeb10986f3e7814dd6d03ee8f4f5c50426d9eee1d795eec120c9b4"
+    },
+    {
+      "url": "https://storage.ghost.io/c/c4/77/c4771bf8-d919-4b30-ab92-2e99a5c7df9c/content/images/size/w1200/2026/09/kpfk_260926_hero2.jpg",
+      "http_status": "200",
+      "final_url": "https://storage.ghost.io/c/c4/77/c4771bf8-d919-4b30-ab92-2e99a5c7df9c/content/images/size/w1200/2026/09/kpfk_260926_hero2.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-AGT-005/images/image-2.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "e36b06e84c5c18acbec8852ee76a5c3f75bff3e8ae64721848dadb623caff5a2"
+    }
+  ],
+  "media_links": [
+    "https://storage.ghost.io/c/c4/77/c4771bf8-d919-4b30-ab92-2e99a5c7df9c/content/media/2026/09/kpfk_260926_edit.mp3"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/CA34/search-2026-11-04/CA34-AGT-005.txt",
+      "sha256": "ce84a2dc7e7f5f07db7e994ed0d2be4c7c5e46c4a494860384e3e63d1029661f"
+    }
+  ],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.politicstacosandbeer.com/l-a-candidates-congress-city-hall/",
+    "http_status": "200",
+    "final_url": "https://www.politicstacosandbeer.com/l-a-candidates-congress-city-hall/",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/CA34/CA34-AGT-005/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "83ecc45f884a578ff3f30d7cd0d540d74f9c510e7326ffae09d1f7dc0b031ee2",
+  "page_title": "L.A. Candidates: Congress & City Hall",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "The Signal revisits two L.A. races: Angela Gonzalez-Torres discusses Congress, immigration, affordability and campaign money, while Jose Ugarte discusses South L.A., public safety, housing, transit, labor and the 2028 Olympics.",
+    "og:site_name": "Politics, Tacos and Beer",
+    "og:type": "article",
+    "og:title": "L.A. Candidates: Congress & City Hall",
+    "og:description": "The Signal revisits two L.A. races: Angela Gonzalez-Torres discusses Congress, immigration, affordability and campaign money, while Jose Ugarte discusses South L.A., public safety, housing, transit, labor and the 2028 Olympics.",
+    "og:url": "https://www.politicstacosandbeer.com/l-a-candidates-congress-city-hall/",
+    "og:image": "https://storage.ghost.io/c/c4/77/c4771bf8-d919-4b30-ab92-2e99a5c7df9c/content/images/size/w1200/2026/09/kpfk_260926_hero2.jpg",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "L.A. Candidates: Congress & City Hall",
+    "twitter:description": "The Signal revisits two L.A. races: Angela Gonzalez-Torres discusses Congress, immigration, affordability and campaign money, while Jose Ugarte discusses South L.A., public safety, housing, transit, labor and the 2028 Olympics.",
+    "twitter:url": "https://www.politicstacosandbeer.com/l-a-candidates-congress-city-hall/",
+    "twitter:image": "https://storage.ghost.io/c/c4/77/c4771bf8-d919-4b30-ab92-2e99a5c7df9c/content/images/size/w1200/2026/09/kpfk_260926_hero2.jpg",
+    "twitter:label1": "Written by",
+    "twitter:data1": "Dino Gudino",
+    "twitter:label2": "Filed under",
+    "twitter:data2": "Politics, Radio",
+    "og:image:width": "1200",
+    "og:image:height": "634"
+  },
+  "transcript_path": "Data/transcripts/CA34-AGT-005-page-text-2026-11-30.txt",
+  "transcript_sha256": "5fe4ca6e458cf66ef715d522f5a4e138740ba5a6d5d497d5a458406be2b33a79",
+  "reading_path": "Data/source_archive/CA34/CA34-AGT-005/offline-reading-2026-11-30.html"
+}

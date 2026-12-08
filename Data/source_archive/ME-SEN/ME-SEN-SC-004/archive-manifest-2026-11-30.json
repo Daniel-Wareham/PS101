@@ -1,0 +1,86 @@
+{
+  "id": "ME-SEN-SC-004",
+  "race": "ME-SEN",
+  "sheet": "Collection",
+  "url": "https://politicalemails.org/messages/2401268",
+  "legacy": [
+    "Data/source_archive/ME-SEN/broader-search",
+    "Data/source_archive/ME-SEN/broader-search/collins-email-2401268.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://politicalemails.org/img/logo.svg",
+      "http_status": "200",
+      "final_url": "https://politicalemails.org/img/logo.svg",
+      "content_type": "image/svg+xml",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-004/images/image-1.svg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "e3464c1396321dd68152debec94688a3b5caf94999187b9277fb12898344ac25"
+    },
+    {
+      "url": "https://politicalemails.org/messages/2401268/share-image?v=gd-split-1-2843ef017b7875bb44d1",
+      "http_status": "200",
+      "final_url": "https://politicalemails.org/messages/2401268/share-image?v=gd-split-1-2843ef017b7875bb44d1",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-004/images/image-2.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "6e80bd9bf712d31b51be0178fa877ab46b175f9137074a88e2728f9fc2fe63c5"
+    }
+  ],
+  "media_links": [
+    "https://politicalemails.org/messages/2401268/html_body"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/collins-email-2401268.txt",
+      "sha256": "b58c665d3a4b07a89d6e4162660342170d9e3a0732f99946034d38b58995583c"
+    },
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/collins-email-2401268.html",
+      "sha256": "5c4594ef771ddbdc7fa3d374041e6104427994254c5930d2d857c1c6f67faa7b"
+    }
+  ],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://politicalemails.org/messages/2401268",
+    "http_status": "200",
+    "final_url": "https://politicalemails.org/messages/2401268",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/ME-SEN/ME-SEN-SC-004/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "679d0077c06a164b2bd4511a4e3b31841f0d9d4e3bfe779a3b38ce79a3d26886",
+  "page_title": "\n\t\t\t\t\t\t\tBernie Sanders’ backroom pick — Team Collins - Archive of Political Emails\n\t\t\t\t\t",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Email from Team Collins on September 8, 2026: Bernie Sanders’ backroom pick. Disclosures: Paid for by Collins for Senator.",
+    "og:type": "website",
+    "og:url": "https://politicalemails.org/messages/2401268",
+    "og:site_name": "Archive of Political Emails",
+    "og:title": "Bernie Sanders’ backroom pick — Team Collins",
+    "og:description": "Email from Team Collins on September 8, 2026: Bernie Sanders’ backroom pick. Disclosures: Paid for by Collins for Senator.",
+    "og:image": "https://politicalemails.org/messages/2401268/share-image?v=gd-split-1-2843ef017b7875bb44d1",
+    "og:image:alt": "Bernie Sanders’ backroom pick — Team Collins",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Bernie Sanders’ backroom pick — Team Collins",
+    "twitter:description": "Email from Team Collins on September 8, 2026: Bernie Sanders’ backroom pick. Disclosures: Paid for by Collins for Senator.",
+    "twitter:image": "https://politicalemails.org/messages/2401268/share-image?v=gd-split-1-2843ef017b7875bb44d1",
+    "twitter:image:alt": "Bernie Sanders’ backroom pick — Team Collins"
+  },
+  "transcript_path": "Data/transcripts/ME-SEN-SC-004-page-text-2026-11-30.txt",
+  "transcript_sha256": "74ff649340b4c7fea391f853922d943b6c09e506778065b403cdb639e68501cd",
+  "reading_path": "Data/source_archive/ME-SEN/ME-SEN-SC-004/offline-reading-2026-11-30.html"
+}

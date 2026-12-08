@@ -1,0 +1,9 @@
+{
+  "id": "MI-SEN-AE-002",
+  "source": "https://abdulforsenate.com/2026/09/new-ad-staccato-a-clear-coughtrast-in-michigans-senate-race/",
+  "date": "2026-09-10",
+  "observed": "",
+  "notes": "Campaign ad script inspected; healthcare costs and corporate interests. No socialist token in script. TODO: user audiovisual review, exact airing and final codes. Claims retained as campaign rhetoric, not verified facts.",
+  "capture": "Research notes only; not a full source archive",
+  "retrieved": "2026-11-03"
+}

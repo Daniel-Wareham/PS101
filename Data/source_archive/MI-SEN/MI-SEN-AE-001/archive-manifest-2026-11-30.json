@@ -1,0 +1,41 @@
+{
+  "id": "MI-SEN-AE-001",
+  "race": "MI-SEN",
+  "sheet": "Collection",
+  "url": "https://abdulforsenate.com/2026/10/new-ad-choir-calls-out-mike-rogers-smear-campaign-as-michiganders-rally-behind-abdul/",
+  "legacy": [
+    "Data/source_archive/MI-SEN/initial-search/MI-SEN-AE-001.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/MI-SEN/initial-search/MI-SEN-AE-001.txt",
+      "sha256": "0e5be90e881ec5053c65c0be0df3e4c5cfc716c69d1cac2a28be4f43abff97ba"
+    }
+  ],
+  "limitations": [
+    "Response is unavailable/access challenge; raw response is diagnostic, not the source content.",
+    "Alternate reader text recovered; original layout/images unavailable. Reader crawl date may predate recovery date."
+  ],
+  "response": {
+    "url": "https://abdulforsenate.com/2026/10/new-ad-choir-calls-out-mike-rogers-smear-campaign-as-michiganders-rally-behind-abdul/",
+    "http_status": "403",
+    "final_url": "https://abdulforsenate.com/2026/10/new-ad-choir-calls-out-mike-rogers-smear-campaign-as-michiganders-rally-behind-abdul/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/MI-SEN/MI-SEN-AE-001/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "7566e625a6aeff887f40ed27a1515708a2b1091fde98983c9dba5cce6f75098e",
+  "page_title": "Just a moment...",
+  "status": "text recovered; original HTML blocked",
+  "metadata": {},
+  "transcript_path": "Data/transcripts/MI-SEN-AE-001-recovered-page-text-2026-11-30.txt",
+  "transcript_sha256": "5f8ed743bc3df6af0b41b446fedaf4ca99c7166bc4570f6d382ed597cd287036",
+  "recovered_text_path": "Data/source_archive/MI-SEN/MI-SEN-AE-001/web-extraction-2026-11-30.txt",
+  "recovered_text_sha256": "7aa157adf37e7fd2afb5ae900d5605818e3e61f1cd6f47a6776245a933fcaeb9",
+  "reading_path": "Data/source_archive/MI-SEN/MI-SEN-AE-001/offline-reading-2026-11-30.html"
+}

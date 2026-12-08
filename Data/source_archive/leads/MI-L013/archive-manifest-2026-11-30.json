@@ -1,0 +1,79 @@
+{
+  "id": "MI-L013",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://rogersforsenate.com/news/team-rogers-blasts-opponents-with-new-video-series-titled-bad-ideas-for-michigan",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/681506cc2b7c736e58ddc008/f62c6ce5-ff21-4566-afdf-03af72e73f5e/thirdPartyMemberAvatar-681506cc2b7c736e58ddc008-b35089dd-7bbe-4daa-89db-e9266693ec0e?format=300w",
+      "http_status": "200",
+      "final_url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/681506cc2b7c736e58ddc008/f62c6ce5-ff21-4566-afdf-03af72e73f5e/thirdPartyMemberAvatar-681506cc2b7c736e58ddc008-b35089dd-7bbe-4daa-89db-e9266693ec0e?format=300w",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L013/images/image-1.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "cb8a47f66c38072c2190a12dd25cb0919c08a909927627c87ef09d7c03408625"
+    },
+    {
+      "url": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6984bc0a5fdc703922d228de/1770312532546/Screenshot+2026-02-05+at+10.36.43%E2%80%AFAM.png?format=1500w",
+      "http_status": "200",
+      "final_url": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6984bc0a5fdc703922d228de/1770312532546/Screenshot+2026-02-05+at+10.36.43%E2%80%AFAM.png?format=1500w",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L013/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ef3aec9150e2973eb33c334b74cf8a9454ff348959b3e3227ccf0e7ae6cbdc94"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://rogersforsenate.com/news/team-rogers-blasts-opponents-with-new-video-series-titled-bad-ideas-for-michigan",
+    "http_status": "200",
+    "final_url": "https://rogersforsenate.com/news/team-rogers-blasts-opponents-with-new-video-series-titled-bad-ideas-for-michigan",
+    "content_type": "text/html;charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L013/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "5aa4a219ad4027df4fbd89b7e5e3a5aff480ddd071304c173668b812406756bb",
+  "page_title": "TEAM ROGERS BLASTS OPPONENTS WITH NEW VIDEO SERIES TITLED: BAD IDEAS FOR MICHIGAN — Mike Rogers for Senate",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:site_name": "Mike Rogers for Senate",
+    "og:title": "TEAM ROGERS BLASTS OPPONENTS WITH NEW VIDEO SERIES TITLED: BAD IDEAS FOR MICHIGAN — Mike Rogers for Senate",
+    "og:latitude": "40.7207559",
+    "og:longitude": "-74.0007613",
+    "og:locality": "",
+    "og:url": "https://rogersforsenate.com/news/team-rogers-blasts-opponents-with-new-video-series-titled-bad-ideas-for-michigan",
+    "og:type": "article",
+    "og:description": "Underscores how the three socialists running for Senate are too radical for Michigan",
+    "og:image": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6984bc0a5fdc703922d228de/1770312532546/Screenshot+2026-02-05+at+10.36.43%E2%80%AFAM.png?format=1500w",
+    "og:image:width": "1179",
+    "og:image:height": "660",
+    "twitter:title": "TEAM ROGERS BLASTS OPPONENTS WITH NEW VIDEO SERIES TITLED: BAD IDEAS FOR MICHIGAN — Mike Rogers for Senate",
+    "twitter:image": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6984bc0a5fdc703922d228de/1770312532546/Screenshot+2026-02-05+at+10.36.43%E2%80%AFAM.png?format=1500w",
+    "twitter:url": "https://rogersforsenate.com/news/team-rogers-blasts-opponents-with-new-video-series-titled-bad-ideas-for-michigan",
+    "twitter:card": "summary",
+    "twitter:description": "Underscores how the three socialists running for Senate are too radical for Michigan",
+    "description": "  Underscores how the three socialists running for Senate are too radical for Michigan  "
+  },
+  "transcript_path": "Data/transcripts/MI-L013-page-text-2026-11-30.txt",
+  "transcript_sha256": "dbff545020177efedcfde4e610755604bc153c9f07cc3cf33da7c5665236f73f",
+  "reading_path": "Data/source_archive/leads/MI-L013/offline-reading-2026-11-30.html"
+}

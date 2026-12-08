@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: image/avif
+content-length: 10719
+date: Tue, 20 Oct 2026 05:51:36 GMT
+content-disposition: inline; filename=06Qi8sV-show-poster2x3-2qYELwZ.avif; filename*=UTF-8''06Qi8sV-show-poster2x3-2qYELwZ.avif
+cache-control: max-age=31536000
+x-cache: Hit from cloudfront
+via: 1.1 3a39c7c1471dfc1dead152216a37e994.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+x-amz-cf-id: dRxEx3smQK1VjSCHvEFVAv7ONDp4bY-228ZITDQcJwDq0GDG4c8Baw==
+age: 3602223
+

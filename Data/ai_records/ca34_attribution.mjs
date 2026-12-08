@@ -1,0 +1,14 @@
+import fs from 'node:fs/promises';
+import {SpreadsheetFile,FileBlob} from '@oai/artifact-tool';
+const root='/Users/danielwareham/Library/CloudStorage/OneDrive-CaliforniaInstituteofTechnology/PS101';
+const path=root+'/outputs/maine-initial/Campaign Data.xlsx';
+const w=await SpreadsheetFile.importXlsx(await FileBlob.load(path));
+const s=w.worksheets.getItem('Access and leads');
+const note=' Closer transcript review: at 83:43 expanded organization name Democratic Socialists of America appears in Angela answer. Organizational reference versus ideological self-label remains TODO; audio unverified. Answer at 84:48 about Sacramento/progressive Democrat contextually belongs to Mai Vang, not Angela. Automated no-match search was inconclusive.';
+s.getRange('F29').values=[[s.getRange('F29').values[0][0]+note]];
+await(await SpreadsheetFile.exportXlsx(w)).save(path);
+const q=x=>'"'+String(x??'').replaceAll('"','""')+'"';
+await fs.writeFile(root+'/Data/exports/2026-11-04-ca34/Access and leads.csv',s.getRange('A1:F44').values.map(r=>r.map(q).join(',')).join('\n')+'\n');
+await fs.appendFile(root+'/Data/source_archive/CA34/search-2026-11-04/followup-notes.md','\n'+note+'\n');
+await fs.copyFile('/private/tmp/ps101-template-build/ca34-attribution.mjs',root+'/Data/ai_records/ca34_attribution.mjs');
+console.log('Saved speaker-boundary and organization-name review note.');

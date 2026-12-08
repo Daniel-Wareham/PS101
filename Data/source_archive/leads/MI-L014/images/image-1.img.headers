@@ -1,0 +1,20 @@
+HTTP/2 200 
+timing-allow-origin: *
+access-control-expose-headers: Content-Length, Timing-Allow-Origin
+x-sqsp-is-public: true
+content-type: image/webp
+access-control-allow-origin: *
+cache-control: max-age=31536000,s-maxage=31536000
+via: 1.1 google, 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:44 GMT
+age: 0
+x-served-by: cache-iad-kiad7000161-IAD, cache-bur-kbur8200108-BUR
+x-cache: MISS, HIT
+x-cache-hits: 0, 1
+x-timer: S1796077724.945140,VS0,VE239
+vary: Accept-Encoding
+server-timing: time-elapsed;dur=239;desc=webp
+tracepoint: Fastly
+content-length: 708
+

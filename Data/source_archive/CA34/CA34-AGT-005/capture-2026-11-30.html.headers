@@ -1,0 +1,20 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+via: 1.1 varnish, 1.1 varnish, 1.1 varnish
+etag: W/"18cca-mGcAC1ztzVk98GiVZSfkK0SpPq0"
+server: openresty
+cache-control: public, max-age=0
+status: 200 OK
+accept-ranges: bytes
+age: 0
+date: Mon, 30 Nov 2026 22:28:38 GMT
+x-served-by: cache-ams-eham8680047-AMS, cache-ams-eham8680047-AMS, cache-ams-eham8680047-AMS, cache-bur-kbur8200026-BUR
+x-cache: MISS, HIT, MISS
+x-cache-hits: 0, 1, 0
+x-timer: S1796077718.052187,VS0,VE306
+vary: Cookie, Accept-Encoding
+x-request-id: d1786229-e971-4ee2-9c89-171adb11ef58
+ghost-fastly: true;production
+alt-svc: clear
+content-length: 101578
+

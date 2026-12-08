@@ -1,0 +1,34 @@
+{
+  "id": "CA34-L019",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://dsa-la.org/event/peace-as-policy-socialist-internationalism-in-the-next-us-congress/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [],
+  "media_links": [],
+  "legacy_files": [],
+  "limitations": [
+    "Response is unavailable/access challenge; raw response is diagnostic, not the source content.",
+    "Alternate reader text recovered; original layout/images unavailable. Reader crawl date may predate recovery date."
+  ],
+  "response": {
+    "url": "https://dsa-la.org/event/peace-as-policy-socialist-internationalism-in-the-next-us-congress/",
+    "http_status": "403",
+    "final_url": "https://dsa-la.org/event/peace-as-policy-socialist-internationalism-in-the-next-us-congress/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/CA34-L019/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "282dc123d24371e8ffe65f765942c63a9a6a74882f2cd4dd90d55aac1ed0bfe2",
+  "page_title": "Attention Required! | Cloudflare",
+  "status": "text recovered; original HTML blocked",
+  "metadata": {},
+  "transcript_path": "Data/transcripts/CA34-L019-recovered-page-text-2026-11-30.txt",
+  "transcript_sha256": "5ac1881ee68ac3b394d64b12822d3cd768244092b699c0e5925f208973e478a7",
+  "recovered_text_path": "Data/source_archive/leads/CA34-L019/web-extraction-2026-11-30.txt",
+  "recovered_text_sha256": "d0f43f0e9ca236dde7dd0bb7020c29ff82ca2231370263ada244ff2781716555",
+  "reading_path": "Data/source_archive/leads/CA34-L019/offline-reading-2026-11-30.html"
+}

@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "vnzX9H/qHDozgdae8NOvVHxTMSQTD2xS/28OqEBsFWA"
+fastly-io-transform-stats: ifsz=951555 ofsz=90351 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/r/2026/11/01/5c62d8f0-8e25-44c3-b14c-ce80c3be6946/thumbnail/1200x630/250354e67b8b5bbee7bb2ee5c9cf8051/full-episode-and-transcript-gettyimages-2300813662.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 451275
+date: Mon, 30 Nov 2026 22:28:37 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 90351
+

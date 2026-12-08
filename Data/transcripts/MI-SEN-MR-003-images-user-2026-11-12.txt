@@ -1,0 +1,13 @@
+ITEM: MI-SEN-MR-003
+REVIEWER: Daniel Wareham (user-supplied transcription/review)
+RECEIVED: 2026-11-12
+IMAGE FILE(S): image-1.jpg
+
+USER-SUPPLIED WORDING (unaltered):
+my message to democratic voters in michigan: [1:15 video]
+
+SCOPE / ATTRIBUTION NOTES:
+Visible wording: my message to democratic voters in michigan:
+Researcher indicates a 1:15 video. This records the preview image, not a transcript of the video. Video speech remains TODO. No socialist label in supplied image text.
+
+Researcher identifies image 2 and image 3 in the review index as campaign logos and directs they be ignored. Those index labels correspond to files images/image-3.png and images/image-4.png, not images/image-2.img (an author avatar). Logo files are retained, excluded from substantive image transcription.

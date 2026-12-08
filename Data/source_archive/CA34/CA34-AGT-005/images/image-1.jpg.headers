@@ -1,0 +1,22 @@
+HTTP/2 200 
+content-disposition: inline; filename="kpfk_261121_HERO.jpg"
+content-security-policy: default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox
+content-type: image/jpeg
+etag: 2346522f0018d0a16a30ea18
+last-modified: Sat, 21 Nov 2026 22:37:16 GMT
+x-request-id: a988a7bd-43ce-4a4a-9ced-3426ffd42a3a
+x-cloud-trace-context: aaa952dd12e531584378031cf93a7e1c
+x-image-processed: true
+via: 1.1 varnish, 1.1 varnish
+cache-control: public, max-age=31536000
+accept-ranges: bytes
+age: 175023
+date: Mon, 30 Nov 2026 22:28:38 GMT
+x-served-by: cache-ams-eham8680052-AMS, cache-bur-kbur8200147-BUR
+x-cache: MISS, HIT
+x-cache-hits: 0, 0
+ghost-fastly: true;storage;production
+access-control-allow-origin: *
+alt-svc: h3=":443";ma=86400,h3-29=":443";ma=86400,h3-27=":443";ma=86400
+content-length: 19651
+

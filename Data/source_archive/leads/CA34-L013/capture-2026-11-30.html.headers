@@ -1,0 +1,10 @@
+HTTP/2 429 
+cache-control: private, no-store, max-age=0
+content-type: text/html; charset=utf-8
+server: Vercel
+vary: Accept-Encoding
+x-vercel-challenge-token: 2.1796077727.60.YTdiZjVhNTBkY2NiMmUwZTcyZDRjODdjMzMzMGEyZmI7NTI4MzBiZjM7MDAyNjc3Zjc2YWVkODA2NzI2MGQ1ZTc0NDdlZTNjYWI0YzliN2IxYzszO1RtlMMlpfpQKW9Y34juimrfMhQ5kwtYqhSk+jsVie965D9Sh36ATEuctcF1TM4=.0984e1c02e27704c8fa9445f4d76e026
+x-vercel-id: sfo1::1796077727-iF3jye31nwKZkBcCTg3c0O7Ue6IHgT7f-69c1fcf6fa7c
+x-vercel-mitigated: challenge
+date: Mon, 30 Nov 2026 22:28:47 GMT
+

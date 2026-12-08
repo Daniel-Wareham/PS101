@@ -1,0 +1,93 @@
+{
+  "id": "MI-L007",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://jewishinsider.com/2026/10/united-democracy-project-aipac-michigan-senate-el-sayed-rogers/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://image.jewishinsider.com/wp-content/uploads/2026/11/30161641/GettyImages-2306875176-1-150x150.jpg",
+      "http_status": "200",
+      "final_url": "https://image.jewishinsider.com/wp-content/uploads/2026/11/30161641/GettyImages-2306875176-1-150x150.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L007/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "abdbda22e11c9a3419e8bf3f8dd2d1076e7a34c1eee03683d04d110991cddf7d"
+    },
+    {
+      "url": "https://image.jewishinsider.com/wp-content/uploads/2026/08/06074141/GettyImages-2289132290-scaled.jpg",
+      "http_status": "200",
+      "final_url": "https://image.jewishinsider.com/wp-content/uploads/2026/08/06074141/GettyImages-2289132290-scaled.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L007/images/image-2.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ff4cec2fbbc7fe1f8e99940c56465f065bb98378376480b736e6799f25e8cd2e"
+    },
+    {
+      "url": "https://image.jewishinsider.com/wp-content/uploads/2026/08/06074141/GettyImages-2289132290-1200x800.jpg",
+      "http_status": "200",
+      "final_url": "https://image.jewishinsider.com/wp-content/uploads/2026/08/06074141/GettyImages-2289132290-1200x800.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L007/images/image-3.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "5e7349cc4f35b3aed24e8c1ab432d89bdead8f977c1b1de5643ebe669969b0be"
+    }
+  ],
+  "media_links": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-PHP677J",
+    "https://everlit.audio/embeds/artl_K70XTW6lnMa?st=mini&ui_cover_art=false&ui_title_intro=Listen+now%3A&client=wp&client_version=3.3.6",
+    "https://www.youtube.com/jewishinsider"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://jewishinsider.com/2026/10/united-democracy-project-aipac-michigan-senate-el-sayed-rogers/",
+    "http_status": "200",
+    "final_url": "https://jewishinsider.com/2026/10/united-democracy-project-aipac-michigan-senate-el-sayed-rogers/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L007/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "89712ba7bcb3333befc0491399cc2e89c12fd2b9a87f94cfb2280cb8c1afb2c0",
+  "page_title": "AIPAC’s super PAC wades into Michigan Senate race",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "United Democracy Project spent nearly $100,000 on direct-mail advertisements against El-Sayed, even as reporting indicates Rogers asked AIPAC not to get involved",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "AIPAC’s super PAC wades into Michigan Senate race",
+    "og:description": "United Democracy Project spent nearly $100,000 on direct-mail advertisements against El-Sayed, even as reporting indicates Rogers asked AIPAC not to get involved",
+    "og:url": "https://jewishinsider.com/2026/10/united-democracy-project-aipac-michigan-senate-el-sayed-rogers/",
+    "og:site_name": "Jewish Insider",
+    "og:image": "https://image.jewishinsider.com/wp-content/uploads/2026/08/06074141/GettyImages-2289132290-scaled.jpg",
+    "og:image:width": "2560",
+    "og:image:height": "1707",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:creator": "@J_Insider",
+    "twitter:site": "@J_Insider",
+    "twitter:label1": "Author",
+    "twitter:data1": "Marc Rod",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "1 minute",
+    "twitter:image": "https://image.jewishinsider.com/wp-content/uploads/2026/08/06074141/GettyImages-2289132290-1200x800.jpg",
+    "twitter:description": "United Democracy Project spent nearly $100,000 on direct-mail advertisements against El-Sayed"
+  },
+  "transcript_path": "Data/transcripts/MI-L007-page-text-2026-11-30.txt",
+  "transcript_sha256": "84d685af55cd40d4741bedb4b47539b2a6f71742acb0ff0dbd98734f83149533",
+  "reading_path": "Data/source_archive/leads/MI-L007/offline-reading-2026-11-30.html"
+}

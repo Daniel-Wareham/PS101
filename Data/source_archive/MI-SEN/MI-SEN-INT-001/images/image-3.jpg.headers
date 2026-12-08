@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "SP4Hag62x3Se95KDJUPVxqiQlRRXLwHPwrXtFgtx7oY"
+fastly-io-transform-stats: ifsz=99160 ofsz=3701 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/r/2026/11/28/a7d22334-03cf-47a9-86d2-e27021716df8/thumbnail/96x96/98ab02ecf0ddaf7ea3ea109f2c3e0ed2/david-corenswet-mr-irrelevant-1280.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 113202
+date: Mon, 30 Nov 2026 22:28:36 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 3701
+

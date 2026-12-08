@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Content-Type: image/jpeg
+Content-Length: 69850
+Connection: keep-alive
+Cache-Control: max-age=31536000, public
+Date: Mon, 30 Nov 2026 22:28:38 GMT
+Edge-Control: downstream-ttl=31536000
+ETag: 2dd3a10b1b80a1f58068365252ec7532
+Expires: Tue, 30 Nov 2027 22:28:38 GMT
+Last-Modified: Thu, 22 Oct 2026 00:01:49 GMT
+Server: Apache
+X-Robots-Tag: nofollow
+X-Cache: Miss from cloudfront
+Via: 1.1 435a24ed8b3ea55ac885afa6b0850e0e.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: LAX53-P5
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: zEOM7_kaLzrMShtyE50VjHJQetN77XFpxeHKr0CrlTi4s7SlC0bQhg==
+

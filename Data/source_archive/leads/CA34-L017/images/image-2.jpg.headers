@@ -1,0 +1,26 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:48 GMT
+content-type: image/jpeg
+content-length: 265169
+server: BunnyCDN-LA1-954
+cdn-pullzone: 1529496
+cdn-requestcountrycode: US
+cache-control: public, max-age=2592000
+etag: "a7fbae8bfef70b1a07aaebf3415d699e"
+last-modified: Thu, 27 Aug 2026 17:50:28 GMT
+via: 1.1 9a2c15e5fae551ba78d35ae4b56282e8.cloudfront.net (CloudFront)
+x-amz-server-side-encryption: AES256
+x-cache: RefreshHit from cloudfront
+x-amz-cf-pop: LAX50-P5
+x-amz-cf-id: 9Gj4Po64wOugs8HuQG4YmaXhY--doN4ltkkZXhceRk6Q01TFJSCI-g==
+cdn-proxyver: 1.74
+cdn-requestpullsuccess: True
+cdn-requestpullcode: 200
+cdn-cachedat: 11/30/2026 15:47:30
+cdn-edgestorageid: 1110
+cdn-requestid: a4ff390d2007528694b8275b7672e36f
+cdn-cache: HIT
+cdn-status: 200
+cdn-requesttime: 0
+accept-ranges: bytes
+

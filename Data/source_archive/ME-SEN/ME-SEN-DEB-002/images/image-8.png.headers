@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: image/avif
+content-length: 5155
+date: Sun, 08 Nov 2026 14:05:20 GMT
+content-disposition: inline; filename=dPXg3dS-show-poster2x3-24fZ2Ik.avif; filename*=UTF-8''dPXg3dS-show-poster2x3-24fZ2Ik.avif
+cache-control: max-age=31536000
+x-cache: Hit from cloudfront
+via: 1.1 740c8c6b1c4bdda08ce2604713ded1c4.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+x-amz-cf-id: 8wo5xad0f8xcmkUuDDyYFW1oBJGiqkVwZoUWnmYKIHzPhg8hYPANaA==
+age: 1930999
+

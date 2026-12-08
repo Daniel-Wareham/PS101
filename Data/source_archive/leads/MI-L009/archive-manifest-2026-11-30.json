@@ -1,0 +1,58 @@
+{
+  "id": "MI-L009",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://votelog.org/investigations/michigan-senate-general-money",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://votelog.org/opengraph.jpg",
+      "http_status": "200",
+      "final_url": "https://votelog.org/opengraph.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L009/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "51a7eb6220684dce8cdd8dd411ccd1d6b125742091adf591fb6ac0b5a92263fb"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [],
+  "limitations": [],
+  "response": {
+    "url": "https://votelog.org/investigations/michigan-senate-general-money",
+    "http_status": "200",
+    "final_url": "https://votelog.org/investigations/michigan-senate-general-money",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L009/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "62ca8cf81d702bf36fe852ce2e6e67ecfda90dba83376331728928a7e0703723",
+  "page_title": "Michigan Senate Race 2026: Rogers vs. El-Sayed Money Tracker | VoteLog Benefiting Mike Rogers: $190,489,895 (56.6%) Benefiting Abdul El-Sayed: $146,210,138 (43.4%) Senate Leadership Fund (SLF PAC): $47,299,012 (27.6%) No Going Back PAC: $35,629,503 (20.8%) Great Lakes Conservatives Fund (GLCF, Inc.): $25,587,122 (15.0%) Americans for Prosperity Action (AFP Action): $21,305,742 (12.5%) Tfm: $15,345,805 (9.0%) America PAC: $9,179,784 (5.4%) The Sentinel Action Fund: $6,428,840 (3.8%) Empowering Black Americans PAC: $1,938,000 (1.1%) All other committees: $8,406,450 (4.9%) WinSenate: $46,544,948 (48.9%) Lower Costs Now: $8,271,873 (8.7%) LCV Victory Fund: $6,946,241 (7.3%) Defend The Vote: $4,592,976 (4.8%) Ab PAC: $3,726,283 (3.9%) Cffe PAC: $3,585,202 (3.8%) Fighting for Michigan PAC: $3,540,304 (3.7%) Planned Parenthood Votes: $2,359,792 (2.5%) All other committees: $15,545,677 (16.3%) TV/Radio: $121,879,580 (71.2%) Direct mail: $28,670,335 (16.8%) Digital ads: $9,422,806 (5.5%) Field/Canvassing: $2,321,697 (1.4%) Text/Phones: $6,803,663 (4.0%) Unclassified: $1,103,435 (0.6%) Production/Creative: $914,931 (0.5%) Consulting (other): $1,800 (0.0%) Payroll/Operations: $2,011 (0.0%) TV/Radio: $62,553,534 (65.8%) Direct mail: $3,857,413 (4.1%) Digital ads: $10,971,935 (11.5%) Field/Canvassing: $8,667,948 (9.1%) Text/Phones: $1,297,936 (1.4%) Unclassified: $5,354,020 (5.6%) Production/Creative: $2,399,116 (2.5%) Consulting (other): $11,178 (0.0%) Payroll/Operations: $216 (0.0%) Individual contributions: $15,432,313 (67.4%) PAC contributions: $1,290,277 (5.6%) Transfers from authorized cmtes: $6,163,269 (26.9%) Individual contributions: $47,199,665 (88.0%) PAC contributions: $404,658 (0.8%) Transfers from authorized cmtes: $6,030,960 (11.2%)",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "$337M so far in Michigan's 2026 Senate race between Mike Rogers (R) and Abdul El-Sayed (D): every super PAC, top donor and ad dollar, from FEC filings, updated through Election Day.",
+    "og:type": "website",
+    "og:title": "Michigan Senate Race 2026: Rogers vs. El-Sayed Money Tracker | VoteLog",
+    "og:description": "$337M so far in Michigan's 2026 Senate race between Mike Rogers (R) and Abdul El-Sayed (D): every super PAC, top donor and ad dollar, from FEC filings, updated through Election Day.",
+    "og:url": "https://votelog.org/investigations/michigan-senate-general-money",
+    "og:site_name": "VoteLog",
+    "og:locale": "en_US",
+    "og:image": "https://votelog.org/opengraph.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "VoteLog: Michigan 2026 Senate race money tracker",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Michigan Senate Race 2026: Rogers vs. El-Sayed Money Tracker | VoteLog",
+    "twitter:description": "$337M so far in Michigan's 2026 Senate race between Mike Rogers (R) and Abdul El-Sayed (D): every super PAC, top donor and ad dollar, from FEC filings, updated through Election Day.",
+    "twitter:image": "https://votelog.org/opengraph.jpg"
+  },
+  "transcript_path": "Data/transcripts/MI-L009-page-text-2026-11-30.txt",
+  "transcript_sha256": "6cc440ad9871831b2c56af5d92e4cc0ce8b5d149d035e6440d78ef5a13a75df7",
+  "reading_path": "Data/source_archive/leads/MI-L009/offline-reading-2026-11-30.html"
+}

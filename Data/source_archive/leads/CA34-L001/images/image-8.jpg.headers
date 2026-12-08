@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "mgB1ysGX8qKfZOMoeL+4Gkaya/R/zYGW1PV1zja12gk"
+fastly-io-transform-stats: ifsz=204578 ofsz=43814 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/r/2026/11/30/1decae65-69a1-442a-a86d-4d9aadd10345/thumbnail/640x360/d6827d2f5fb58ac7e444eb00fdae7ca2/cbsn-fusion-ai-is-in-a-critical-phase-as-it-exploits-tech-flaws-faster-fuels-fears-about-doom-expert-says-thumbnail.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 21455
+date: Mon, 30 Nov 2026 22:28:45 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 43814
+

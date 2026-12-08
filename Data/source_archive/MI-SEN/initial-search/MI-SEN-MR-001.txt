@@ -1,0 +1,9 @@
+{
+  "id": "MI-SEN-MR-001",
+  "source": "https://rogersforsenate.com/news/rep-posthumus-on-mike-rogers-healthcare-fix-a-patient-first-agenda",
+  "date": "2026-09-26",
+  "observed": "socialist scheme",
+  "notes": "Campaign republishes surrogate op-ed. Label targets El-Sayed healthcare plan. Attribute wording to Posthumus, not a direct Rogers quotation. TODO: final treatment, repost eligibility and deduplication.",
+  "capture": "Research notes only; not a full source archive",
+  "retrieved": "2026-11-03"
+}

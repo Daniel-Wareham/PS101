@@ -1,0 +1,56 @@
+{
+  "id": "CA34-L012",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://politicalemails.org/organizations/78?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xMyAxNDoyNzoxOSIsImlkIjoyNDA4NzQ5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOnRydWV9",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://politicalemails.org/img/open-graph-default.jpg",
+      "http_status": "200",
+      "final_url": "https://politicalemails.org/img/open-graph-default.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L012/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "b61ca346def9e663c4f9a7195b8a193060e708d0782f70f4f9a566ab5d0ee5f8"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [],
+  "limitations": [],
+  "response": {
+    "url": "https://politicalemails.org/organizations/78?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xMyAxNDoyNzoxOSIsImlkIjoyNDA4NzQ5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOnRydWV9",
+    "http_status": "200",
+    "final_url": "https://politicalemails.org/organizations/78?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xMyAxNDoyNzoxOSIsImlkIjoyNDA4NzQ5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOnRydWV9",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/CA34-L012/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "35b3a234aafed376fdd17dfcd41f61e5872cfdb9f06379c19fcada298aeb271c",
+  "page_title": "\n\t\t\t\t\t\t\tJustice Democrats Emails - Archive of Political Emails\n\t\t\t\t\t",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Browse archived emails from Justice Democrats and messages attributed to this profile or its authorized campaigns. Explore senders, dates, and paid-for disclosures.",
+    "og:type": "website",
+    "og:url": "https://politicalemails.org/organizations/78?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xMyAxNDoyNzoxOSIsImlkIjoyNDA4NzQ5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOnRydWV9",
+    "og:site_name": "Archive of Political Emails",
+    "og:title": "Justice Democrats Emails",
+    "og:description": "Browse archived emails from Justice Democrats and messages attributed to this profile or its authorized campaigns. Explore senders, dates, and paid-for disclosures.",
+    "og:image": "https://politicalemails.org/img/open-graph-default.jpg",
+    "og:image:alt": "Archive of Political Emails",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Justice Democrats Emails",
+    "twitter:description": "Browse archived emails from Justice Democrats and messages attributed to this profile or its authorized campaigns. Explore senders, dates, and paid-for disclosures.",
+    "twitter:image": "https://politicalemails.org/img/open-graph-default.jpg",
+    "twitter:image:alt": "Archive of Political Emails"
+  },
+  "transcript_path": "Data/transcripts/CA34-L012-page-text-2026-11-30.txt",
+  "transcript_sha256": "890c1aa4549ddb2d6f10ca907f72aabf0b2e0f4c597d52e12b8c38a6743162d0",
+  "reading_path": "Data/source_archive/leads/CA34-L012/offline-reading-2026-11-30.html"
+}

@@ -1,0 +1,20 @@
+HTTP/2 200 
+server: nginx
+date: Mon, 30 Nov 2026 22:28:49 GMT
+content-type: image/png
+content-length: 9673
+last-modified: Sat, 17 Oct 2026 03:08:21 GMT
+expires: Mon, 16 Oct 2028 15:08:21 GMT
+cache-control: public, max-age=63115200
+link: <https://prospect.org/wp-content/uploads/2026/09/2026_Election_logo.png>; rel="canonical"
+x-content-type-options: nosniff
+etag: "3f482a940680b1b8"
+x-bytes-saved: 17743
+vary: Accept
+alt-svc: clear
+x-nc: HIT sjc 3
+server-timing: a8c-cdn, dc;desc=sjc, cache;desc=HIT;dur=2.0
+access-control-allow-origin: *
+access-control-allow-methods: GET, HEAD
+timing-allow-origin: *
+

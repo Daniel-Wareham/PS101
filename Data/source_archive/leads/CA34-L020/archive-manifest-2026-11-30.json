@@ -1,0 +1,138 @@
+{
+  "id": "CA34-L020",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://prospect.org/2026/09/28/california-house-districts-where-democrats-are-still-fighting-each-other/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/2026_Election_logo.png?resize=780%2C299&ssl=1",
+      "http_status": "200",
+      "final_url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/2026_Election_logo.png?resize=780%2C299&ssl=1",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L020/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "17447423e981f34168eef7edf642542e0f498bf5393e16c7fc83a7f930fdafe0"
+    },
+    {
+      "url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826-4.jpg?resize=780%2C519&ssl=1",
+      "http_status": "200",
+      "final_url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826-4.jpg?resize=780%2C519&ssl=1",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L020/images/image-2.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "e7f09c63b20b340f20c99912e2711193e2d2a109aa25feaa50b43f6c14bad943"
+    },
+    {
+      "url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826-3.jpg?resize=780%2C585&ssl=1",
+      "http_status": "200",
+      "final_url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826-3.jpg?resize=780%2C585&ssl=1",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L020/images/image-3.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "409a96260c73685e1160b582dec3989386442dfd53122079740d2b27b7370114"
+    },
+    {
+      "url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826-2.jpg?resize=780%2C519&ssl=1",
+      "http_status": "200",
+      "final_url": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826-2.jpg?resize=780%2C519&ssl=1",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L020/images/image-4.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "d4a6dfae634c3513eef6136dbe12abce09c240688e3f5317f408014d75151004"
+    },
+    {
+      "url": "https://i0.wp.com/prospect.org/wp-content/uploads/2025/10/Mitch_Grummon_circle.png?resize=780%2C780&ssl=1",
+      "http_status": "200",
+      "final_url": "https://i0.wp.com/prospect.org/wp-content/uploads/2025/10/Mitch_Grummon_circle.png?resize=780%2C780&ssl=1",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L020/images/image-5.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "bc54070f3a08c7579b0438a2c8579d955de1d3c72a95dfb7d5fb696db79d65ee"
+    },
+    {
+      "url": "https://prospect.org/wp-content/uploads/2025/10/cropped-DAVID-DAYEN_CIRCLE-120x120.png",
+      "http_status": "200",
+      "final_url": "https://prospect.org/wp-content/uploads/2025/10/cropped-DAVID-DAYEN_CIRCLE-120x120.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L020/images/image-6.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "8fb0716aaea2bc546d63328c975ffcae98feebedc8cb74c2c6121b034a180a86"
+    },
+    {
+      "url": "https://prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826.png",
+      "http_status": "200",
+      "final_url": "https://prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L020/images/image-7.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "23f8ff9ad401f69651bc162318204cc065e2340a0390985c98b3cb1ea4a5d0ed"
+    }
+  ],
+  "media_links": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-NSFHBZKW",
+    "https://everlit.audio/embeds/artl_Pn5bCZq4oba?client=wp&client_version=3.3.11&ui_cover_art=false&ui_title_intro=Listen+to+this+article%3A"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://prospect.org/2026/09/28/california-house-districts-where-democrats-are-still-fighting-each-other/",
+    "http_status": "200",
+    "final_url": "https://prospect.org/2026/09/28/california-house-districts-where-democrats-are-still-fighting-each-other/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/CA34-L020/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "2b0bd12df8b5c087bfefe21f71d5eb5bb839343a41d1301804efd288f61df08f",
+  "page_title": "The House Districts Where Democrats Are Still Fighting Each Other - The American Prospect",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "There are two kinds of elections happening this November, one of them quite strange.",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "The House Districts Where Democrats Are Still Fighting Each Other - The American Prospect",
+    "og:description": "California’s Democrat-on-Democrat races mirror left-vs.-center primary battles we’ve seen across the country.",
+    "og:url": "https://prospect.org/2026/09/28/california-house-districts-where-democrats-are-still-fighting-each-other/",
+    "og:site_name": "The American Prospect",
+    "og:image": "https://prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826.png",
+    "og:image:width": "1600",
+    "og:image:height": "1200",
+    "og:image:type": "image/png",
+    "twitter:card": "summary_large_image",
+    "twitter:creator": "@theprospect",
+    "twitter:site": "@theprospect",
+    "twitter:label1": "Written by",
+    "twitter:data1": "David Dayen",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "11 minutes"
+  },
+  "transcript_path": "Data/transcripts/CA34-L020-page-text-2026-11-30.txt",
+  "transcript_sha256": "90afc3c9f54f98fdf696a83655b9808240f5a2135c153d20d59ee8b381b1155e",
+  "reading_path": "Data/source_archive/leads/CA34-L020/offline-reading-2026-11-30.html"
+}

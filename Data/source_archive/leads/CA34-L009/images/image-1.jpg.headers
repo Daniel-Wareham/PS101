@@ -1,0 +1,21 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:47 GMT
+content-type: image/jpeg
+content-length: 7459
+last-modified: Mon, 25 Jan 2021 19:06:04 GMT
+cache-control: public, max-age=172800
+expires: Wed, 02 Dec 2026 22:28:47 GMT
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-xss-protection: 1; mode=block
+access-control-allow-origin: *
+etag: "1d23-5b9be3ac57952-gzip"
+x-cacheable: YES
+set-cookie: __cf_bm=gdKgI8p1Tysx7gioCufDZyDrvoUa6bzxviQGYqOrSEc-1796077727.4723058-1.0.1.1-xunkH3zRRhWrfu_z7OBBeGE5DU1mgdgPLJ3PuNDdv0Abyj24YK7QtXJMWwnS1t1wORrVH2UT2wPrqi9zKix0ErNYVGqox1lAf_icmp00bbTByMcwVwT5YaFemrgBerXP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=congress.gov; Expires=Mon, 30 Nov 2026 22:58:47 GMT
+accept-ranges: bytes
+content-security-policy: frame-ancestors http://*.house.gov https://*.house.gov http://*.senate.gov https://*.senate.gov http://*.loc.gov https://*.loc.gov http://*.congress.gov https://congress.gov https://*.congress.gov
+age: 5611
+cf-cache-status: HIT
+server: cloudflare
+cf-ray: a62d4984b9802a89-LAX
+

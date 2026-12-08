@@ -1,0 +1,20 @@
+HTTP/2 200 
+age: 10071
+cache-control: public, max-age=0, must-revalidate
+content-security-policy: frame-ancestors 'self'
+content-type: text/html; charset=utf-8
+date: Thu, 12 Nov 2026 20:35:45 GMT
+etag: "170d05cqfcndway"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-matched-path: /_sites/[domain]/[[...slug]]
+x-powered-by: Next.js
+x-vercel-cache: STALE
+x-vercel-id: sfo1::iad1::gk2xv-1794525816984-d24fe9b1ea6f
+x-xss-protection: 0
+content-length: 648455
+

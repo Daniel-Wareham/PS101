@@ -1,0 +1,14 @@
+ITEM: MI-SEN-MR-004
+REVIEWER: Daniel Wareham (user-supplied transcription/review)
+RECEIVED: 2026-11-12
+IMAGE FILE(S): image-1.png
+
+USER-SUPPLIED WORDING (unaltered):
+democrats for mike rogers small rally. Rogers speaking in front of sign "WE HAVE A STATE TO SAVE"
+
+SCOPE / ATTRIBUTION NOTES:
+Scene description: small Democrats for Mike Rogers rally, with Rogers speaking.
+Visible sign: WE HAVE A STATE TO SAVE
+Scene description is researcher context, not a quotation from the image. No socialist label in supplied image text.
+
+Researcher identifies image 2 and image 3 in the review index as campaign logos and directs they be ignored. Those index labels correspond to files images/image-3.png and images/image-4.png, not images/image-2.img (an author avatar). Logo files are retained, excluded from substantive image transcription.

@@ -1,0 +1,97 @@
+[
+  {
+    "file": "L009-notes.txt",
+    "sha256": "10e1c84627c48f04e2066625671cf9fadb0af2d9dd665aa19c87f568faa1c8e2",
+    "bytes": 1068
+  },
+  {
+    "file": "L009-user-door-hanger.png",
+    "sha256": "68f57c0d29e1d21f30b856f8bbbb427820a5de571d1407db1b6288045d91f50f",
+    "bytes": 3819097
+  },
+  {
+    "file": "ad-index-secondary.html",
+    "sha256": "cdb9682e190a4f8aebf83074fd022c278f6aa4e04770426c79d2725f995d8aa3",
+    "bytes": 246554
+  },
+  {
+    "file": "collins-ad-metadata.txt",
+    "sha256": "e17fc380823eb0f46d6f5d289ffe4e3f450b541c07209edde9626b9f66ddedd5",
+    "bytes": 472
+  },
+  {
+    "file": "collins-cord-of-wood-transcript.txt",
+    "sha256": "243fbde0123dc8f188fa42eacf6847118ea812b83dad5b22608b46cfb2dc7d79",
+    "bytes": 731
+  },
+  {
+    "file": "collins-email-2401268.html",
+    "sha256": "5c4594ef771ddbdc7fa3d374041e6104427994254c5930d2d857c1c6f67faa7b",
+    "bytes": 20680
+  },
+  {
+    "file": "collins-email-2401268.txt",
+    "sha256": "b58c665d3a4b07a89d6e4162660342170d9e3a0732f99946034d38b58995583c",
+    "bytes": 3331
+  },
+  {
+    "file": "collins-politico-youtube-transcript.txt",
+    "sha256": "a3e71d5457f6ff417f73c1fb910865e8baac5b8affc32d12df20312a41ce44bd",
+    "bytes": 59670
+  },
+  {
+    "file": "collins-reel-caption.txt",
+    "sha256": "8a501d7c4b4f50abe1b06c53fd6642be1e7d98a7d203783befd7e2e10d80bb48",
+    "bytes": 702
+  },
+  {
+    "file": "debate-oct15-pbs.html",
+    "sha256": "ee475e19d998df9e8d553714d8d613d56d97c8a8dfd678021551ba39751bdb14",
+    "bytes": 397951
+  },
+  {
+    "file": "debate-oct6-secondary.html",
+    "sha256": "ac427c8b8c693f390763975186d45414872e0457e50b0992fa2cbf5aa7b85489",
+    "bytes": 196681
+  },
+  {
+    "file": "jackson-heart-transcript.txt",
+    "sha256": "fb36006c823f028d46ae1a123133eb14eb9d4a45919cd1428c4eeebe8dd9d52a",
+    "bytes": 674
+  },
+  {
+    "file": "jackson-instagram-caption.txt",
+    "sha256": "d465c0bc3439c219abd6065411ff6f8138c225fff55ffd1db1e8c0e04ae07c66",
+    "bytes": 1155
+  },
+  {
+    "file": "jackson-instagram-pledge.jpg",
+    "sha256": "5363c64566798e5d7df0e6b87c923adec8f8a5fcd92d9cf16eb25e54b9b087bb",
+    "bytes": 374812
+  },
+  {
+    "file": "jackson-yard-sign.jpg",
+    "sha256": "485592914e539ab7dfce0c42a0f03e8f52c21859f00770d0b0a6d2b57fd156b1",
+    "bytes": 4099159
+  },
+  {
+    "file": "mailer-report.html",
+    "sha256": "2425c3b1f2eb150c937d5bb47f8770851721e427d849583ba161eda4926a6040",
+    "bytes": 71513
+  },
+  {
+    "file": "reddit-L001-america-pac-door-hanger.png",
+    "sha256": "b6d7f06066956dd4a94045d02640679966b0bb4a70569cd78401655e22795a74",
+    "bytes": 505514
+  },
+  {
+    "file": "reddit-L001-notes.txt",
+    "sha256": "3da1603733122d3884c2b78a6fc36a3922c04add1d4152a98b3b26197713b6ef",
+    "bytes": 1716
+  },
+  {
+    "file": "reddit-L001-user-supplied.png",
+    "sha256": "4f8ddd66ef1d586d59a0bff0c7ca1103cba7c994119ceb650f319f4f99f6e7c2",
+    "bytes": 2270991
+  }
+]

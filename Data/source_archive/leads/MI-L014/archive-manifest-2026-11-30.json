@@ -1,0 +1,79 @@
+{
+  "id": "MI-L014",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://rogersforsenate.com/news/rogers-on-socialist-opponents-rally-with-bernie-sanders",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/681506cc2b7c736e58ddc008/f62c6ce5-ff21-4566-afdf-03af72e73f5e/thirdPartyMemberAvatar-681506cc2b7c736e58ddc008-b35089dd-7bbe-4daa-89db-e9266693ec0e?format=300w",
+      "http_status": "200",
+      "final_url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/681506cc2b7c736e58ddc008/f62c6ce5-ff21-4566-afdf-03af72e73f5e/thirdPartyMemberAvatar-681506cc2b7c736e58ddc008-b35089dd-7bbe-4daa-89db-e9266693ec0e?format=300w",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L014/images/image-1.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "cb8a47f66c38072c2190a12dd25cb0919c08a909927627c87ef09d7c03408625"
+    },
+    {
+      "url": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/69f79f77531e1d54be7d68c4/1777836540950/Screen+Shot+2026-05-03+at+3.50.06+PM.png?format=1500w",
+      "http_status": "200",
+      "final_url": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/69f79f77531e1d54be7d68c4/1777836540950/Screen+Shot+2026-05-03+at+3.50.06+PM.png?format=1500w",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L014/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "949a476ec0efd001ac38e30fff0ef487b6a136920e5bf864bdd9d48d5955648d"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://rogersforsenate.com/news/rogers-on-socialist-opponents-rally-with-bernie-sanders",
+    "http_status": "200",
+    "final_url": "https://rogersforsenate.com/news/rogers-on-socialist-opponents-rally-with-bernie-sanders",
+    "content_type": "text/html;charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L014/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "6620467c6be4c4965a708785af1ae737d5b0df6f4c28288fdd83a10fde3c7d25",
+  "page_title": "ROGERS ON SOCIALIST OPPONENT’S RALLY WITH BERNIE SANDERS — Mike Rogers for Senate",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:site_name": "Mike Rogers for Senate",
+    "og:title": "ROGERS ON SOCIALIST OPPONENT’S RALLY WITH BERNIE SANDERS — Mike Rogers for Senate",
+    "og:latitude": "40.7207559",
+    "og:longitude": "-74.0007613",
+    "og:locality": "",
+    "og:url": "https://rogersforsenate.com/news/rogers-on-socialist-opponents-rally-with-bernie-sanders",
+    "og:type": "article",
+    "og:description": "“Michigan Democrats are flocking to the most radical, anti-American figures imaginable.”",
+    "og:image": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/69f79f77531e1d54be7d68c4/1777836540950/Screen+Shot+2026-05-03+at+3.50.06+PM.png?format=1500w",
+    "og:image:width": "1500",
+    "og:image:height": "983",
+    "twitter:title": "ROGERS ON SOCIALIST OPPONENT’S RALLY WITH BERNIE SANDERS — Mike Rogers for Senate",
+    "twitter:image": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/69f79f77531e1d54be7d68c4/1777836540950/Screen+Shot+2026-05-03+at+3.50.06+PM.png?format=1500w",
+    "twitter:url": "https://rogersforsenate.com/news/rogers-on-socialist-opponents-rally-with-bernie-sanders",
+    "twitter:card": "summary",
+    "twitter:description": "“Michigan Democrats are flocking to the most radical, anti-American figures imaginable.”",
+    "description": "  “Michigan Democrats are flocking to the most radical, anti-American figures imaginable.”  "
+  },
+  "transcript_path": "Data/transcripts/MI-L014-page-text-2026-11-30.txt",
+  "transcript_sha256": "78843fcfcc182409cb9275b74904d63b55e305b1fccefa21063c9cc4b6ce3ea3",
+  "reading_path": "Data/source_archive/leads/MI-L014/offline-reading-2026-11-30.html"
+}

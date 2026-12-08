@@ -1,0 +1,9 @@
+{
+  "id": "MI-SEN-INT-001",
+  "source": "https://www.cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+  "date": "2026-11-01",
+  "observed": "",
+  "notes": "El-Sayed rejects socialist identification and describes himself as capitalist. TODO: segmentation, audio confirmation, candidate-versus-interviewer label coding.",
+  "capture": "Research notes only; not a full source archive",
+  "retrieved": "2026-11-03"
+}

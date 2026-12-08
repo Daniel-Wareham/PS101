@@ -1,0 +1,26 @@
+HTTP/2 301 
+age: 0
+date: Mon, 30 Nov 2026 22:28:40 GMT
+location: https://www.stopabdul.com/
+server: Squarespace
+set-cookie: crumb=BfKEj2zd3xswODMyMTMyZDJjNmE0MjE5YmRhODNlMzE5YjNmMGZh;Secure;Path=/
+strict-transport-security: max-age=15552000
+x-contextid: zTkaO8Cj/TWjCsLby
+content-length: 0
+
+HTTP/2 200 
+accept-ranges: bytes
+age: 24099
+content-type: text/html;charset=utf-8
+date: Mon, 30 Nov 2026 15:47:00 GMT
+etag: W/"352077b01cccac3a2c16194fd2bacc8e"
+expires: Thu, 01 Jan 1970 00:00:00 GMT
+server: Squarespace
+set-cookie: crumb=BecIJOp/0WZuMjg2OGQwMmVlMDQ3YmRiZjFhYjlhYmE3MDI3Y2Y1;Secure;Path=/
+strict-transport-security: max-age=15552000
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-contextid: 0amiMkkp/8an0I9R1
+x-frame-options: SAMEORIGIN
+x-frame-options: SAMEORIGIN
+

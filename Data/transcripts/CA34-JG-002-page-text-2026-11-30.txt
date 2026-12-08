@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/jimmygomezca/p/DfSN0UMKDIF/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/884550699_18639002254008419_4054472394867561386_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4mq-NewGkXkQ7kNvwHvA1mH&_nc_oc=Ado4paUyZON7VjJ6PR13-wbpCVLmA-BsPAMphUhgAh_Oc9DdFocjEJxfaRJBtCqbApk&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=3477doPV3tShCjZI9YlMIw&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU1bJK675v776oaK1nV1d4hAZMoLJkUOEhEfndmi-83Ww&oe=6B13D9D5",
+  "twitter:title": "Jimmy Gomez (@jimmygomezca) • Instagram photo",
+  "description": "86 likes, 19 comments - jimmygomezca on November 3, 2026: \"I’m the only candidate endorsed by the California Democratic Party, Planned Parenthood, Women’s March Action, California Federation of Labor, Sierra Club, End Citizens United, Nurses, Teachers and Firefighters. \n\nTime to vote and make your voice heard. It is an honor to serve the people of California's 34th Congressional District. I'll never stop fighting for you and the city and county we call home.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Jimmy Gomez on Instagram: \"I’m the only candidate endorsed by the California Democratic Party, Planned Parenthood, Women’s March Action, California Federation of Labor, Sierra Club, End Citizens United, Nurses, Teachers and Firefighters. \n\nTime to vote and make your voice heard. It is an honor to serve the people of California's 34th Congressional District. I'll never stop fighting for you and the city and county we call home.\"",
+  "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/884550699_18639002254008419_4054472394867561386_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4mq-NewGkXkQ7kNvwHvA1mH&_nc_oc=Ado4paUyZON7VjJ6PR13-wbpCVLmA-BsPAMphUhgAh_Oc9DdFocjEJxfaRJBtCqbApk&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=3477doPV3tShCjZI9YlMIw&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU1bJK675v776oaK1nV1d4hAZMoLJkUOEhEfndmi-83Ww&oe=6B13D9D5",
+  "og:url": "https://www.instagram.com/jimmygomezca/p/DfSN0UMKDIF/",
+  "og:description": "86 likes, 19 comments - jimmygomezca on November 3, 2026: \"I’m the only candidate endorsed by the California Democratic Party, Planned Parenthood, Women’s March Action, California Federation of Labor, Sierra Club, End Citizens United, Nurses, Teachers and Firefighters. \n\nTime to vote and make your voice heard. It is an honor to serve the people of California's 34th Congressional District. I'll never stop fighting for you and the city and county we call home.\". "
+}

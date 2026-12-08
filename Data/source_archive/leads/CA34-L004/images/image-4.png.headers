@@ -1,0 +1,33 @@
+HTTP/2 200 
+x-amz-id-2: IBskePsloASDSOREEfxZLAcq/LZztz9FLx47zh/VC0c+2RAFxImf+EDiA1RfT/V+qAAZnmK8yQQ=
+x-amz-request-id: S40Z0JN02GWAK1GT
+server: AmazonS3
+x-amz-meta-cache-control: max-age=31536000
+cache-control: max-age=31536000
+x-amz-meta-surrogate-key: web assets aclogo.png
+last-modified: Mon, 24 Aug 2026 17:37:08 GMT
+x-amz-version-id: null
+etag: "7c8e56771c2208dff83e6123e794ef10"
+content-type: image/png
+accept-ranges: bytes
+age: 284218
+date: Mon, 30 Nov 2026 22:28:46 GMT
+via: 1.1 varnish
+x-served-by: cache-bur-kbur8200099-BUR
+x-cache: HIT
+x-cache-hits: 0
+x-timer: S1796077726.278187,VS0,VE4
+normalized-language: en
+x-ihr-app-language: en
+x-ihr-app-country: US
+x-fastly-country: US
+geoip-country-code: US
+client.geo.latitude: 34.140
+client.geo.longitude: -118.120
+client.geo.postal_code: 91125
+strict-transport-security: max-age=31557600
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-backend: RadioEdit
+content-length: 313
+

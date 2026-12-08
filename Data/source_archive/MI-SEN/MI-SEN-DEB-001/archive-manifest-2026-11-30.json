@@ -1,0 +1,122 @@
+{
+  "id": "MI-SEN-DEB-001",
+  "race": "MI-SEN",
+  "sheet": "Collection",
+  "url": "https://www.wxyz.com/news/national-politics/america-votes/wxyz-tv-to-host-u-s-senate-debate-between-mike-rogers-and-abdul-el-sayed",
+  "legacy": [
+    "Data/source_archive/MI-SEN/initial-search/MI-SEN-DEB-001.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://cf.cdn.uplynk.com/ausw2/slices/5a3/be88c4e651db4a7dbe102614d7272948/5a3f20f0ebff49f3992c0f35e71436d0/poster_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "http_status": "200",
+      "final_url": "https://cf.cdn.uplynk.com/ausw2/slices/5a3/be88c4e651db4a7dbe102614d7272948/5a3f20f0ebff49f3992c0f35e71436d0/poster_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-DEB-001/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "e1bf4e1fad8d0169841e951cc09378682401408dbf0f4f253a322d5a3d1d9488"
+    },
+    {
+      "url": "https://ewscripps.brightspotcdn.com/dims4/default/69f8ba7/2147483647/strip/false/crop/1280x714+0+3/resize/95x53!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "http_status": "200",
+      "final_url": "https://ewscripps.brightspotcdn.com/dims4/default/69f8ba7/2147483647/strip/false/crop/1280x714+0+3/resize/95x53!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-DEB-001/images/image-2.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "292af30a8d0a6b4c304d496a53f40e7a2adf6f63aa60f154dc1d2b4bc5b1e3b2"
+    },
+    {
+      "url": "https://ewscripps.brightspotcdn.com/c3/ff/7f29bd1845388904dd1ecc6e391e/luts-2026-promo-sidebar-dated.png",
+      "http_status": "200",
+      "final_url": "https://ewscripps.brightspotcdn.com/c3/ff/7f29bd1845388904dd1ecc6e391e/luts-2026-promo-sidebar-dated.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-DEB-001/images/image-3.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "118e354972db3dcf54579697af31ac88cd74f3ea770b03818c409697ab58bf34"
+    },
+    {
+      "url": "https://ewscripps.brightspotcdn.com/dims4/default/2f12640/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "http_status": "200",
+      "final_url": "https://ewscripps.brightspotcdn.com/dims4/default/2f12640/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-DEB-001/images/image-4.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "997164d08cbf4eb6555dcabb3e81b85f227fbee71d9c7f6aecfb993fc88577a8"
+    },
+    {
+      "url": "https://ewscripps.brightspotcdn.com/dims4/default/f65a02a/2147483647/strip/true/crop/1280x720+0+0/resize/1200x675!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "http_status": "200",
+      "final_url": "https://ewscripps.brightspotcdn.com/dims4/default/f65a02a/2147483647/strip/true/crop/1280x720+0+0/resize/1200x675!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-DEB-001/images/image-5.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "84effd594b200b9af4fe8569b218101d4535498d0f3374d1bbfde5aa45ee4418"
+    }
+  ],
+  "media_links": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-FSC5",
+    "https://www.youtube.com/channel/UC6HyKpYWmX4zsy6_bJZIK7A"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/MI-SEN/initial-search/MI-SEN-DEB-001.txt",
+      "sha256": "71c6ec4005509f5b4734f821709b9c7c260486b1a0faa1b2baa16edb6de4f65b"
+    }
+  ],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.wxyz.com/news/national-politics/america-votes/wxyz-tv-to-host-u-s-senate-debate-between-mike-rogers-and-abdul-el-sayed",
+    "http_status": "200",
+    "final_url": "https://www.wxyz.com/news/national-politics/america-votes/wxyz-tv-to-host-u-s-senate-debate-between-mike-rogers-and-abdul-el-sayed",
+    "content_type": "text/html;charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/MI-SEN/MI-SEN-DEB-001/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "e0b0fedd7530aa29449d97469807b8d1bea39f2bccf68d87a9d913a3c5685171",
+  "page_title": "WATCH: U.S. Senate debate between Mike Rogers and Abdul El-Sayed",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "WXYZ-TV hosted a U.S. Senate debate between Republican Mike Rogers and Democrat Abdul El-Sayed on Wednesday evening.",
+    "og:title": "WATCH: U.S. Senate debate between Mike Rogers and Abdul El-Sayed",
+    "og:url": "https://www.wxyz.com/news/national-politics/america-votes/wxyz-tv-to-host-u-s-senate-debate-between-mike-rogers-and-abdul-el-sayed",
+    "og:image": "https://ewscripps.brightspotcdn.com/dims4/default/2f12640/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+    "og:image:url": "https://ewscripps.brightspotcdn.com/dims4/default/2f12640/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+    "og:image:secure_url": "https://ewscripps.brightspotcdn.com/dims4/default/2f12640/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:type": "image/png",
+    "og:image:alt": "poster_d67dffafa0144562b4e2414847cb33ad.jpg",
+    "og:description": "WXYZ-TV hosted a U.S. Senate debate between Republican Mike Rogers and Democrat Abdul El-Sayed on Wednesday evening. ",
+    "og:site_name": "WXYZ 7 News Detroit",
+    "og:type": "article",
+    "twitter:card": "summary_large_image",
+    "twitter:description": "WXYZ-TV hosted a U.S. Senate debate between Republican Mike Rogers and Democrat Abdul El-Sayed on Wednesday evening. ",
+    "twitter:image": "https://ewscripps.brightspotcdn.com/dims4/default/f65a02a/2147483647/strip/true/crop/1280x720+0+0/resize/1200x675!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fausw2%2Fslices%2F5a3%2Fbe88c4e651db4a7dbe102614d7272948%2F5a3f20f0ebff49f3992c0f35e71436d0%2Fposter_d67dffafa0144562b4e2414847cb33ad.jpg",
+    "twitter:image:alt": "poster_d67dffafa0144562b4e2414847cb33ad.jpg",
+    "twitter:site": "@wxyzdetroit",
+    "twitter:title": "WATCH: U.S. Senate debate between Mike Rogers and Abdul El-Sayed"
+  },
+  "transcript_path": "Data/transcripts/MI-SEN-DEB-001-page-text-2026-11-30.txt",
+  "transcript_sha256": "5e6ccb4c00ff9a9e62cfc6bb60514631bdf3bda69d66979c683cba321b584c1a",
+  "reading_path": "Data/source_archive/MI-SEN/MI-SEN-DEB-001/offline-reading-2026-11-30.html"
+}

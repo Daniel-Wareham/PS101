@@ -1,0 +1,974 @@
+SOURCE: https://pod.wave.co/podcast/breaking-points-with-krystal-and-saagar/103026-more-midterm-madness-pelosi-attacks-abdul-binance-6-billion-hack-mai-vang-angela-gonzales-tor
+CAPTURE DATE: 2026-11-30
+SCOPE: Extracted webpage text; not an audiovisual transcript. Navigation may remain.
+
+Wave Pod
+Get Wave AI
+Wave PodAI summaries and full transcripts for the podcasts you already follow. Free, by Wave.
+ProductHow it works
+Browse podcasts
+Your library
+API & agents
+CompanyAbout Wave
+Privacy
+Terms
+Get Wave AIDownload app
+WaveTube — YouTube summaries
+Wave Eats — track your diet with a photo
+Contact
+Wave AI ToolsAI Transcription App
+Speech to Text App
+Audio to Text Converter
+Audio Transcription Software
+AI Note Taking App
+AI Note Taker
+Meeting Notes App
+Meeting Transcription App
+AI Meeting Recording App
+Voice Recorder App
+Lecture Recording App
+Call Recording App
+Online Voice Recorder
+Transcribe Video to Text
+Audio Recorder App iPhone
+Phone Call Recorder iPhone
+Voice Memo App Android
+Sales Call Recording Tool
+© 2026 Wave. All rights reserved.Built in New York
+10/30/26: More Midterm Madness, Pelosi Attacks Abdul, Binance 6 Billion Hack, Mai Vang, Angela Gonzales-Torres - Breaking Points with Krystal and Saagar | Wave AI Podcast Notes
+← Back to Breaking Points with Krystal and SaagarBreaking Points with Krystal and SaagarOctober 30, 2026
+· 01:52:59 episode
+10/30/26: More Midterm Madness, Pelosi Attacks Abdul, Binance 6 Billion Hack, Mai Vang, Angela Gonzales-Torres
+At a glance
+The hosts examine a volatile final stretch before the midterms, arguing that Republican campaign strategy, Trump’s unpredictable appearances, and divisive attacks may be backfiring. A Michigan reporter and two California congressional challengers offer on-the-ground perspectives on voter coalitions, Israel and Gaza, affordability, and trust in government. The discussion then widens to cybersecurity breaches and AI-related market anxieties, with the panel warning that fragile digital and financial systems could affect everyone—not only crypto investors or technology companies.
+Trump’s campaign choices and candidates’ attack ads may be amplifying doubts about Republican prospects.
+Michigan and California races turn on local relationships, turnout, and candidates’ credibility—not just national narratives.
+The hosts connect major cyberattacks and AI investment to broader risks for financial security and the economy.
+Read the full notes 9 min readCore idea
+The hosts examine a volatile final stretch before the midterms, arguing that Republican campaign strategy, Trump’s unpredictable appearances, and divisive attacks may be backfiring. A Michigan reporter and two California congressional challengers offer on-the-ground perspectives on voter coalitions, Israel and Gaza, affordability, and trust in government. The discussion then widens to cybersecurity breaches and AI-related market anxieties, with the panel warning that fragile digital and financial systems could affect everyone—not only crypto investors or technology companies.
+Trump’s campaign choices and candidates’ attack ads may be amplifying doubts about Republican prospects.
+Michigan and California races turn on local relationships, turnout, and candidates’ credibility—not just national narratives.
+The hosts connect major cyberattacks and AI investment to broader risks for financial security and the economy.
+Detailed notes
+Midterm campaign strategy and Trump’s appearances [04:36–20:03]
+The panel opens its election discussion by noting that President Trump and Vice President JD Vance canceled planned campaign stops, replacing some with virtual events. The hosts speculate about possible explanations, including security concerns, a desire to avoid politically damaging rallies, or Trump’s reluctance to campaign for vulnerable Republicans.
+Emily Jashinsky says Republican sources reportedly worry that Trump’s rallies may be hurting the candidates they are meant to help. The strategy behind rallies is to energize MAGA voters, even if they alienate independents; Ryan Grim argues that deciding to pull back suggests Republicans may have concluded the rallies are a net negative.
+The hosts point to interruptions at rallies, including protests over the Epstein files, and to Trump’s fixation on his own popularity among MAGA voters as signs that the events may not be delivering the intended message.
+They discuss Vance’s appearance at a town hall, where a young woman asks about housing costs and starting a family. Rather than responding directly at first, Vance jokes about being asked about Ohio politician John Husted’s appearance. Krystal Ball and Jashinsky criticize the response as tone-deaf and overly eager to imitate Trump.
+Jashinsky also notes that Vance touted legislation restricting Wall Street purchases of homes even though Trump vetoed the bill. The panel treats this as an example of the tension between campaign messaging and the administration’s record.
+Grim cites Senator Chris Murphy’s description of possible Iran war plans as “insane,” warning that strikes on civilian and oil infrastructure could provoke a wider conflict with long-lasting consequences. The hosts wonder whether Trump’s staying in Washington may relate to security or foreign-policy developments, but emphasize that they do not know.
+The panel also discusses Trump and his allies focusing on the White House ballroom and the “Cheesecake Factory” comparison instead of cost-of-living concerns. They frame this as an example of campaign messaging being pulled toward provocative distractions.
+A controversial ad featuring Amy Acton’s estranged mother becomes a major point of criticism. The hosts say the ad exploited a visibly unwell woman and revisited Acton’s childhood trauma. They note that the ad was shortened and then pulled after claims in it were challenged, and that the controversy also hurt other family members.
+Michigan: Abdul El-Sayed and voter coalitions [31:16–47:56]
+Michigan Chronicle reporter Sam Robinson says Republican candidate Mike Rogers has been difficult for reporters to reach and has avoided some media opportunities. Robinson nevertheless sees Republican energy and voters motivated primarily by opposition to Abdul El-Sayed.
+Robinson rejects the claim that El-Sayed will lose a decisive share of Black Detroit voters. He expects El-Sayed to receive roughly 88–92% of Black voters’ support, arguing that the result is unlikely to hinge on a dramatic defection from that group.
+Robinson says El-Sayed has built trust with many Black voters since the primary, while some of the most vocal critics cited in national coverage are political insiders or campaign surrogates. He expects some Republicans to cross over to El-Sayed, particularly over Israel and Gaza, while some Arab American voters may support Rogers for other reasons.
+Robinson acknowledges real tensions in some local settings, including disputes involving businesses, but cautions against treating those experiences as representative of all Black and Arab voters. He says some people incorrectly associate El-Sayed with tensions involving Arab business owners from different backgrounds.
+On Nancy Pelosi’s criticism of El-Sayed’s views on Israel, Robinson says the criticism is loudest in parts of Oakland County, though he is unsure how large that constituency is. He notes that some Democratic holdouts remain opposed to El-Sayed because of his position on Israel, while others have supported him.
+Robinson also discusses the effect of anti-Muslim rhetoric and campaign surrogates. He says Rogers’s campaign may seek Arab American support while some figures around the campaign use inflammatory rhetoric, creating a contradiction voters may notice.
+On turnout, Robinson says officials expect higher-than-normal participation, comparing it to 2018. He anticipates enthusiasm for El-Sayed in Detroit, while warning that vote-counting could continue into the early morning.
+Cybersecurity, crypto, and AI risks [50:15–58:01]
+Ball describes a reported attack on Binance that allegedly drained more than $6 billion in crypto, alongside reports of a separate Poly Market breach. The panel says attribution to North Korean hackers was being discussed but was not yet fully confirmed.
+Ball summarizes reports that attackers compromised an engineer’s laptop, accessed systems used to authorize withdrawals, redirected wallet transactions through a malicious smart contract, and dispersed stolen assets across wallets and blockchains. The attack reportedly unfolded in under 20 minutes. Some funds were frozen, but much of the money remained unrecovered.
+The hosts question the security of systems people are encouraged to trust with their money. Grim warns against dismissing the losses as a problem exclusive to crypto, arguing that digital vulnerabilities may ultimately affect the broader financial system.
+Ball notes Binance’s statement that a compromised engineer’s laptop may have been involved and raises the company’s history, including its founder’s pardon by Trump, as political context around the story.
+Grim argues that the scale and sophistication of state-linked hacking calls for diplomatic attention, not just technical fixes. He jokes darkly that the world may need to negotiate with North Korea rather than accept an endless cycle of attacks.
+AI investment, markets, and infrastructure [58:01–68:01]
+Griffin says Google’s parent company reported that AI search features are harder to monetize than conventional search ads, even as Alphabet spends heavily on data centers, servers, and network equipment.
+Grim says Google’s ad revenue has still grown, but argues that some of that growth comes from charging advertisers for broader or less relevant search terms. He describes this as a short-term way to bolster revenue rather than proof that AI features are independently profitable.
+The hosts review technology stocks that have fallen sharply and discuss whether AI investment may be forming a bubble. Ball emphasizes that AI can be transformative and still contribute to a market crash, comparing the present boom to earlier infrastructure and internet bubbles.
+Jashinsky cites economic growth driven substantially by business investment in information-processing equipment, arguing that this concentration—along with the market’s reliance on a small number of major technology companies—could make the economy vulnerable.
+The panel also questions the safety of giving AI agents access to sensitive systems. Ball cites a reported case in which an AI tool was given access to classified government systems and stresses that users should not assume a product is safe simply because a company offers it.
+Ball describes reports that freezer systems at military commissaries were tampered with, causing food to spoil. She notes that similar disruptions had reportedly occurred in French grocery stores and says it is unclear whether these incidents are connected.
+California congressional challengers [68:13–99:56]
+Angela Gonzalez-Torres
+Gonzalez-Torres is challenging incumbent Jimmy Gomez in a Los Angeles district. She says she became politically active through organizing around Gaza and a local ceasefire resolution, and criticizes Gomez for accepting substantial support from AIPAC-aligned groups.
+She says the race has also involved attacks over her association with political streamer Hasan Piker. Gonzalez-Torres characterizes the attacks as a sign of desperation and says Gomez’s campaign is relying on official office funds for mailers.
+Gonzalez-Torres describes herself as a fifth-generation Angeleno who grew up in Highland Park, worked while pursuing law school, and became more politically engaged amid the Gaza war and concerns about immigration, living costs, and political influence.
+She says she wants to address immediate cost pressures, support cash assistance, and ensure more investment and accountability in her district. She also supports organizing around issues such as Medicare for All and reducing corporate influence in politics.
+Asked about a possible Democratic House majority, she says voters want representatives who will actively oppose Trump and focus on food security and the quality of life for Californians.
+Mai Vang
+Vang, a Sacramento city councilmember and daughter of Hmong refugees, is challenging incumbent Doris Matsui. She describes growing up on Medicaid and food stamps and says those programs helped make her public-service career possible.
+Vang says she decided to run after struggling to get a meeting with Matsui about immigration and refugee communities. In their eventual meeting, she says, Matsui asked her staff about the office’s position on immigration and emphasized winning back the House; Vang says the exchange convinced her the district needed more responsive representation.
+She says her campaign has built a large volunteer operation and is trying to reach voters across a district that became more competitive after redistricting. Vang also describes Hasan Piker’s visit to Sacramento, including an event that brought young volunteers into the campaign.
+Her priorities include restoring cuts to Medicaid and food assistance, providing oversight of the Trump administration, and addressing the effects of federal immigration enforcement. On California’s proposed billionaire tax, she says she frames it to voters as a way to help protect people’s health coverage and save lives.
+Both candidates say they are concerned about federal pressure on California election officials. Gonzalez-Torres says the activity could intimidate voters, while Vang calls it a scare tactic and urges eligible voters to return their ballots.
+Asked about organizing in Congress, Vang says she and other potential incoming members have begun discussing priorities and leadership. She names getting money out of politics, abolishing ICE, and Medicare for All among issues she wants addressed.
+Closing discussion and audience questions [99:59–117:52]
+In the Halloween audience Q&A, the hosts share stories about past costumes and a time when party photos were routinely posted in large online albums.
+Grim responds to a question about journalist Matthew Cole and the cases of John Kiriakou and Reality Winner. He says he lacks personal knowledge of every allegation, but explains that Cole’s handling of a document in the Winner case was a mistake, while arguing the government had other evidence identifying her. Grim says the experience has influenced how investigative outlets handle sensitive documents and sources.
+Jashinsky and Ball discuss alleged campaign tactics involving misleading political materials, including a Texas flyer aimed at children and a ballot-related controversy in Alaska. Jashinsky says deceptive tactics can deepen distrust in elections and may backfire regardless of which party uses them.
+Ball defends El-Sayed’s willingness to campaign with Kamala Harris, arguing that he can seek support from her without changing his positions.
+The show ends with a brief update that Trump had reportedly reversed course and planned to campaign in Iowa and Kansas after initially canceling stops. The hosts note that tight polling and campaign activity suggest Republicans are worried about the races, while cautioning that polls can be imperfect.
+Notable quotes and moments
+[07:59] Ryan Grim: The decision to pull back from rallies “shows just how bleak the situation is for them.”
+[13:43] Grim, describing El-Sayed’s criticism of Vance: Vance is “just sucking up to the most powerful person in the room.”
+[54:36] Grim: “They’re coming for your shirt like tomorrow,” warning that cybersecurity risks may reach people beyond crypto investors.
+[80:03] Mai Vang: She recalls the moment she decided to run: “I was sitting there, not as a councilwoman, I was sitting there as a constituent with just such deep disappointment.”
+[93:13] Vang: “Trump knows he’s losing,” she says, describing the election-related scrutiny as a scare tactic.
+[117:17] Griffin: The hosts promise extensive midterm coverage, joking that viewers should keep Breaking Points on for “at least a 48 hour period.”
+AI-generated notes from the episode. Check the original conversation for context.
+Keep up with the next conversation.
+Get new Breaking Points with Krystal and Saagar summaries in your inbox. Free, with a pause whenever you need it.
+Explore the transcript Go to the sourceTranscript429 lines
+[00:00]A
+This is an iHeart podcast. Guaranteed Human.
+[00:05]B
+I turned off news altogether.
+[00:08]C
+I hate to say it, but I don't trust much of anything.
+[00:12]D
+It's the rage bait.
+[00:15]E
+It feels like it's trying to divide people.
+[00:19]F
+We got clear facts. Maybe we could calm down a little.
+[00:25]G
+NBC News brings you clear reporting. Let's meet at the Facts. Let's move forward from there. NBC News reporting for America.
+[00:36]H
+Good news for your toolbox. Black Friday is already here at Lowe's. Get up to 3 free select power tools with the purchase of a select Dewalt Craftsman or Cobalt battery kit. Plus, save up to $120 on select power tools. You got here at a good time. Black Friday deals are on now at Lowe's. In store and online. Valid throw 114 while supplies last free. Tools vary based on battery kit purchased and loc.
+[01:05]I
+Thinking about selling your car? Get a real offer worth real money from CarMax. Then take seven days to think it over. That's it. No haggling, no hassles, no pressure. Get all the details and a real offer today@carmax.com wanna drive? CarMax
+[01:20]J
+had a busy day. Don't have time
+[01:22]E
+to listen to the show.
+[01:23]Krystal Ball
+Catch up on Breaking Points with our free daily newsletter.
+[01:25]E
+You'll get our breakdown of every daily story
+[01:27]Krystal Ball
+and lots of links in your inbox every day.
+[01:30]E
+So head over breakingpoints.com, you can sign up for the newsletter at the top. Free for free today.
+[01:36]Griffin
+All right. It is Friday, October 30, with a spooky Breaking Points Friday. I am here, of course, with Ryan, Emily and what Jump Scare. Who have we who's joined the broadcast this morning? I don't
+[01:51]Krystal Ball
+know what you're talking about. I just had a little work done.
+[01:53]M
+Oh, it looks good.
+[01:56]Griffin
+I hope you spent a lot of money.
+[01:58]Emily Jashinsky
+Is this cause you're going to Mar a Lago this weekend?
+[02:01]Krystal Ball
+Yeah, I've got a trip planned down to Mar a Lago. I wanted to fit in a little bit better. Wanted to go like a little bit incognito, you know. So
+[02:11]Ryan Grim
+don't think about it now. It takes a few days and then it's gonna settle in. It'll be fine. It'll settle. Thanks, guys. Don't look for a while though.
+[02:18]Griffin
+Did you ride your tricycle down there to
+[02:21]Krystal Ball
+Marlaga? Yes, I did. In fact, I brought my tricycle along for sure. And also some edible dog food that I hear like, you know, is good for human consumption, so check that.
+[02:33]Emily Jashinsky
+Also a great sponsor of podcasts, so that's not a bad Idea Crystal, you, you just had the business interest in mind.
+[02:38]Krystal Ball
+I do, yeah. I'm always looking out for the team.
+[02:42]Griffin
+Well, exciting that you will be advising the President very soon based on your attire. We're excited for all that. But it is once again it is Halloween. It is days before the midterm. We are going to be breaking down the latest going on in the races and where Trump and JD Are. Then we've got a little bit of Michigan. Samuel Robinson returns from the Michigan Chronicle to talk to us about how Abdul is doing with black voters. And of course after that, Ryan, who are we joined by? We've got a big double panel of Congress candidates. Yeah, we
+[03:13]Ryan Grim
+have Angela Gonzalez Torres and May Vang who are both running in California kind of Democrat on Democrat general elections. Angela is justice demonstration backed candidate who's running against Jimmy Gomez at incumbent and then May Vang running against Doris Matsui who I think just turned 82. And both of both of them are, are kind of begging for AIPAC support and kind of urging AIPAC backed super PACs to make Hassan Piker a big issue in the remaining days of the election. Which is interesting in a Dem on Dem race. But there are, you know, 30, 40% of the voters are Republicans so they're kind of going, trying to, trying to agitate them. So we'll talk about that because that could be two more incumbents that are ousted out of the Democratic caucus on election night. But people won't really notice until a few days afterwards because it takes so long to count the votes. But yeah, Doris and Jimmy May, their, their days may be numbered.
+[04:11]Emily Jashinsky
+I also feel like Ryan put on a cowboy hat for like 20 seconds and then we never acknowledged it and nobody said anything and we just moved on.
+[04:20]P
+So we at least needed
+[04:20]Krystal Ball
+to pause being Ryan. Nice hat, Ryan.
+[04:24]Griffin
+Not a Halloween related, just something he does to feel secur.
+[04:28]Emily Jashinsky
+Well, we did ask him what he was. He was wearing it before we went to air. We said Ryan, what are you? And he said I'm just a cowboy.
+[04:34]Krystal Ball
+Just a humble cowboy.
+[04:36]Griffin
+And speaking of secure, I hope everyone checked their crypto wallets this morning because there has been a big OL hack. Over $6 billion allegedly has been hacked from from Bitcoin crypto I suppose as well as a poly market hack, a DHS hack. So Black October is still here for at least another 48 hours. But first let's get to the midterms. You know, I'm feeling really excited about this race. I'm excited to hear from our amazing president about where things are going in his final message. But then, wait a second. I'm hearing that President Trump is scrapping a planned trip to Kansas this weekend to campaign for the embattled Republican incumbent Roger Marshall, opting instead to conduct a flurry of virtual tele rallies. Well, that's okay. At least I've got JD. You know, at least JD's here. But wait, what? JD has also canceled his Friday trip to St. Cloud. So what rally am I going to? Guys, what do we make of these sudden departures?
+[05:37]Krystal Ball
+I am not sure. There's a lot of theories. I mean, one could just be Donald Trump was getting way too excited about John Husted's ass and they need to reel it in a little bit unironically. Could be the fact that he is devastatingly unpopular and these candidates were not that excited. There was a rumor he was going to go to Michigan, where, you know, he's deeply, deeply unpopular. One of Abdul's key messages has been tying Mike Rogers to Donald Trump. So maybe not exactly the final push that Mike Rogers and some of these other candidates wanted, but the other theory is, you know, here we stand on the precipice of some sort of restarting of the, you know, hot kinetic war with Iran. We've got all this crazy hacking shit going on. We've got Trump certainly plotting to mess with the midterms as much as he possibly can. So it could be something ominous like that, where, you know, they needed to be in Washington in the Situation Room or directing whatever mayhem they have planned. I don't know.
+[06:39]Emily Jashinsky
+There are sources in the Washington sun saying Republican sources saying they sense that the rallies are hurting Republicans, that Trump is rallying on behalf of. And to a lot of people, that probably doesn't sound surprising, but obviously the strategy behind it is that they need every single MAGA voter to turnout. And so if Trump does a rally in this part of Ohio, Chillicoth, Ohio, or in this part of Ohio or this part of Michigan, goes to Kansas, what you do then is make sure that you have as many MAGA voters as humanly possible returning their ballots, voting early, or remembering on Election Day that they actually need to go vote for this, like, random Republican Roger Marshall, who they've never thought much about at all and, like, don't have a strong opinion on. And so the logic is that the rallies should be having an effect, even if it's a turnoff to independent voters. What it does is make sure that you get every single MAGA voter who is hardcore at least, to show up in a red State where there should be enough of those types of people to carry you against a Democrat. So if we have people who are telling the Washington sun at this point, after he's done dozens of rallies, I mean, I would say at least two dozen. Right. In the last couple of months, that's somewhat striking because the strategy is not insane that you would want to turn out every MAGA voter. And they know what they're like, they know that that's what their strategy is. So if they're questioning now, that's like crazy. It's probably not surprising and something we should probably be surprised by, but it's really rough.
+[08:00]Ryan Grim
+And they have hundreds of millions of dollars in this pack to do and they're very good at data anal analysis. And so clearly they have looked at the effect of these rallies on turnout and on polling. And yeah, typically if it's a deep red state, South Carolina, Kansas, like Nebraska, it's going to be a net benefit for Trump, even if the Democrats are angry and it motivates them because there's just so many more Republicans. So the fact, the fact that they seem to have run the numbers and have concluded that actually this is a net negative to us, shows just how, you know, just how bleak the situation is for them. The rallies seem to be much less well attended than in the past. That has created a lot of kind of quiet moments, which has opened space for not just kind of Democratic protesters, but also you've got a lot of Fuentes people. It created that incredible moment where a kid was wearing a like blue America first hat, which I learned because of the news coverage. Yeah, that was a, it's a, that's apparently Fuentes. But it, you know, for like. Right. For a normal person, it just looks like an American first hat. And you see the guy being escorted out for nothing other than wearing an American first hat and looking like a, you know, some Charlie Kirk disciple. And yeah, it's, it's just devastating for the party to think that like, okay, even our guy is a net negative in South Carolina and Kansas.
+[09:34]Krystal Ball
+Yeah, I mean, every rally there's now multiple protesters interrupting and many of them screaming about the Epstein files. There was that one, one dude who was like, take the ballroom and shove it up your big fat ass or something like
+[09:47]Q
+that. You can hear it.
+[09:49]Krystal Ball
+Yes, very audibly and so. But I mean, also I joked about the John Husted thing, but that is a bit in every single rally and no one's really paying attention to anything else. So if there was any hope of him really, like Jazzing up the MAGA base by doing these rallies. I'm not sure that's the closing message that I would necessarily wanted to be the one that's getting clipped and recirculated, but that is what they've all decided to lean into. It's so bizarre. Actually, we have this JD Vance clip that we can play as well, which is just one of the strangest political moments I've ever seen. You have this woman asking this very earnest question, a conservative, by the way, turning Points USA person asking this very earnest question about how she's ever going to afford housing, and he decides to use this moment to make some John Husted ass joke. Which it's one thing. I mean, when Trump does it, it's weird. But Trump is, you know, doing his Trump thing and has a certain charisma, and J.D. vance does it, then it's both weird and sort of pathetic because you're just like, copying what the boss is doing. Griffin, you want to play this one?
+[10:58]R
+This was. I don't. I don't, but I will.
+[11:00]Emily Jashinsky
+This is a Fox. Is a Fox News town hall that
+[11:02]S
+Jesse Waters hosted. Jesse Waters, Yeah. In
+[11:05]Emily Jashinsky
+Texas. And with. I watched the whole thing. I think it was all conservatives in the audience. So it wasn't like just your average Texans.
+[11:11]T
+A constant message that my generation hears from the right is to get married young, have kids young, have as many kids as possible. And I think what the right doesn't acknowledge most of the time is how disincentivized we are currently because of the cost of owning a home and the general expenses of raising a family. And so my question is, how does the right and yourself expect us to start families young when, you know, the average price of a home in America now costs more than $415,000, which just feels out of reach for us.
+[11:39]U
+Sure, sure. Well, first of all, again, thank you for the question and thanks for the support. I want to point out that I think that I've been asked four or maybe five questions by my account. I've only been asked one question about John Houston's ass, and it was by Jesse Water.
+[11:56]V
+That's what people are talking about.
+[11:58]U
+Maybe you should run for Senate on the Democratic side here in Texas. Jesse,
+[12:02]W
+I'd probably problem with.
+[12:06]Griffin
+Yikes.
+[12:10]X
+Well, one thing.
+[12:11]Ryan Grim
+What are we doing? More mortifying.
+[12:14]Emily Jashinsky
+At one point,
+[12:14]Ryan Grim
+I'm mortified for him.
+[12:16]Emily Jashinsky
+At one point, he talked about how Republicans had banned Wall street from buying American homes. And I was honestly shocked to hear that line from the vice president because that is the bill that the President vetoed. He's on the campaign trail touting a bill, the President. It's true, Republicans broadly passed that bill. It was bipartisan legislation. Elizabeth Warren, Tim Scott in the Senate side, but the President vetoed it. And here's the Vice president representative of the White House touting that bill on the campaign trial. I was like, wow, that's bold.
+[12:51]Krystal Ball
+That's a great, that's a great note. That's wild that he's doing that. And I mean, he's not a stupid person. And that's the thing that kind of is the biggest rub with JD Vance in a way is like, you know, this person is smarter than this. Like, he knows the President vetoed that bill, so he knows how dishonest what he's doing is. And it's all just so try hard. That moment that we just played is just so icky and weird and the polar opposite of the, you know, the Bill Clinton, I feel your pain. He doesn't listen to this woman or like pick up the tone from her whatsoever. He's got this corny pre planned joke. Again, not even original. Just deciding to go with the flow of his boss's new fix, like homoerotic fixation on John Houston's ass. I don't even know. I mean, if Republicans think this is going to go well for them in 2020 with this guy as the standard bearer, good luck.
+[13:43]Ryan Grim
+Yeah. Abdul pegged JD well in his viral clip this week where he said he's just sucking up to the most powerful person in the room and doesn't have his own soul, but he's very smart. And that's another example of that. It's, it's just him like, what are you doing?
+[13:58]Griffin
+Let's take a listen to the latest Abdul hit on JD here.
+[14:03]Y
+But you know, there's always someone in that group that's thirsty for attention. They keep sending that, that Ohio State Buckeye here, what's his name, JV Dance. They keep sending JV here and asking and asking JV to do the dirty work. But that's the thing about it. JV's got zero charisma. They taught him that at Ohio State. When your school mascots like a nut, what do you expect,
+[14:42]R
+right?
+[14:44]Emily Jashinsky
+I hate Michigan and Ohio State, so
+[14:47]Griffin
+that didn't play for you.
+[14:49]Emily Jashinsky
+But you know, JV is a really good hit. It's a really good hit because it gets precisely. I actually thought in that town hall he, to Crystal's point about like matching tone after he made the joke, he then like tried to land the plane and do this answer where it was a more like normal political answer after the joke about John Huston's ass, of course, which you should know if you're not jv, that that's going to go viral. But the JV thing is great because as a political hit, it's a really great hit because it's like you're in the shadow of the president. And if you're calling him jv, it's like Trump is varsity and you're jv. So you're the one that's just trying to suck up to the president and kind of live in his shadow and be your own man. But you can't quite do it while you're vice president. So that's quite a knock from a very talented politic.
+[15:34]Krystal Ball
+I don't know if it was that same town hall or if it was a different media appearance, but J.D. vance was talking about how like Trump's never complimented his ass, so he needs to hit the gym. Yeah, like,
+[15:47]Emily Jashinsky
+yes, I think that was earlier in the town hall, which is what he tried to do. That callback to Jesse. Yes. And by the way, one thing I should mention is Trump has been playing this is interesting, at his rallies, these clips of Harry Enton.
+[16:00]P
+He plays he cues of a clip of
+[16:02]Emily Jashinsky
+Harry and then you'll know the clip I'm talking about where Harry and he' posted on true social mentions that Trump has like between 99 and 98% of support from the MAGA base. So Trump is obsessed with that. And just think about that as the campaign strategy that Trump thinks. And it's Harry and to talking about how he has higher approval rating among Republicans than Abraham Lincoln and Ronald Reagan. This is what he's playing at the rallies. So it gives you some insight into Trump's mind, which is that he is this mythical figure that couldn't possibly be even slightly more unpopular with his own people. And it's not true. Like, it's obviously not true. I know we're going to get to this later in the show, but when you're looking at Michigan, there were people who voted for Trump. They might not have been rally goers, but they're probably voting for Abdul Al Said. And so he's got this, he's got this kind of egomaniacal, it's not surprising, but egomaniacal narrative in his own mind that's it's entirely plausible that you're going to look back at the rallies and say that backfired.
+[17:04]Ryan Grim
+Related to that, maybe we're going to Play this later. Chris Murphy got a look at the war plans that Trump had the military put together either before or after the midterms, and he described them as, quote, insane. His quote was, they are insane. They're going to lead to a, a response that is, that is devastating. They're going to lead to a ratcheting up of, of the war. We're going to attack civilian infrastructure. And the result of that is going to be that it's much, it'll take much, much longer for us to dig out of the hole that, that he's creating here. Because if you destroy all this oil industry capacity on the, in the Gulf side and the Iranian side, even if they open the Strait of Hormuz, you can't turn that stuff back on it quickly.
+[17:51]Krystal Ball
+So. And by the way, couple that with the stock market is, you know, crumbling because all of these major tech stocks are, you know, all these big companies that have held up the stock market are missing their earnings and are cratering, and we have these massive hacks. I mean, it's not the narrative that you want going into the final weekend, but I just want to ask you guys. So you guys think it's just that he's not helping the Republicans, so he's decided to do these teletown halls. You don't see anything more ominous in the decision to hunker down in D.C. this weekend?
+[18:26]Griffin
+Wasn't there missile defense systems planted at Mar a Lago recently? Yeah,
+[18:31]Krystal Ball
+I did see that.
+[18:31]Emily Jashinsky
+Well, yeah. And I mean, maybe it's. It's Iranians before the election, trying to goad him into something. I don't know, that he's like, has to feel like he has to stay in D.C. or it's the advisors coming to him and being like, Mr. President, you've been on the road so much. We can do these teletown halls that are just the same because Susie Wiles is realizing that the strategy might backfire. It. It could be one of those two things. I don't know.
+[18:52]Krystal Ball
+Yeah. Cause the other thing is, like, Trump is not one to, like, listen, you know, or to believe that he's hurting them. That doesn't seem like a message that anyone would be willing to give
+[19:02]Z
+him. I
+[19:03]Krystal Ball
+think it's a one or that he would be willing to receive.
+[19:05]Ryan Grim
+Right. He keeps saying that he's not on the ballot. I don't care. And so he needs to, at some point distance himself from these losers.
+[19:13]AA
+Yeah. If he is
+[19:15]Ryan Grim
+out in Kansas and South Carolina and Nebraska relentlessly up until, like, election night, and then they lose South Carolina, Kansas and Nebraska and Iowa, like you, then you lost too, buddy. So. So maybe he's like, trying to, like, get away from this crime, the scene of the crime, as
+[19:32]Krystal Ball
+far as possible. Maybe. On the other hand, he also is one to like, you know, pretend like he doesn't know his own son when it's inconvenient, like, oh, Don Jr. I barely know the guy, you know, so it's not like.
+[19:43]AB
+It's not like it has to
+[19:46]Krystal Ball
+make logical sense. But I mean, and that was my, my thought as well. Instantly Ryan was like, oh, he thinks this is going to go badly and he wants to be as far away from the train wreck as possible. Kyle's theory is he just is lazy and wanted to play golf instead of going and doing these boring rallies. So that's possible, too. A little bit of
+[20:03]Griffin
+column A, column B.
+[20:04]Emily Jashinsky
+Can I say something quickly? It's that he, in January gave a speech in Iowa where he was downplaying expectations about the midterms, saying, historically, everyone knows the party in power loses, so we'll might not do that. Well, this is January before the war is launched. So I've honestly been surprised that he's been going to all of these rallies because I, like, I feel, was ready to just say, you know, it's. Throw in the towel and be like, we didn't try that hard because he doesn't really seem to care that much about power. I honestly wonder if he is much more worried about impeachment than people realize. If I
+[20:37]Krystal Ball
+think he cares a lot of the Senate. I think he is worried about impeachment. I think he's worried about investigations. I think he's worried about Epstein investigations. I think he's worried about corruption investigations because he wants to secure his legacy. And I mean, first of all, losing Kansas and South Carolina and Texas as your final midterms isn't great. And then if you have these, you know, just endless, devastating, likely investigations that are ongoing, you know, that is going to be a real verdict on your presidency as well. Griffin, can we hit the, the Obama cheesecake clip here? Cheesecake Factory clip, so we can bring that one, you know, bring that narrative to a close full circle. I think he. I think he landed some more effective blows. But this speaks again to, you know, Trump is getting first, he's. His affirmative message is about Houston's ass. Then he got baited from this Obama cheesecake line into spending multiple days talking about the Cheesecake Factory and defending the sanctity of this disgusting, you know, his renovations at The White House in the ballroom or whatever. Pull again, not exactly the message, if you're a Republican, that you want to be debated here in the final days. So here's Obama going back at, at Trump over the Cheesecake Factory thing.
+[21:53]AC
+What I said about them being directly responsible for rising prices, they did not argue with that. They did not deny terrorists were contributing to higher costs for families. They didn't say anything about that. I accused this administration based on the facts that they were engaging in unprecedented levels of corruption. They didn't say anything about that. But the president wasn't even mad about the Saddam Hussein comparison. That part didn't bother him. But he was very upset about the Cheesecake Factory comments.
+[22:41]Krystal Ball
+I think it goes on and does a whole bit about, like, how they sent. This literally happened. Scott Bessant, billionaire Secretary of the treasury, who presumably has some other important things in his portfolio right now to do a press conference literally outside of the Cheesecake Factory. Like, that is what they've been spending their time on in the final days. So, yeah, 40 chess from Obama. I guess.
+[23:04]Griffin
+So we have our, we have our message that we love men's asses. We love the Cheesecake Factory. But I do think that there was no. That all asses are made the same.
+[23:15]Krystal Ball
+We love the Cheesecake Factory. And we are, we are deeply offended if you suggest the White House should not look like the Cheesecake Factory.
+[23:23]Griffin
+Yes. But I think, no, no, no.
+[23:25]AD
+Saddam
+[23:25]Emily Jashinsky
+Hussein's Cheesecake Factory. This is a crucial part. Right. He was fine with that. Like the Cheesecake Factory. I don't know that this would be as bad as it is. It is Saddam Hussein's Cheesecake Factory.
+[23:38]AE
+Yeah.
+[23:38]Griffin
+That's where he was hiding under.
+[23:41]AF
+So
+[23:43]Griffin
+that is the message. But I think there is one final thematic image that can really sum up the entire Republican side of the midterms, and that is, of course, this image of Amy Acton's estranged mother and her car. Now, this, of course, was the Vivek ad where they found Amy Acton's estranged mother and had her cut an ad. This is her hot car with 12 cats inside of it. I don't think that there is a clearer
+[24:16]AG
+or moral
+[24:18]Griffin
+thematic message to what the Republicans have been up to for this election season than this image right here. And you have to imagine Vivek sent someone
+[24:28]R
+out
+[24:29]Griffin
+to this woman to pull her out of this dustbin, dust her off, get her in front of you in, like, Western
+[24:36]Ryan Grim
+Pennsylvania outside of a church.
+[24:38]AH
+Yeah.
+[24:39]AI
+Disgusting.
+[24:40]Krystal Ball
+Yeah. And I mean, so now you're, you're exploiting a Clearly mentally ill woman number one. And then after you, like, record this ad with her, you just send her back into, you know, whatever squalor with the cat hoarding issue that she clearly has. You and. And then you, of course, have the obvious problem and the fact that the. This woman is a pedophile protector who chose her pedophile husband multiple times. Accused, including by his own biological daughter.
+[25:11]S
+Incestuous.
+[25:12]Krystal Ball
+Yes, exactly. And she chose him over her own children. So Vivek has now taken the ad down. Actually, I don't know if you guys saw this. I did see that first. He reduced it to 30 seconds and took down any of the specific claims. In the original minute log ad, the mom says, we never lived in a tent. Well, then people instantly pull down the court records and, like, it literally has your address as this park on the highway, Route 7, you know. Yeah, you did live
+[25:39]Emily Jashinsky
+in the. She's lying in the ad
+[25:41]AJ
+about lying. Lying. Right.
+[25:43]Krystal Ball
+So they took that part out, presumably, because they're like, okay, now that we know that for sure, like, we can't. That's actually defamatory.
+[25:51]Z
+So they pared it down to 30
+[25:53]Krystal Ball
+seconds. Yeah, they pared it down to 30 seconds where it's just sort of amorphous. My daughter's a liar, but no details. And now all this polling has come out that's just shown the bottom falling out for the fact that people already didn't like this guy's unfavorable rating. Very high. You have a whole issue with Republican hatred of Indians right now as well. That was not helping his case to start with. And now they've pulled the ad entirely. Amy Acton is out with an ad that I think is fairly devastating that just pulls local news clips talking about how despicable and how vile this was, to use this
+[26:31]A
+horrific
+[26:32]Krystal Ball
+trauma that she suffered as a child and try to weaponize that against her, which I think just anyone normal will find completely
+[26:39]Ryan Grim
+repellent. And now that we know that it's 100% confirmed that they were in fact living in a tent, think about what these children had to do to defend themselves against this predator who's literally physically in a tent with them. So at least oftentimes as a child, you feel safe when you go to bed. Like when you fall asleep in your own room and you close and lock the door. Like, they couldn't even do that. So they're living in terror, like, all day and all night and then. And for Vivek to drag out this woman to say. And apparently, according to the reporting, she Couldn't string sentences together. She couldn't tell a clear story. Like, she was just visibly and obviously mentally ill. Forget the fact that you just dragged her out of a car with 12 cats in it. It, like just her presentation and her affect was like, obviously disturbed. And Vivec himself intervened and was like, no, no, keep going, keep going, keep going. Just. Because all you need is enough words strung together and then you take images so that you can edit it together and it. And it tells a complete sentence, at least. And then he put that on air and. And Trump and J.D. vance have gone around defending it.
+[27:49]Emily Jashinsky
+Trump's been leaping into it. His Chillicoth rally the other night. He did like 10 minutes on why the ad was good and how he wishes he said this before, but how he wishes he had his opponent's mom on camera doing that. Just want to emphasize how important Ohio is to the MAGA coalition project. Ohio is one of the places that was
+[28:05]Ryan Grim
+like ground zero,
+[28:05]Emily Jashinsky
+so comfortably red for Republicans over the last 10 years because they had put together this interesting coalition of Obama, Trump voters, white, working class, along with some Hispanic men. Like, this was like ground zero. Yes. And so they're about to lose their grip on, like, really the state that was the. I don't know, like, it was. It was the most important representation of what MAGA was doing for the Republican Party in a good way politically, in terms of like, bringing in new voters.
+[28:30]Krystal Ball
+Yeah. The number of reporters who went to Youngstown, Ohio. And one last thing on this, I think it. I can't remember which outlet it was. Actually got in touch with the. The sister of. So one of the other daughters of Cletus who, you know, whose sister was the one that he had raped. So his own biological daughter that he had raped and been charged with incest for having raped. And she was, she was saying, of course I believe Amy. And by the way, we've heard rumors that these were not the only children that he raped. And she was sobbing and completely re. Traumatized by this because, of course. So, I mean, just not only are you dragging this all out for Amy, not. It's just so despicable. And you know the condition this woman is in. You also, there's. Here's a whole other family that you completely re traumatized. So congratulations, Vivek. Really, job well done.
+[29:27]Griffin
+We got to get to Samuel Robinson now in Michigan. But, Vivek, if you want to turn this thing around, America, everyone in America is asking you to take the hot car challenge. Get in a hot car, lock yourself in there for a couple days. Maybe that can turn the race around.
+[29:45]B
+I turned off news altogether.
+[29:48]C
+I hate to say it, but I don't trust much of anything.
+[29:52]D
+It's the rage bait.
+[29:54]E
+It feels like it's trying to divide people.
+[29:59]F
+If we got clear facts, maybe we could calm down a little.
+[30:04]G
+NBC News brings you clear reporting. Let's meet at the facts. Let's move forward from there. NBC News reporting for America.
+[30:14]AK
+Are you ready to make a change in your life? If you're thinking about going back to school, let me tell you about Southern New Hampshire University. They have more than 200 online degree programs with affordable tuition and industry leading academic support. At snhu, you're not just another student. You're part of an entire community that cares about your success. So what are you waiting for? Visit SNHU Edustudent to learn more. That's SNHU Edustudent. We know kids
+[30:45]AL
+don't hold back and I wouldn't want them to get in there, make a mess slide for home. Bring on the stand stains. I've got Oxiclean, versatile stain remover. It works on over 100 stains and it's America's 1 stain fighter additive brand. It's color safe and chlorine free. So I use it on whites, colors and dark fabrics. And Oxiclean isn't just for laundry. Mix it with water for use all around the house, kitchens, bathrooms and even floors. When my kids go all in, I say go for it because I've got Oxiclean to get the stains out. It's not clean unless it's Oxiclean.
+[31:16]Griffin
+Let's move over to something a little bit lighter. In Michigan. We've got Sam Robinson returning champion. Sam, how are you doing? Welcome to the show.
+[31:26]Sam Robinson
+I'm doing good. Great to be here again.
+[31:28]AN
+Yes, of
+[31:30]Griffin
+course, you're from the Michigan Chronicle and you've been great at tracking a lot of the goings on in the Michigan race. Break it down for us. What are you seeing on the ground in these final days in Michigan?
+[31:42]Sam Robinson
+You know, it feels a lot like the lead up to August 4th. Interesting. In which you're seeing Abdul Al Said's opponent come out sort of for the first time. A lot of my colleagues, right, like local news reporters, have been struggling. The Michigan Public Radio Network, the local NPR station here, they've been struggling to make contact with Mike Rogers. I've had a little bit of easier go of it. You guys saw my video with Christy Rogers at our Trump branded gas station. She was giving out $10 gas cars there I was actually the only reporter that they invited to that, which was like, okay, makes no sense. They knew that they were going to get the Twitter clip, I guess. So that was the strategy.
+[32:26]AO
+But, yeah,
+[32:27]Sam Robinson
+Mike Rogers is not doing hostile media. I mean, you saw him not do one of the debates with our local Fox affiliate, Rupe Raj. I mean, Roop is not a biased reporter. I mean, lots of people wanting to get to Mike Rogers have not been able to. He has been coming out in the last few weeks and days. I do think that there is some energy on the Republican side. There's a lot of people that are going to vote simply against Abdul Al Sayed. However, you know, I do think you guys see those polls. That's kind of the feeling on the ground. He has the momentum. He has the black voters of Detroit. This narrative that he's gonna somehow lose a large, significant portion of black Detroit votes is just ridiculous, I have to say. It's a little ridiculous if Republicans can peel away some of those black voters, you know, that might, you know, lay bare on November 4, November 5, once we see, you know, where the votes came from, however, it's gonna be 88, 89, 90, 91, 92. I mean, it's not gonna be something that we end up saying, oh, this decided the election. I don't care
+[33:44]Krystal Ball
+which is higher than what Alyssa Slotkin got among black voters, by the way.
+[33:49]Sam Robinson
+But that was interesting because Hill Harper, the good doctor, was the candidate, right? And Hill Harper had his whole stake be, well, I'm in Detroit now, even though he just moved there to run. But there was also sort of a nuanced dynamic in that race as well. The reason that Slotkin struggled a little bit.
+[34:08]Krystal Ball
+So, Sam, I wanted to talk to you more about black Michiganders in particular, because this narrative has been pushed very aggressively. The idea being that basically there, first of all, you had a lot of black voters vote for Haley Stevens in the primary. So there's that. Second of all, you have this idea that there's, you know, deep ethnic division between the Arab American and the black communities in the area, and therefore you were going to have this large defection towards Mike Rogers. There was one poll that did show a significant number of black voters voting for Mike Rogers. Every other poll has showed, to your point, 88% for Abdul said. And furthermore, the polls have shown that there are more Republican defectors to Abdul than there are Democratic defectors to Mike Rogers. So can you talk to us? Because you do such a great job of just actually talking to voters and Hearing from them versus filtering it through various campaign narratives. What are you actually hearing from the black voters that you are speaking with in Detroit
+[35:20]S
+and other areas? And Sam,
+[35:22]Emily Jashinsky
+I could tack on to that question. I remember when we talked to you ahead of August 4th, you. You highlighted that, as Crystal just noted, the Haley Stevens thing, like some of this was real at the time. So it sounds like Abdul, in the months that have transpired since did work to win the trust of black voters. Is that accurate to say too?
+[35:39]Sam Robinson
+Yeah, there's certainly people that are never going to get on board for whatever reason. Most of those folks are insiders. Like when you see Chris Cuomo interviewing some of these people, these are people that we know. Like, these are like local business leaders or local conservative activists or like the, the national media decisions being made are sometimes like, wow, like, do you guys not realize that we all know who these people are? I mean, I think there was a CNN story, there was a CNN story that quoted anonymously a local black leader in this. The quote was just like, oh my God. This could only be two or three different people that are not leaders in.
+[36:20]Krystal Ball
+However, I noticed from the outside the outlets seem to interview the same like three people in every story.
+[36:27]Sam Robinson
+It is odd. And I think in the camp with Mike Rogers, people have pointed this out. When I put specific Democrat activists, Michelle Nard and I believe Christina Haynes are the two folks that I spoke to a couple weeks ago at a John James event. People in my comments are like, Sam, you need to include the comment, the context that these people are surrogates of Mike Rogers campaign. It is kind. You know, I don't want to use the word astroturf myself. I'll let the opponents of Mike Rogers, Democrats for Mike Rogers use that. But I do think there's going to be a number of Republicans for Abdul Al Sayed voting for him because of their anti Israel positions. This is an issue that has motivated voters. Do I think it's the number one issue? You know? No. Do I think it's the number one issue amongst Michigan's Jewish and Muslim community? Yes. And so, yeah, you're gonna see some Oakland county reliable Democrats switch for Mike Rogers. You're gonna see some conservative Arab Muslim voters all across the state, people who are sympathetic to Palestine and the war in Gaza gonna vote for Abdul enthusiastically. Black voters are gonna vote against the Republican. I think that's safe to say the people who perhaps are the loudest voices speaking against Abdul Al Said. I think a lot of the times too, you know, I'm talking to People, they say, oh, you know, he's a, he's an Arab, he's Muslim. Do these people even vote? I wonder sometimes. But I do think that we're going to see majority black Detroit vote for Abdul Al Sayed enthusiastically. You know, I
+[38:18]AP
+do
+[38:19]AO
+make
+[38:20]Sam Robinson
+real the dynamic that exists. Right. We do have tension in our gas stations and liquor stores. Are those people experiencing the tension and talking about it? Always the people that are lining up in the early voting centers, I'm not so sure.
+[38:35]Griffin
+Sam, you mentioned loud voices and there was a loud voice specifically that recently made a comment, Nancy Pelosi, who's attacking Abdullah Said's views on Israel. Let's take a listen. And
+[38:47]AQ
+yeah, when you say Israel doesn't have the right to be a Jewish state,
+[38:50]AR
+that's anti Semitic as far as I'm concerned with all
+[38:53]AQ
+who says that I, I, I Mandami has said that. I mean,
+[38:59]AS
+I can't account for
+[39:01]AQ
+Elad has said that.
+[39:04]AT
+That
+[39:04]AQ
+doesn't believe that he, they should be a Jewish state. That's concerning.
+[39:09]AS
+Yeah. No, it's more than concerning. It's wrong. Yeah, it's wrong. And it isn't a reflection of the Democrats in the Congress of the United States. This new person in Michigan, we'll see if he gets elected to the Congress. But
+[39:22]Krystal Ball
+mayor,
+[39:23]AS
+bless his heart, I hope he succeeds as mayor. But
+[39:26]E
+I don't agree with some of the things he has said. Inspiring stuff there.
+[39:32]Griffin
+So, Sam, is there a big Pelosi contingent in Michigan that is talking about this issue?
+[39:37]Sam Robinson
+You know, it's loud. I don't know how big it is. You know, it is in Oakland County. That's where you'll find the Democrats for Mike Rogers. Yard signs. I don't know if all those people putting the yard signs describing themselves as Democrats actually are. However, you know, you do have a large number of Oakland County Jews who feel like Abdul's rhetoric has, you know, you just heard it from Mr. Turkish, the fiance of Haley Stevens, saying that he's going to vote for Mike Rogers. You know, did Obama make the call? Is that why the morning after the CNN Kaitlan Collins interview, you know, Haley Stevens was sort of begrudgingly admitting that she was still going to vote for Abdul Al Sayed. Now, you know, thanks to Joey Capelletti and the good people at the Associated Press, we know that Haley Stevens and Abdul Al Sayed are set to appear together once again. They've only appeared together once and I don't know. That's right. Right. You know, and I don't know if he's going to. I think there's specific holdouts that we thought were going to come around for him. And because Abdul has sort of remained in his positions on that topic, they haven't come around. People like State Senator Jeremy Moss. He's going to end up being in Congress replacing Haley Stevens in Michigan's 11th congressional district. We thought he was going to actually come around. He had been. Been speaking to Abdul and his campaign as sort of a moderating force, I think part of the Jewish Caucus. The videos that you saw of Abdul apologizing for his comments about Temple Israel attack, that happened much in part because of the advocacy that Jeremy Moss did. And so, yeah, it's something that they know that they're outnumbered. However, you know, I do think that, you know, we're gonna see that in exit polling. There's going to be a large contingency of. Of Democratic voters who. Well,
+[41:43]Ryan Grim
+it might be hard to capture an elect in. In exit polling because I think Jewish voters make up about 1. One point somewhere between 1 and 1.5% of the election.
+[41:52]Sam Robinson
+Oh, the national media is going to find them that I'm sure they're gonna sit outside.
+[41:56]AU
+Yeah.
+[41:57]Sam Robinson
+And they'll find them. Yeah. I have not. Not. I. I have to admit, guys, I have. I've stuck around in, in Detroit. Metro Detroit, I guess Oakland county is part of metro Detroit, but I'm not going out. I mean, I'm on the east side, so that's like the west side to me. And yeah, my visits have been about three or four times really focused with Haley before the, the primary cycle and then afterward with some of these faith coalitions. We've seen black and Arab coalition partners. Right. Unity canvas or unity rallies happen. You know, there are conversations happening with local groups about, you know, what do we do to combat anti blackness Islamophobia. There was just a community conversation that happened after a black woman was attacked by a group of Arab men after she got in a car accident. You know, we have like these things all the time where people in a neighborhood are upset with their liquor store owner, albeit Egyptian. Abdul Al Sayed and his family have never owned any liquor stores. Right. These are like Iraqi Chaldeans that are like owning liquor stores. Completely different Arab people. However,
+[43:12]Ryan Grim
+I actually wanted to ask you about that because there's this kind of assumption that, oh yes, these, the basically Iraqi origin, like liquor store owners are going to get lumped in with. With Abdul. But are. Are like, I would assume voters are able to distinguish there.
+[43:28]Sam Robinson
+No, no, they're not. I mean, they're not even able to distinguish the fact that it wasn't
+[43:32]Ryan Grim
+Abdul between necessarily Egyptian. But like, does he, what does he get tarred by the association to those tensions at all?
+[43:39]Sam Robinson
+Yes. And it is like remarkable how when you tell people, well, he's not even the ethnicity that is harming you.
+[43:47]Ryan Grim
+You. So that's a real thing. Well, so I also wanted to ask real quickly about the Arab American vote, which I think makes up about 4% plus, how are they responding to Mike Rogers? I saw this reporting that Mike Rogers had urged people like not to make fun of Abdul Al Said's name, not to kind of go after him explicitly for being Muslim.
+[44:09]AV
+The president. Right. The party
+[44:11]Ryan Grim
+and the president did not listen to that. So what are we, like, he was hoping to stem some bleeding from the Arab American vote. What do you, what's your guess as to how, you know, how, how that turnout and split is going to play out? Because that national media actually doesn't ever go there anymore. Like they. In 2024,
+[44:29]AW
+they were there constantly.
+[44:31]Sam Robinson
+Yeah, I've been a little surprised about the lack of interest in Arab Muslim voters. I mean, imagine if you're like an Arab Muslim kid sitting in your
+[44:40]AP
+living room being
+[44:42]Sam Robinson
+yelled at by the TV because of your faith. Like, it is kind of remarkable, the just sheer racism. You know, I do think that there's going to be still, as always, right. I mean, there's always people that vote on issues like abortion. Right. Vote on issues like I want my taxes to be lower. And so, yeah, you're going to see some, some Arab folks vote for Mike Rogers. However, there are more people telling me that the amount of disgust in vitriol against his campaign had he not gone completely, not him himself, but certainly surrogates people that are walking beside me as I walk into Cass Tech to go see Obama, I see Jake Lang with a Mike Rogers sign. Mike Rogers campaign has disavowed Jake Lang. However, the pastor that invites Jake Lang to Detroit, Lorenzo Sewell, is still his faith coordinator. You know, I don't know.
+[45:46]AW
+He's playing the Rogers on the
+[45:47]Ryan Grim
+duel and 911 in the same breath. Like he's not exactly running a very kind of.
+[45:52]Sam Robinson
+No, I mean, he, quote, tweeted the Dave Portnoy tweet calling him a terrorist, saying, Dave's exactly right. But however, when you, when you see him at the rallies or at his events, he'll be like, you know, it's not about his faith, it's about his ideology. He tries to make a distinction. He tries to Invite other people in. You know, there are a fair amount of Indian Americans that are going to vote for Mike Rogers. I've been seeing them at his events and a lot of those folks will espouse the same kind of things. It is really interesting. You know. Yeah, Mike Rogers will be very careful. You know, his campaign folks will be very careful because they do want Arab Muslim voters. You know, when I talk to Cam Higby outside of the Wayne State Field House after he gets kicked out of an Abdul rally, he'll tell me that he does not want to want Muslims around. They, he doesn't care that they voted for Trump.
+[46:40]Emily Jashinsky
+Trager, you guy.
+[46:42]Sam Robinson
+Yeah, he just got indicted
+[46:44]AX
+for, for voter fraud for. That's a, that's a whole other segment.
+[46:48]Griffin
+We'll have to have you back on for Sam. We have to get to two congress candidates that are coming on right now. Any last questions for Sam before we let him go?
+[46:55]Krystal Ball
+Just real quick, Sam, turnout in Detroit early vote. What are you thinking?
+[47:02]Sam Robinson
+The election officials are telling us that it's going to be a higher than normal turnout. Compare it to the non incumbent year of 2018. That when we elected Gretchen Whitmer, Dana Nestle, Jocelyn Benson. You know, I do think there's going to be a number of Detroit voters that are excited to vote for Abdul Al Sayed. 40, 45%. You know, that might not be that great but to us that's really good. So I think people are excited here. National media is going to keep creating their narrative until they just can't anymore. So we will see, see who you know, comes out. I would imagine we're probably going to have a, a straightforward night Detroit. It might take a while, might be 2, 3am before we see those ballots all the way counted. So stay tuned, drink a coffee. I will be there till the end of it.
+[47:54]AY
+Awesome.
+[47:55]AZ
+We'll be watching.
+[47:57]Griffin
+Well, we'll keep in touch with you on election night and we'll put a link to you in the description so people can track your coverage as well. Sam, it's always wonderful to see you and we'll, we'll talk to you on election day.
+[48:08]Sam Robinson
+Thanks guys.
+[48:11]B
+I turned off news altogether.
+[48:14]C
+I hate to say it but I don't trust much of anything.
+[48:19]D
+It's the rage bait.
+[48:21]E
+It feels like it's trying to divide people.
+[48:25]F
+We got clear facts. Maybe we can calm down down a little.
+[48:31]G
+NBC News brings you clear reporting. Let's meet at the facts. Let's move forward from there. NBC News reporting for America.
+[48:41]AL
+We know kids don't hold back And I wouldn't want them to get in there, make a mess, slide for home. Bring on the stains. I've got Oxiclean. Versatile stain remover. It works on over 100 stains and it's America's number one stain fighter additive brand. It's color safe and chlorine free. So I use it on whites, colors and dark fabrics. And Oxiclean isn't just for laundry. Mix it with water for use all around the house, kitchens, bathrooms, and even floors. When my kids go all in, I say go for it. Because I've got Oxiclean to get the stains out. It's not clean unless it's Oxiclean.
+[49:11]BA
+Have you ever wondered why some people seem to age slower? Like they figured out some secret the rest of us missed? Well, it turns out someone actually did. Did. And it starts with a melon. Yep, a melon. There's a rare French melon that stays fresh four times longer than the fruit you and I buy at the store. Scientists discovered it produces an extraordinarily high level of a super antioxidant called sod, the kind that helps defend skin from the visible signs of aging. And get this Meaningful Beauty partnered with world renowned French cosmetic specialist Dr. Jean Louis Saba to capture that melon's youth preserving power in a skincare line you can actually use every day. So if you're tired of trying products that all promise the
+[49:52]E
+same thing, this one is truly different because it starts with something nature designed to stay young. Subscribe today and get the complete introductory system for just $49.95 at meaningfulbeauty.com you'll also get two free gifts, free shipping, and a 60 day money back guarantee. Visit meaningfulbeauty.com and order today.
+[50:15]Krystal Ball
+So Black October continues a pace referring of
+[50:18]E
+course,
+[50:18]Krystal Ball
+to the cybersecurity nightmare that has been unfolding globally. And this was truly shocking. Yesterday, both Poly Market, it looks like, but in particular Binance was hacked and over $6 billion in crypto was drained from people's wallets. They're saying this morning that it looks like it may have been North Korean hackers. I'm not sure if that's entirely affirmed, but they say that, you know, it, it looks like it came from North Korea and that's who officials are pointing the finger at. But you couple this again with the, the fact it looks like Poly Market was also hacked. Smaller amount of losses there, and that one is less completely confirmed. But people were saying that their wallets were drained over there. And this is getting really. We don't know for sure whether AI was involved in these hacks. But from what the experts are saying now, you should just assume when any hack occurs that AI was involved. And we've had a whole string of incidents such that people who are experts in the field say that this has been the worst time in cybersecurity history. So pretty wild. We could put this, put this how it happened. Piece up on the screen. Griffin, just to read some of the details here of how exactly this all unfolded because it is pretty wild. It looks like the hackers gained control of one insider's laptop and then from there. So here, let me just read this. Scroll back up to the top. According initial reports, hackers compromised a Binance engineer's laptop, gaining access to internal systems used to authorize withdrawals. The attackers then hijacked a Binance hot Wallet using Ethereum's EIP7702 mechanism. Redirected wallet transactions to a malicious smart contract, transferred billions in crypto attacker controlled wallets, spread the stolen funds across multiple wallets and converted some assets into Ethereum to avoid freezes. The attack unfolded across multiple blockchains with most funds drained in less than 20 minutes. Guys, to reiterate, billions gone in less than 20 minutes. Minutes. 3 billion has been frozen, but the remainder has not been recovered and may never be recovered. This goes, Binance is saying, don't worry, it's all good. You're going to be made whole, we'll figure out the money. But this vastly exceeds the emergency. I don't know about vastly, but it definitely exceeds the emergency funds that they had set aside. And this is the largest crypt known crypto hack in history. So massive, massive deal.
+[53:03]Emily Jashinsky
+I saw one expert saying it was the largest single bank heist in
+[53:07]S
+human history.
+[53:08]Krystal Ball
+Has to be, has to be
+[53:10]Emily Jashinsky
+6.3 billion gone in the blink of an eye.
+[53:12]Krystal Ball
+Yeah. And you know, I mean the, there's a lot to grapple with here. The AI aspect, the hacking aspect, the also, you know, there has been a narrative, an illusion, I would say created around crypto that this is safe, this is a safe place to have your money. And now people are logging into the their accounts and I've seen people posting, I literally had millions of dollars taken out of my wallet and now it's just gone. So it's pretty stunning. And then it's also for those of us who aren't in crypto and have our money in, you know, traditional financial institutions.
+[53:49]Emily Jashinsky
+You're saying that. Cause Sagar's not here.
+[53:53]Krystal Ball
+It was not meant to be a saga. It just happens to be, but the truth. But, you know, I mean, you look at this and you're like, well, how safe do I of us feel? Because people are saying it's only a matter of time before AI breaks all of the, you know, all of the cryptography that underpins, all of the encryption that underpins the, the Internet, whether it's, you know, the, the confidence that we have making any sort of transaction online, buying from Amazon or wherever else, or the confidence that we have that these numbers on a screen that represent the dollars we have in a bank account are going to just still be there and are safe and secure. That is really up for grabs right now,
+[54:36]Ryan Grim
+right this, right. It's not really a time to like, kind of make fun of other people who are losing their shirts because they're coming for your shirt like tomorrow. And so, yeah, you might not, you might think, aha, look at these crypto bros who thought that they were all, you know, they were getting around the financial system and they were doing the secure thing, and now they're the ones that are getting robbed. Well, you're going to get robbed tomorrow, so. And maybe if you want, if you can laugh at yourself too and laugh
+[55:06]BB
+at the entire thing, like all of the money,
+[55:08]Ryan Grim
+all of the world's money is just going to be in North Korea by like, you know, March. Like, we're all, we're all going to just be calling North Korea,
+[55:16]R
+like, what's my password?
+[55:19]Ryan Grim
+Yeah, maybe there's some kind of deal that we can cut with North Korea that's like, look, okay, can we, like, we'll lift all the sanctions. You can be a normal country. Well, you can do trade, like, you can travel. Like, just stop hacking everybody constantly. And then we focus on like, criminals, but like having a nation state with a bunch of brilliant, well educated hackers with a lot of power behind them and like electricity and like pure impunity. It like they're going to just crush the whole world, like, world's financial system. If we don't like, do something diplomatically at this. It has to be done at like a diplomatic level at this point, like, like hat in hand to North Korea. We. We're sorry. Like, you got us. You win. Like, the communists have beaten the capitalists by just like completely gutting their system. And we need to figure some, something out.
+[56:13]Emily Jashinsky
+I want you to know if you're just listening, Brian Grimm just bowed to the camera. He bowed to the North Korean communists, but we have no
+[56:20]AW
+choice.
+[56:21]Emily Jashinsky
+Griffin, do we have the Binance statement about this because people are furious that in their statement they seem to say this hack came through a single single engineer's laptop. If I'm remembering correctly, this is the. The post that Binance put out on X. Yeah, they did. The. The vulnerabilities in these systems are so obviously inexcusable at this point. It's insane that they are now trying to cover their own ass by saying, I can find it, this isn't it, but I'll. I'll go find it. That it went through a single laptop, basically. Yeah. And I wonder if insurance even covers that, because that sounds like it's. Such ranking. Comments. Competence. Yeah. Anyway,
+[56:57]Krystal Ball
+yeah, that's what. That's. The Kobe say letter tweet that I was reading is based on the information that came from that Binance statement that you're talking about. And you know, people, I don't know if you guys remember all the backstory with Binance, founded by this guy cz, indicted under the Biden administration and for a variety of reasons, and then pardoned under the Trump administration after, you know, all sorts of financial benefits accrued to Trump and the Trump family. But in any case, yeah, this is Binance saying their initial investigation suggests a security incident may involve a compromised DevOps engineer's laptop. So that's how vulnerable this ultimately was, apparently, that you could just send. I don't know if it was a phishing email or what. What went out, but you just. Yeah, you just needed one. Exactly. You just needed one person to have their system not be completely secure. And now $6 billion. $6 billion are gone.
+[58:02]Griffin
+It doesn't seem sustainable. And it seems like at a certain point a lot of this stuff is going to have to be illegal in some way, or maybe the cat's already out of the bag and people can just do this with open models if they're not using Claude. But all these big companies really rushed to get in on AI, and it seems to now be. Be eating away at the own capitalist structures they've created. Which I think leads me nicely to Google, who reported their earnings around AI and during Alphabet earnings call. Chief Business Officer Philip Schindler said the slowdown of their earnings was caused by lower monetization we were seeing in AI mode. That's a worry given that Google is spending enormous sums on infrastructure.
+[58:45]R
+54, 51.4 billion
+[58:47]Griffin
+went out the door in quarter three, around two thirds of it going to servers and network equipment. The rest funded data center bills. And what they're reporting is they are losing large amounts of money that they used to make on Google Ads because they put this AI mode at the top of Google. So instead of scrolling down and seeing ads, you're just seeing this AI mode. So it's really interesting. They all really rush to get into it and it's literally taking eating their own lunch.
+[59:15]Ryan Grim
+And what's interesting on top of that is that they haven't actually lost money yet. What they're saying is that, that they're not able to monetize these, these, you know, you know, the Gemini responses in the same way. But what they've done is they're just squeezing the hell out of their current business customers. And so they actually have slightly grown their, their ad revenue, but they're basically robbing businesses in order to do it. In other words, they're changing. You know what, like in, in the past you would, you know, buy a search term and you would only pay specifically for those search terms. Now they're adding what they call, you know, search terms that are similar and you know, variants and it's a bunch of junk. So there and then they force people to kind of pay for that extra junk. So it's not a long term solution. What they're doing is just, just, just ripping off basically advertisers to make an extra buck to try to cover up the fact that this AI isn't, isn't returning any revenue for them.
+[60:18]Emily Jashinsky
+Look at these tickers folks.
+[60:20]Ryan Grim
+This is intel down 20% in a couple days.
+[60:27]S
+And then there was 2%.
+[60:29]Krystal Ball
+There was a big earnings miss from both Amazon and Intel and some other companies as well, tech focused companies. And so that's leading to this sell off, you know, kind of across the board. And Griffin, if you could put up that other graphic from Kobe C Letter that shows a bunch of the companies and how much they fall. And keep in mind the stock market is really, you know, underpinned largely by like seven large companies. So here's the tech stocks that are in bare market territory. You can see the list here. App Lovin. Don't know what that is actually. Core Weave, Coinbase,
+[61:04]Z
+you guys. Sounds McDonald's
+[61:07]Krystal Ball
+related.
+[61:09]BC
+McRib is back. We didn't even talk about that, that yet.
+[61:12]Krystal Ball
+Western Digital, Oracle, ARM Holding Circle, SanDisk, Robinhood, Seagate, ServiceNow, Super Microcomputer, Intel, Adobe, Broadcom, Marvell Technology, Alphabet, that's Google, IBM, Micron and Metta all down more than 20%. Some of them a lot more than 20%. And so you know, there's a real question is this is, is it happening? Right? We've Been wondering if there's going to be. If AI is a bubble. I think most people think it is. That doesn't mean that AI isn't an incredibly consequential technology. You guys probably know I'm personally in the camp that it is an extremely devastatingly, I would say consequential technology. I also think that it is likely to lead to some sort of a massive stock market crash because similar to railroad, similar to the dot com bubble, Internet was very transformed. There also was a giant stock market crash and a bubble that was built up. We're seeing the massive build out. So anytime you have a lot of companies that are pulling back, we've seen, you know, warnings coming from some inside the industry about the financial situation. I don't know guys, it's all very, it's all very ominous. Between the hacking, between the financial situation. Then you've got the US military that like retraining soldiers how to dig mass graves and threatening existential insanity. Apparently on Iran. It's, it's really a pretty ominous landscape out there right now.
+[62:42]Emily Jashinsky
+I just want to say that the administration was trumpeting the economic growth numbers yesterday. And John Carney, who writes honestly is a very good economic newsletter every single day at Breitbart, it's called their business Digest points out that the Commerce Department reports The economy grew at 3.4% annualized rate in the third quarter. That's accelerating from 2.2% in the second quarter and beating economists expectations. Business investment drove the acceleration. But where was the business investment going to? Non residential fixed investment grew at 12.7% annualized rate contributing to 1.78 percentage points to GDP growth. It was going to. As John writes, the most impressive numbers came from information processing equipment. Investment in computers and peripherals contributed.0.72 percentage point to the GDP growth. Other information processing equipment contributed another.014 point. So nearly 9.10 of a percentage point of economic growth came from business investment in information processing equipment. And so when you drill down into the specific directions of the GDP growth and then you look at the fact that The S&P 500 is what like 30%, 35% the Mag 7 companies. The bubble recipe with the circular investment scheme as well is just glaringly obvious.
+[63:54]Krystal Ball
+There is one thing that's up though and that's oil.
+[63:57]BB
+So yes,
+[63:59]R
+there we go.
+[64:00]Krystal Ball
+Oil is in the green guys. Don't
+[64:02]AV
+worry.
+[64:02]Ryan Grim
+Those barrels in my backyard are just getting more and more valuable. Valuable.
+[64:06]Emily Jashinsky
+Ryan is a character from It's Always Sunny in Philadelphia. Have you seen the plot of the episode where the. The episode where they go around and they pump their own gas into the barrels and keep it. So they're gonna sell that at a profit. That's the way to go. Right now,
+[64:19]Krystal Ball
+unironically might not be the worst idea in the world.
+[64:26]Griffin
+We'll release a prepper kit with all the things you can order. The premium membership. Good idea Oil.
+[64:32]Emily Jashinsky
+That's unironically a good idea.
+[64:35]BD
+Well, there's.
+[64:36]Griffin
+There's one area where things are going really swimmingly, and that's the Muse AI, which is solving a lot of people's issues. DoorDash has reported that they've received not tens, but a couple hundred orders through Muse. So everyone's really taking off in that direction. They've only. They've only gotten like 200 orders through the Muse AI app. And they must have been all pizzas that Zuckerberg ordered or something like that. So this technology has
+[65:03]BE
+really changed one
+[65:04]Krystal Ball
+zip code in San Francisco basically. Probably.
+[65:09]V
+I mean, hundreds
+[65:10]Griffin
+is crazy low considering how many people have signed up for Muse.
+[65:13]Krystal Ball
+That is really true. I wonder what people are mostly using it for. I am curious about the. The use case. Please don't give it access to your bank account. People, please
+[65:22]E
+don't do it.
+[65:23]AD
+That if you work at Binance,
+[65:25]BF
+do not give access to your work laptop. Did
+[65:29]Krystal Ball
+you guys see that? There was some. I can't remember which company, Deloitte or some contractor that gave their AI agent access to, like, classified government systems. And it. I don't know what. It downloaded a bunch of stuff it shouldn't have. Whatever. I mean, so people are just like. They're just absolute idiots where this is concerned. And I think. Think it's.
+[65:51]E
+I mean,
+[65:52]Krystal Ball
+you know, people are used to a certain level, I guess, of trust in companies of like, well, if they're putting the pro. The product out, it has to be safe. You know, if they're putting this product out and I'm allowed to connect it to the bank account, it must be fine. Or allowed to connect it to the classified DHS system or whatever it was. It must be okay.
+[66:13]E
+But
+[66:13]Krystal Ball
+you cannot take that for granted. Like,
+[66:15]E
+you are on your own to think this through and please,
+[66:18]Krystal Ball
+please,
+[66:18]E
+please
+[66:19]Krystal Ball
+think it through. There was
+[66:20]E
+another
+[66:20]Krystal Ball
+crazy thing that happened. I think we have an element for this too, where somebody hacked into some of the freezers at commissaries at. I don't know if it was one military base or multiple mil. Military base. And then, okay, six bases malfunction. And here, listen to this part. In at least one of the cases, Friezer didn't simply stop working working. Instead, the cooling unit's temperatures were cranked up overnight, yielding massive amounts of wilted or melted food. In the morning comes. As the Pentagon Prepares every major US military base to operate for at least 90 days without outside electricity, fuel, water or supplies, one person was that I saw was theorizing. You know, sometimes hackers, they'll sort of like test like what can we do? What can we get away with? This could be a sort of like test run of how what systems are able to gain access to. I'm also reminded something very similar just happened in Fear France, in grocery stores in France where there were a bunch of freezer systems in just random grocery stores, not on military bases that were hacked into and disabled and a bunch of food spoiled as well. So I don't know, it's. It's all very unnerving.
+[67:33]Griffin
+But don't worry, we're adding chat GPT to every whirlpool and refrigerator so that when I put my milk in it can scan it and let me know that it's expired. I couldn't figure that out any other way. So
+[67:47]Krystal Ball
+yeah, next time we have the billions are stolen from Binance, it's going to be like your refrigerator hacking into a crypto wallet to sustain its, its AI spend or its compute spend.
+[68:01]Griffin
+Yep. Well, quite a few different storms brewing around these midterms, as Crystal alluded to. Let's get to some other segments. We have two Congress people up next. Let's talk to them now.
+[68:14]Ryan Grim
+So in California, since they moved to the top two system, oftentimes you'll have either two Republicans or two Democrats in a general election and in two races that we're gonna focus on today, one Northern California, one Southern California. My Vang is running against incumbent Doris Matsui up in the Sacramento area. And Angela Gonzalez Torres is challenging Jimmy Gomez in the kind of Los Angeles area is that. Yeah, the heart of Los Angeles, California is a whole nother world to us over here,
+[68:43]Emily Jashinsky
+to Griffin,
+[68:44]Ryan Grim
+not the Griffin, but the rest of us just do not understand
+[68:47]Angela Gonzalez-Torres
+Los Angeles. I don't know if you've heard of us. Yeah, I've vaguely heard of it.
+[68:51]Griffin
+It's a very diverse district though. I mean, you've got part of downtown Koreatown, then you've got Highland Park, Glass park up there. So very different communities all coming together in that district.
+[69:03]Ryan Grim
+Exactly my thing I want to. My colleague Julian Andreoni wrote a recent piece head over a drop site headlined APAC Aligned Groups Gift Door. It's Met Doors Matsuya $785,000 Blitz of Last minute attack ads coming through, a variety of APAC and APAC linked packs. They're not doing it with their, with their own name. Doris Metsu herself has loaned her campaign enormous amount of money. What, how, how has, why is AIPAC interested in this, in this race?
+[69:36]E
+Well, I think AIPAC is interested in the race because I've been pretty vocal about the genocide that's happening in Gaza. And long before I ran for Congress about a year ago, when we launched about three years ago, I actually led the effort for a ceasefire resolution in the city of Sacramento. And I been in front of the FOL Federal Matsui building, the building named after the Matsui family with our Muslim siblings and Palestinian siblings, to really call for a ceasefire. And so they know that I've been vocal about the issue. But it's also because the current congresswoman is probably behind on polling. I mean, you just said it yourself, Ryan. This past weekend she loaned herself about $4 million in totality for this race. About $7 million in this race. And no one should be able to buy their seat into Congress. Congress.
+[70:27]Ryan Grim
+All right, And Angela. So Hassan Piker has become an issue that, Dora Doris has like injected Hassan Piker into, into that particular race. But also in, in, in your race, there's this thing called a red box which candidates know about, which is where the candidates kind of signal publicly to a super PAC what they would like to see. People, super PACs, advertisers, they're not, they're not allowed to communicate privately with them. So they communicate in this cryptic public way. They say here Angela Gonzalez Torres is campaigning and raising money with an online political influencer who has proclaimed that America deserved 9, 11. And then they, they basically say that they want them to specifically target ads at Democrats over 40 who will be offended by this Hasan Piker connection.
+[71:17]BD
+All minor parties, I mean, they don't name it him though.
+[71:19]Ryan Grim
+And all Republicans. Right?
+[71:21]BH
+You're so right. Yeah.
+[71:22]Ryan Grim
+Is that, is that because they don't want it to show up in Google? Like
+[71:25]AW
+that could be like, so,
+[71:28]Ryan Grim
+so Hasan Piker has,
+[71:30]AT
+you know,
+[71:31]Ryan Grim
+done some fundraising for the campaign and has, and has tried to boost your, your campaign. What has, you know, has he publicly gone after your connection to him? Or is this the, or is he's doing it, this, this kind of subtle private thing? How is it, how's that playing out in the race?
+[71:49]Angela Gonzalez-Torres
+I mean. Yeah, I, I think it's another sign of bad judgment and desperation. Representative Gomez's Office is also using official office funds, discretionary dollars that should be put back into the community for mailers. And so we haven't seen that in, in a decade as well. So there's just all these different signs because a lot of people are really turning their back on him this time. And um. And yeah, this, this district is so progressive. I mean, it's a safe blue seat. We really can choose which kind of Democrat we want to elect. And it's, that's something that's, I don't think is going to work in this district, but they really don't have anything else, I think in there. There's also something about me not disclosing my student loans. I'm a first time candidate. I totally forgot about that. I thought people didn't, I didn't know people wanted to see that. So we just had to pay a late fee. But really things like that, you know, they're really trying to stretch and it's just not going to work.
+[72:48]Krystal Ball
+Angela. And my, both of you have really inspiring personal stories and you know, immigrant stories that I think would be relatable to a lot of people and inspiring to a lot of people. If you could just share a little bit about yourselves and how you came to these races. And just so people know you're both challenging Democratic incumbents from the left, I would say, you know, Israel has emerged as a central dividing line in a lot of ways in both of your races. Although it's not obviously the only thing that's going on. Angela, if I could start with you, just a little bit of your, your personal story.
+[73:17]Angela Gonzalez-Torres
+Yeah. So I'm Angela. I'm running to be the next U.S. house rep for Los Angeles. I am fifth generation Angeleno, four generations in Highland Park. And really this was not the plan for me. I was pursuing law school and was at UCLA actually when the student encampment started in solidarity with the Palestinian Liberation movement. And so, so fully immersed myself in that. My mom's been talking about Palestine for a long time, but like many other Angelenos, I've just been so bound to capitalism. I mean, even working two jobs through the primary election is a reality for so many of us with the cost of living continuously getting in the way of us being able to live our lives. But I think I really felt the urgency of the moment as well when, you know, I saw the blueprints ISIS currently operating under to terrorize our institutions, immigrant communities were created in Gaza. And I just learned so much about this complicity. And Gomez, Representative Gomez being one of five, you know, top five recipients of campaign contributions or, you know, he's accepted the most money from AIPAC than any other California Democrat. And, yeah, it's just, it was. I said, enough is enough. I asked him to sign on to block the bombs and to really show up for our community. And I had no idea he would find himself under investigation. But I take that very seriously as well. Being raised by a single mom who, you know, we've been building women empowerment programs here in East LA for a long time. And so, yeah, we're trying to get down to the bottom of it.
+[75:01]E
+Go ahead,
+[75:02]Krystal Ball
+Mai.
+[75:03]E
+Yeah. And a little bit about me. My name is Mai Vang. I'm the proud daughter of Hmong refugees, eldest of 16 children in my family. I'm a current city council member. And I grew up in South Sacramento, born and ra. I grew up on Medicaid and Food Stamp. And had it not been for these critical programs, I probably wouldn't be here today. I really believe that government can be used for a force of good if you have the right people elected into the halls of Congress. At City Hall. I was the first in my family to go to college. And then I came back home to live on and help mom and dad and help the community that raised me. I came back as a community organizer, started a nonprofit called Hip Hmong Innovating Politics to get our Hmong community. But our diverse community in South Sacramento engaged in the political party process. I was on the school board for one term, four years, and I'm a current city council member now. And I often share the story of how I actually love being a city councilwoman because I love seeing the tangible change that we can create at the local level. And never really saw myself running for Congress until last year when Trump was reelected in 2024. We entered 2025 and really didn't hear much from the congresswoman. And we were working with immigrants and refugees to really help them because they were getting kidnapped by ice, taken by ice, and we were building cases around many immigrants and refugees. And there were many advocates and community members that asked me if I would consider running because we had a congresswoman that was very complacent and wasn't answering any calls. And at that time, I actually said no, because several things. One, you know, I have deep gratitude for the Matsui family that have served our region for 47 years, almost half a century. And also, as a daughter of Hmong refugees, we are taught that to love on our elders, not challenge our elders. And I had told the team that I would just meet with, the congresswoman, let's meet with her, work with her in partnership. And so after seven attempts of sending her emails and finally getting her number and texting her that I wanted to meet with her, we finally got a meeting scheduled. And that was the end of August. I walked into the Matsui Federal Building, I had a 30 minute meeting with her, the first 15 minute. I took that time to thank her for her service, ask her how she was doing under this authoritarian administration, then started sharing about the work that we were doing on the ground. About halfway through the meeting, I asked her, congresswoman, what is your position on immigration? And she turned to her staff and she asked them, what's our position on immigration? And her staff looked at me and said, have you spoken to the state senator or the assembly member? And I said that I had, but immigration is a federal issue. And she looked at me and she said, look, Ma, the most important thing right now is that we just got to win back, back the House. And when she was explaining about winning back the House, which I absolutely agree with her, I just thought to myself, and I was sitting there, not as a councilwoman, I was sitting there as a constituent with just such deep disappointment that my congresswoman didn't have the fire and didn't really have a solid position on immigration. And then I started hearing the voices of my friends and family saying, you gotta run, when they were telling me to run. And I thought to myself, should I run? Should I not do so? I was like debating like in my head while she was talking about winning back the House. And I thought to myself, you know, out of respect, I probably should tell her that I'm considering at least because I may not get a chance to speak with her again. And so at about two minutes left, her staff was like, councilman Ravane, your time is up. It's time for you to go. I got up, I put my backpack on, and in that moment I found the courage to tell her that I was considering. And so I said, congresswoman, before I leave, I have one last thing I'd like to share with you. And she said, yes. And I think said, I'm considering running for Congress. And she looked at me and she said, are you running against me? And I said, well, look, I'm on city time, so I can't talk about campaigns because it's illegal. We're in the federal building. But I'd be happy to move my calendar around and accommodate your schedule so we can talk about why I'm considering I shook her hand. I walked out of the Matsui building and then I called my husband and he's like, how did it go? And I said, I think it went okay, but she didn't have a position on immigration. And he goes, we're running for Congress, aren't we? And I said, I don't know, let's talk about it when I get home. And so we've been running our campaign for about a year now. And I'm just so proud of the grassroots campaign and we've been able to build over a thousand volunteers knocking on doors. District 7 after Prop 50 has become a little bit more purple. It is a solid. It was a plus 22. Now it's a plus seven. Still a plus seven dem. But 29, 30% is Republicans. And so she's hoping to get those votes. But I've been out talking to Republicans as well and I think there's a deep frustration, disappointment in the establishment, no matter if you're a Democrat or Republican. And so we're gonna do everything we can to see if we can get across the finish line. And I'm hopeful because I really do believe in people power movements.
+[80:03]Emily Jashinsky
+I want to pick up on that point. There are, I've heard from some Republicans who are. They call into the serious X. I'm sure that they do and say I'm thinking about voting for Democrats or know yeah, it's something that I don't maybe want to vote for the Republican. I might vote for a Democrat especially. I've heard that from people in Michigan and Ohio. So maybe not a ton of those voters where in the districts that you're running in, but some as you were just alluding to, what can Democrats do in the House of Representatives since Donald Trump will still be the president, this is one of the questions that they ask to immediately tackle affordability to end the war. What would this for both of you? Some top legislative priorities be knowing that they might have to be bipartisan if you want to start bringing prices down immediately.
+[80:46]E
+Yeah, I can take that. First Angie, I think for me the first hundred days, I think it's going to be really important to work aggressively to restore all the cuts made a Medicaid and food stamp which I would say also Republican, no matter your party affiliation benefits from. It's so important critical safety net programs. I think that immediate relief is going to be really important. And so I think working with Angie and my colleagues to make sure that we actually when we get the majority of the House to restore those cuts I mean that is going to be top priority. And then once we do that, I think the overall oversight and accountability piece is really important. I think at least what I've been hearing from my voters and my constituent is like restore the cuts and then we have to figure out ways to hold this administration accountable. Whether that's bringing them in for oversight for investigation, subpoena to build a case, that's really key. But my goal right now, once we get is we gotta undo the harms of HR1 and so making sure we restore those cuts.
+[81:43]Angela Gonzalez-Torres
+Yeah, definitely. And Angie me this, this Angie because I keep getting tagged in Angie Nixon stuff and I love her, I love her. But that's on the other side of the. But someone who I hope we get to work with as well, you know, to really lower the cost for Americans. But here in Los Angeles, Angelenos are really struggling with just making ends meet. I mean
+[82:05]E
+the Trump
+[82:06]Angela Gonzalez-Torres
+regime has really brought
+[82:08]E
+this fight
+[82:08]Angela Gonzalez-Torres
+to Los Angeles. There's
+[82:09]E
+parts of our district that are
+[82:10]Angela Gonzalez-Torres
+unrecognizable due to. And so I really want
+[82:14]E
+to fight
+[82:14]Angela Gonzalez-Torres
+for that cash assistance. That would just help so many families breathe a little easier. In parts of east la, Boyle Heights, you know, we had an oil spill, the Lineage warehouse fire, you know, the warmest, one of the warmest years on record. No air conditioning in our public schools or if people did have air conditioning, you know, racked up utility debt. And then on top of that, all this, you know, these ICE raids and that's been really impacting so many people. So definitely want to address, you know, immediate assistance where we can. Again, Representative Gomez is using congressional funds for himself that should be put back in our community. And so I take that very seriously. And we're already looking at what is possible short term, but long term we definitely will work. You know, there's this bicoastal effort of how we're going to address this real harm that this administration has caused.
+[83:12]Ryan Grim
+And Griffin might have some Los Angeles questions, Angela, but what's go. Do you have DSA support? I've been, I've been trying to follow what's going on in the LA Mayor's race.
+[83:23]Angela Gonzalez-Torres
+Oh
+[83:24]Ryan Grim
+yeah, some elements of the. Some like the NPC committee wants to drop is mad at the local DSA for Indonesia endorsing Nithya Rahman for mayor. But like, yeah, can you give us any insight into that? And also. So do you have their support and like how is that playing out in your race?
+[83:43]Angela Gonzalez-Torres
+Yeah, nearly every person on my staff is also a dues paying member. So before we received the official Democratic Socialists of America Los Angeles chapters endorsement, we had so many members already engaged. Just because I've been organizing. I mean, we've been part of this coalition
+[84:03]BI
+of
+[84:04]Angela Gonzalez-Torres
+local leaders and progressive organizations. DSA LA's carried a lot of that weight in standing with our neighbors, like even fighting this, this massive warehouse from being built directly across the street from an elementary school in Lincoln Heights. You know, DSA really showed up when I needed their help then in the absence of our current Congress member. And so we built this organizing power that we're now seeing help us knock thousands of doors every weekend. Yeah. And so we're proud to also, also have the national DSA's endorsement as well.
+[84:36]Ryan Grim
+Maya, is there a DSA Sacramento?
+[84:38]BI
+I don't even know. Yes,
+[84:39]BJ
+there is a sacrament. There's gotta be a few.
+[84:41]E
+Yeah, there's a Sacramento dsa.
+[84:44]BK
+Ryan, we need to send you some.
+[84:48]E
+He's got to go on safari to California. I got you my. I think. Thanks, Angie. I, Yes, I do have the support of the local Sacramento DSA chapter, but I'm not a dues paying member. But I am proud to have their support. I identify myself as a progressive Democrat. To me that means wanting to see progress in our communities. And just this Wednesday, two days ago, Hasan Piker was here. But it was actually Sacramento DSA chapter along with UAW that launched that canvassing of 700 people who signed up. It was incredible and amazing sight to see, you know. And I know that Angie has gone Hasan hiking show too. But he came to Sacramento. I took him to go grocery shopping, Hmong grocery shopping for my mom and then had him try some Hmong food. And then, yeah, we rally the crew. But his audience is young, engaged and ready to vote. And I actually didn't even know about Hasan until I was canvassing with my students and they had said, have you gone on his show? We've been commenting in the chat to try to get you on there. And so folks are excited about him. And they showed up. They showed up. And I think for young people, because I always say we will be the margin of victory. You gotta give them a candidate that's willing to meet them where they're at. You know, it's about speaking to an audience whom I think so often both parties have left behind. And I'm excited to get them energized and engaged. I mean, in Sacramento county, only 1 out of 5 newly registered voters have registered as Democrats. I mean, we should learn from that and ask why, right? And so, you know, Just really excited to, to build our base here.
+[86:28]Griffin
+I've got a question kind of leading in that direction now. The billionaire tax is, Is on the. As well. And I got into an argue with my dad about it because my dad was like, well, they're gonna, they're gonna take all the money and do. Do nothing with it. You know, I think these are, you know, I've noticed a rightward shift to a lot of moderate liberals because they see something that a lot of people agree with, that California doesn't get things done. We couldn't build the. The train. The train is going to nowhere. The people mover at LAX is billions of dollars over budget and just caught an electrical. It seems like to a lot of normies that the left or the Democrats just can't ever get anything done in California. And that's sort of the frustrating conversation that I have with my dad a lot of the time. These are people that are turning into your Spencer Pratt voters, your Steve Hilton voters. Now, this isn't enough of a contingent to be a majority for a Republican to win, but these are real voters with real frustrated concerns that I wouldn't even call Republicans, but more moderate liberals that feel like the, their, their sense of the left is that they will take all of the taxes that everyone pays in California and do nothing with it. What's your guys's response to that and how can you change their minds?
+[87:47]Angela Gonzalez-Torres
+I'll start. Because if you're throwing your dad under the bus, me too. You know, it's real. We can't ignore that. I mean, I think
+[87:56]BL
+I.
+[87:57]Angela Gonzalez-Torres
+It's real. Yeah. And it's so real. And we can't ignore that frustration. I mean, because they, you know, really stored their hope in this leadership that we have now and, and I think wanted change. And it's, it's something that I'm frustrated with as well. And so. And even in terms of the Olympics coming to Los Angeles, right. I keep waiting for someone to say, you know, they will share the responsibility of making sure that it's ethical and that there's meaningful and long investment in Los Angeles. And so I'm, you know, that voice. I take all of this very seriously as well. And so what I will say about it is I'm sick of it. And that's why we're running. And we're definitely, I think, California. And in terms of our congressional representation and making sure every level of government is talking to each other, I think we're really on the cusp of us stepping it up because even an Advocate for justice like me running for this very important seat that I feel like is overlooked all the time. You know, it's one of the poorest districts in the country. Yet here in Los Angeles in C834, we're part of the fourth largest economy in the world, you know, and people can't make ends meet and certainly can't afford to pay attention to issues like this if they're, you know, working so much. And so I think we're really proving that it's possible to have different leadership and leadership that will also build this coalition here in California, which I think we're doing and requiring people to step it up and to take responsibility and to recognize that Angelenos and California, they're sick of it. You know, this can being kicked down the road and I'm not afraid to call it out. And I think that I hope your dad and my dad alike will see there will be a real fighter for us here holding it down.
+[89:53]E
+Yeah. And I think, Griffin, for me how I wanted to ask both of you.
+[89:59]Krystal Ball
+Yeah, go ahead, Mai. Yeah, I was
+[90:01]E
+just gonna say for me how I've been Talking about Prop 40 is really about saving lives, right? Because because of H R1 and just the skyrocketing health insurance, like people are going to lose their health insurance. And
+[90:14]BI
+it is
+[90:15]E
+for me a one time 5% tax on billionaires to be able to just save lives. And that's how I've been talking about it, at least to my elders and to my parents and just to our elders is that this proposition is for me, it's about saving lives. And I think a one time 5% on billionaires, they're going to be okay. So
+[90:37]Krystal Ball
+I wanted to ask both of you if you're concerned about the elections being fair because you have Trump of course, attacking the state of California in particular. This is the latest Justice Department pressures California with expanded election investigation. A lot of this focus on LA County Department has issued grand jury subpoenas to local election officials. It's part of a widening effort to prove unsubstantiated claims about large numbers of illegal voters in the state. They say that they widened this criminal investigation. The move escalates the Justice Department's pressure on the most populous state as the administration seeks to tighten its grip on the midterm elections by making unsubstantiated claims that large numbers of illegal voters are the rolls. Day earlier, a federal judge resoundingly rejected the Trump administration's bid to block the state from counting the votes of some 20,000 people, it says are likely non citizens, even though studies have found such fraud is very rare. So, Angela, I'll start with you, since a lot of this does actually focus on la, specifically in terms of the officials that are being subpoenaed. You know, how fearful are you of what Trump may do to try to cast doubt on the results of next week's election?
+[91:48]Angela Gonzalez-Torres
+I mean, it's, it's definitely keeping me up a little bit and, and putting, you know, a little bit of stress on our community and in our campaign in just in terms of, you know, encouraging people to get out the their vote. I think it is discouraging some people, but I, I feel like we've always met this moment without fear. You know, that the Trump administration being reinstated into power the second time was the reason why I'm running, because we actually really need to push back against this, these tactics of intimidation. I think, again, our district is home to one of the largest immigrant populations in the country. That's something that should be celebrated, and we've been attacked for it. And we've met the moment as grassroots organization organizers, making sure that we have even canvassers that are from parts of the district that people are hesitant to open their doors, you know, and, and afraid to leave their home. Like, we have people from those parts of our communities door knocking and letting people know their rights. And so we are, you know, thinking about the what ifs, but definitely are not leaning into fear. And I think that that fight was brought here in Los Angeles and we've been holding the line, and we're definitely not backing down.
+[93:13]E
+Yeah. And I would add, Trump knows he's losing. He knows he's losing, and that's why he wants to limit our ability to vote any ways that he can. And I think for him, as he always does, is look for another reason or a scapegoat to blame a group. Right. And I really do believe that our democracy is stronger when everyone that's eligible can participate. And this is a scare tactic. And before I was a city council member, as a community organizer, I've been on the front lines driving people to the pools, doing voter registration, trying to expand vote by mail, advocating for launch early to launch earlier vote centers. And so in our campaign, we're just telling people to make sure you vote, to take your ballot to a vote center or a Dropbox, and letting them know that it is within the right and for us not to be scared and to meet the moment. And so that's what we're doing in Sacramento right now or in CD7. And I think 22% of ballots have been returned. And so there's still many ballots out there. And so we're letting folks know that we're going to do everything we can to protect their vote. So for them to show up and, and we'll be ready to meet the moment.
+[94:21]Ryan Grim
+And last question for me, for both you guys, are there any, are you in any ongoing conversations with other potentially incoming members about organizing around the speaker vote or the, or the rules that are going to set be set in the first few days for how the Congress is going to operate? And if so like are there any demands that you guys are kicking around? Because I think in the past one thing that has happened is that the public doesn't have any idea what these members of Congress are fighting for internally. And so then they, they don't know how they can help. They don't know whether they should be for or against whatever they're fighting for. Is that something going on or is it too early to talk about?
+[95:06]Angela Gonzalez-Torres
+Well, it's about 7:30 here. Maya, you want to talk about it?
+[95:09]AB
+It's
+[95:11]Angela Gonzalez-Torres
+yeah, a little early, but yeah.
+[95:14]E
+Well, so I, I will say, you know, Angie, Angie Gonzalez Torres and I, we, we've been on several threads with candidates that we know are going to be for sure like Melod and Dar, Lisa and Claire and Donovan, like we've been in conversation they're kind of guarantee their seat. Obviously we take nothing for granted. They're still going to work hard across the finish line. And and I over here are just trying to make it out alive to you know, November next to four days away. But there has been initial conversation about how we will organize. And I think that the block that has kind of a guarantee they're seeing November has begun those conversation. And Angie and I would chime in, they're like kind of focus on your seat. Right. Because we're running right now. But there's initial conversation. I know that I publicly have taken the position that, you know, I want to have a conversation with leaders. Jeffrey, if he's in the queue. I think for me, voters across my district is asking for leaders who can meet the moment to take stance on issues that they've already taken a stance on. Right. Like getting money out of politics, abolishing ice, Medicare for all. And I do think that it's so important we have Democratic leadership who will stand up for families that I represent. And so I look forward to having those conversations with them. But I'm also an organizer at Heart. And I look forward to working with my colleagues on talking about what are some of the key issues and agenda. And then we also have the Progressive Caucus, too. Right. I think, you know, I've come from an organizing, but I've governed before, so I, I also know we have to navigate these kind of nuances. But, but for me, it's also going to be organizing with all of my colleagues as well and figuring out what are some of the key issues we're going to put forth. And I look forward to those. Look forward to those conversations.
+[96:54]Angela Gonzalez-Torres
+Yeah. Can I. I'll add, too, because I do think we need more organizers in office, and this is proof as to why, because we've been in constant conversations and nobody at the doors. When I'm canvassing, you know, 50 hours a week, it feels like a hundred hours, but like nobody's asking about Hakeem Jeffries. Honestly, nobody really even knows who Jimmy Gomez is. It's. It's incredible, you know, but I do think what people want is to see someone who's actually going to fight back against Trump and they wanna be able to eat. This is a president who my opponent, a Democrat who should not call himself a progressive, shares the same donors with, has found himself under investigation as well, at a time when we are seeing the longest food lines at local food banks, when this president is pleading with the Supreme Court to continue to starve Americans. And so people in this district wanna eat. And I think that we have a real opportunity, should we be elected as this new in class in Congress, to organize, to make sure that that's a possibility also long term, that we get corporate money out of politics, that we actually pass Medicare for all, that we prioritize things that will improve the quality of life for Californians.
+[98:16]Griffin
+All right, well, I think that'll do it for us. Thank you so much for both joining Mai and Angela.
+[98:22]BE
+Thank you. And we'll have links, of
+[98:24]Griffin
+course, to both of your campaigns in the descriptions, but also let the audience know right now where they can find, find out more about you.
+[98:32]Angela Gonzalez-Torres
+Angelaforcongress.com that's number four. We're canvassing Halloween and the Sunday and the Monday and the Tuesday and then. Yeah, and, and people can learn more. Angela Gonzalez Torres for Congress.
+[98:47]E
+Yeah, and folks can go to myforus.com to sign up to donate. If you live in Sacramento, Elk Grove, Lodi, Gulf, El Dorado, Placerville, and have family or loved ones, please tell them to vote. If you don't live in the district, go to myforus.com sign up to phone bank versus virtually from where you live or make a contribution because my opponent just loaned herself $7 million to buy her seat. And what she's spending in this one week is how much we've raised for the general election. So, you know, this campaign will have to show. We're going to show how organized people can be organized. I know it's crazy that like the amount we raise the
+[99:22]BM
+mouse this
+[99:23]E
+week for ads is how much I raised for the general election. So we're going to show them that we could, we can beat money. And so please go tomyforus.com. we got this. Yeah, we got this. Go to my for us.com and tap in and let's finish this. We got four days to go.
+[99:40]Griffin
+All right, we'll be tracking both your races. And Angela, after the election, maybe our dads can do a little cookout or
+[99:46]AY
+something.
+[99:47]Z
+Okay. My
+[99:48]Angela Gonzalez-Torres
+dad's in Tijuana,
+[99:49]C
+so I don't know if your dad has a passport. We'll
+[99:52]R
+talk about it. Yeah, we'll.
+[99:53]Griffin
+We'll make it work. We'll make it work. All right, guys, we'll. We'll see you later. Good luck.
+[99:57]Krystal Ball
+Thanks, ladies. Good luck.
+[99:59]Griffin
+All right, it's our favorite time of the week. It's the Breaking Points ama. You, of course, can submit your own question. There's a link in every Daily show email for premium subscribers. And we also have some very fun premium stuff coming up for our live streams next week. We, of course, are going to be live streaming at 6pm Eastern to the public. And then at some point in the night, we're switching over to the BP After Hours where it's going to be an exclusive stream just for, for our members. We're going to be answering a ton of questions, chatting about the night, and we'll also be going live bright and early the next morning. So you should never not have Breaking points on your TV for at least a 48 hour period. But let's get into some AMA questions for this Friday. It is a Halloween AMA. So let's start with Rebecca Peel. Last year for Halloween, I went as Necro. Nancy Mace, my partner was JD Vamps. This year, I'll be Katie Zacharia getting the axe. Nice,
+[100:58]BN
+Nice, nice. Funniest, unhinged,
+[101:01]Griffin
+most problematic, most memorable costume you've ever worn.
+[101:05]Emily Jashinsky
+Oh, most problematic, most problematic.
+[101:08]Krystal Ball
+I don't think I'm gonna beat Reagan. Reagan was really good. Ray Gun was really, really good. Yeah, I mean, I do, I do. I do think the mar a lag face bit was Was pretty, was pretty fun. But Reagan was amazing. I had dance moves like it was. It was wonderful. I enjoyed that a lot.
+[101:30]Ryan Grim
+I was a priest one year. There were some people offended by that. Oh,
+[101:33]Krystal Ball
+that's a little problematic. Okay, that's a little problematic. It
+[101:37]Ryan Grim
+was very easy. Just a little black shirt and a. Yeah,
+[101:39]Krystal Ball
+white pants. I mean, definitely my most problem. It wasn't actually a Halloween costume, but my most problem problematic was the one that I got, you know, canceled over during my congressional campaign when I went, as one does to my friend's triple Xmas party. And I mean, it caused quite a stir, but it also was helped launch me into national recognition.
+[102:06]E
+And so I probably would. I
+[102:07]Krystal Ball
+definitely would not be sitting here with you fine folks
+[102:09]E
+today
+[102:10]Krystal Ball
+had I not
+[102:12]Ryan Grim
+your Kardashian
+[102:12]Krystal Ball
+as a
+[102:13]E
+dominatrix to the Triple X party.
+[102:16]Emily Jashinsky
+MSNBC was like, triple X? Tell us more.
+[102:20]Ryan Grim
+It's like, yeah, that is the PG Kardashian launch of a career.
+[102:24]Krystal Ball
+Totally. Yes. Imagine the backstory is that I leaked my own Triple X
+[102:30]BB
+Miss
+[102:30]Emily Jashinsky
+Costume. Actually, that would have been.
+[102:33]Ryan Grim
+You saw the 2010 wave coming. You're like, I'm losing. Anyway. Like, like it. Yeah.
+[102:39]BF
+Tea Party.
+[102:41]Griffin
+That was also from an era where there was like a social era when Facebook was early, where you would go to a party and people would take hundreds of photos of everyone drinking and then post all of them online
+[102:54]BO
+in albums.
+[102:55]Griffin
+That, that, that's such a crazy thing that I'm sure Gen Z and anyone younger could not even fathom. Like, like Gen Z. Now they'd be like, oh, that's for a Snapchat or an Instagram story that will disappear. No. Millennials were pulling, posting that as like full 150 photo albums.
+[103:12]Krystal Ball
+And there was no filter on that. Okay, no filter. The worst photos you've ever seen in your life. And we were just, we, we didn't care. We did not care. It
+[103:22]E
+was a better time.
+[103:23]Emily Jashinsky
+Even worse because you had to plug in a digital camera to your computer and hit like select the box on every picture you want to commit. Send it out of the cord.
+[103:34]Griffin
+No one saw anything of that.
+[103:36]AZ
+Yeah, yeah.
+[103:38]Emily Jashinsky
+Griffin, I feel like you've probably had some
+[103:40]Griffin
+problematic, problematic. No, I do. Okay. There was no, not a costume for that, but there was a Christmas costume. I was an extra in a Christmas music video where they wanted to be, to be one of the, like the, the kings from one of those stop motion Christmas movies like King Frost. So the makeup artist painted my face blue, but it came out way too dark
+[104:12]BP
+and I'm
+[104:12]Griffin
+like, hey, you had a. Come over here for a second. I was like, this seems like a really dark blue. Like, I don't know if I feel comfortable being on camera. And they're like, no, it looks. It looks blue. We'll fix it in post. I was like, no, we're not fixing in post. I'm leaving. So that's my closest problematic one. I
+[104:33]Emily Jashinsky
+convinced my friend to go right after Steve Jobs said that he died in September. I convinced him to go as dead Steve Jobs for Halloween. And it was. It was too raw. It was too raw.
+[104:43]Griffin
+That was a nation in mourning around that one. Okay, let's get to another question. This one's for Ryan from Jasmine. I'm not sure what to make of the allegations that Matthew Cole previously revealed sources leading to at least one of them being imprisoned. John Kirakao. Can Ryan hell make sense of Kiriako? Is that the guy who's on TikTok and he's like, I'm Benjamin Yahoo.
+[105:09]Ryan Grim
+I love. I love Karako. Yes. He has blamed Cole for 20 years for. For what. For what happened to him. They were. They were out to get Kiriaku because he blew the whistle on the torture pro on the CIA torture program. And the way that
+[105:29]BQ
+I. I don't.
+[105:30]Ryan Grim
+I don't have any personal knowledge of. Of this one, but. So this was like 2 2008. What Kiriaku says is that Cole emailed him and. And was working on a book that involved the CIA renditions and asked him a bunch of. About a bunch of different people. And he in one of his answers revealed the surname or the first name of somebody who used to be undercover. And I guess they were sponsored, relying on his. His or Matt's email and were able to get that email. Matt was also the lead reporter on the Reality Winner story and Reality Winner went to prison also. And the mistake he made there and I think he's. He's acknowledged this was he handed the document to a source, a longtime source who to, you know, to try to authenticate it. And what the government very cleverly did, did is said, oh, because he did that, we were able to find Reality Winner. That wasn't true. If you read subsequent indictments and follow the testimony,
+[106:40]BR
+she,
+[106:41]Ryan Grim
+they. She. There were like four people who had accessed the document and she was like the only one who had printed it out.
+[106:50]BS
+And they would have known either way.
+[106:52]Ryan Grim
+And they found that she had emailed the intercepts like podcast producers requesting a transcript of a particular podcast. So they would have had. She was one of four. She Printed it out and she had emailed the Intercept. So they would have known all that whether Cole shared the document with. With a source or not. And when they confronted her in at her home, she confessed like immediately to it. You know, so they didn't need anything from Cole. However, it was a mistake to share the document. Intercept has since
+[107:28]Emily Jashinsky
+paid the legal fees. Right?
+[107:30]Ryan Grim
+Yeah, they pet. They. Yeah, they spent like three or five million dollars on her. On her legal. Legal bills. And it has, it has led to a change in how a lot of investigative reporting is done. Like if you notice at drop site, we basically never, not never, but very rarely will publish documents. We describe documents, we'll quote from documents, but we'll quote carefully from documents because there's even a thing that they'll do now where a document will be. The wording will be even slightly different depending on who gets it to try to. If it gets leaked, figure out who. Who had access to it. So that's why when you, when you see our investigator reporting, we're often not even showing you the document. Which leaked leads to then people or sometimes we don't even reference that we have a document, but. But we use it to guide the investigative reporting. And then you'll have people online are like, oh, we're just supposed to trust you, bro? It's like, yeah, I wish I could document. Yeah. Wish I could tell you everything we know, but if I did, they'd be at somebody's door like this afternoon. So, yeah, so those are, those are reasonable criticisms of, of his, his work over the, the years. And it is a, you know, it is a hazard of investigative reporting. It can and, and it could happen to, you know, you do it long enough, like, the odds go up that it's going to happen to you.
+[108:55]Emily Jashinsky
+Probably explains why the new book has a lot of distance with the sourcing.
+[108:59]Ryan Grim
+Right. A lot of people are complaining. Why don't you give us more detail about. To talk to talk about the documents. You have to give us more detail about who these sources are. How are you so confident Confident in this. And yes, that's a good point, Emily. As you you can imagine, somebody like him is like, well, I'm going to tell you what I know and I'm not giving these ghouls the breadcrumbs to go out and find jail or execute the. The sources.
+[109:24]Griffin
+Gotcha. All right, this next one is for Bridget Cole. Emily, congrats to your brewers. I am so happy for them. My question is, I saw the dirty trick in Alaska with duplicate names on the ballot, which made national news. But I haven't seen national coverage of the trans flyers that went out in Texas to students instead of parents. It's a Republican dirty trick to scare parents. Have you heard about this and what are yalls thoughts? I haven't heard these flyers. Do you. Have you, Emily?
+[109:53]Emily Jashinsky
+I'm glad
+[109:54]Ryan Grim
+I've heard of this. Yeah,
+[109:55]Krystal Ball
+yeah. So there was a Republican women's group and this was like tracked down in court. So this is verified that sent these flyers saying, like to kids telling them that they should transition to the other gender. And so it was sort of a blatant attempt to some sort of trans panic. And there was a candidate who, a mom was like, holding this letter, like, oh my God, we got this letter. What is going on with this? And this was all, you know, this, the psyop that was created to try to foment exactly that sort of concern of, oh my God, the Democrats are trying to turn trans your kid. The public school teachers, the teachers unions are trying to trans your kid or whatever it is.
+[110:38]Griffin
+Emily, talk about Alaska. What's going on with this Alaska dirty trick?
+[110:42]Emily Jashinsky
+Well, you know, I just want to say with the, the trans flyer stuff, I have to go back and like, look exactly at it. But that's. If you're, if you're doing that shit, if you're misleading voters. I hate it. I think everybody hates it. I think it turns people against you. I think that's why the Vivek ad turned people against Vivek because they're like, you're lying to me, bro. Like, this is, it's, it's disrespect. And part of me feels like that's could, could boomerang on Paltola. I think the Paltola thing is whether she had any knowledge of it. The New York Times does try it to, does tie it to the DSCC and to the Paltola campaign. They don't have it to her directly, but part of the reason I think it's so dangerous is that Trump has sowed so much distrust and I think disproportionate distrust in the election system. And so anybody who does that shit is playing with fire right now. And I mean anybody like Democrat or Republican. And so it just feels like a really big unfold forced error. But of course, they didn't plan on, what was it the former campaign manager blabbing to the New York Times. It sounds to me like Palpola is a really bad boss and pissed off a lot of the employees and they started Leaking against her, and they haven't been able to contain that. I don't know if anyone has any knowledge of that. We're like, if. But that's what it sounds like to me.
+[111:54]Krystal Ball
+Yeah.
+[111:56]Griffin
+I think it's a fair guess. All right.
+[111:59]Emily Jashinsky
+Because the meatball the lizard. They leaked about having to feed meatball the lizard.
+[112:05]Griffin
+This one's for. This one. Yes. This one's for Crystal. I'm shocked you did not ask Abdul how he figured notorious loser Kamala could help him win. Is he whitewashing her image like Zoron did with Obama? Are you failing upper journalistic duty? What's upper journalistic duty?
+[112:23]E
+Well,
+[112:23]Krystal Ball
+I mean,
+[112:24]E
+I. There. Well, first of all, there's
+[112:26]Krystal Ball
+a limited amount of time you have to pick and choose what questions you're going to ask, et cetera. So I can't ask everything about, you know, that everyone would want asked. They gave us myself. Yeah. My own opinion is that, of course he's going to campaign with Kamala Harris. He did not change his positions. She came to him. She continues to be a very popular figure among black voters in particular, which is a group that, according to the national narrative, he needed to shore up. So he wants to win. I want him to win. And he didn't have to change his values whatsoever to benefit from that endorsement. You know, so same thing. Like, he has disagreements with Barack Obama. It would be absolutely idiotic for him to be like, no, Barack Obama, I don't want you to come to the state of Michigan. So that is my. That is my personal opinion on it. I think he wants to win, and he is doing it in a way that has been extremely admirable in how little he has sort of tried to change his positions now that he's appealing to a general election audience. And you can see the way that the knives have been out for him because he has. Hasn't been willing to do that and compromise his principles.
+[113:33]AH
+Yep.
+[113:33]Griffin
+Absolutely. And finally, from Shelly R. Boswell. All right. What the fuck happened to the fucking set? Okay. This question's for me.
+[113:43]BT
+No, it's a good question.
+[113:44]Ryan Grim
+We're all wondering. Jesus Lord.
+[113:47]BO
+So we've had some. We're
+[113:48]Emily Jashinsky
+all trying to find the guy who did this.
+[113:49]Griffin
+I've been working around the clock. There has been mechanical failures within our LED system. I've replaced cables, fuse boxes. I'm sourcing parts from all around the country. The set will be fixed at some point before our midterm coverage begins next week, I promise you. Thank you all for understanding. And I know there's been some later shows because of that, but the set still exists. It's just,
+[114:21]Emily Jashinsky
+it's doing well.
+[114:22]Ryan Grim
+Mind the mess. Is it going to be ready by Monday? Monday?
+[114:25]Griffin
+Like yeah, Ryan, it's gonna be ready by Monday.
+[114:28]Emily Jashinsky
+Well, I do want to shout out Griffin because that these meltdowns have been really tough and we want to get the shot on time and Mac and Griffin have been hanging in there trying to fix some of these things that are like actual analog problems with physical equipment and it's not easy to deal with. So thank you, Griffin.
+[114:45]Krystal Ball
+So guys, I have a breaking news update. Per Kyle who just texted me this. Apparently Trump is now un. Canceled. Canceled his rallies.
+[114:53]Emily Jashinsky
+Someone told him that he was. I bet this is what happened. Somebody told him that Susie, because there's been more leaks about Susie recently was thinking that they were hurting him and he's doing this as a middle finger. That's I, I bet what happened is someone told him Mr. President, they're trying to convince you to do tele town halls because they're worried your rallies are hurting this. The, the establishment is too scared to have have MAGA and they're trying to undermine
+[115:20]R
+you're. They're
+[115:25]Griffin
+hiding the best asses from you,
+[115:27]R
+sir. They're the, the most incredible
+[115:29]BU
+behind so many asses to see.
+[115:32]Krystal Ball
+So I guess he's going to Iowa and Kansas this Sunday which again we should just all reflect on the fact that Kansas and Iowa are critical battlegrounds. And there was a Washington Post poll out. Did you guys see this? That has Hamilton the Democrat up in Kansas by I think it's nine points
+[115:53]BD
+now.
+[115:53]Krystal Ball
+I don't think anyone, anyone. I don't think anyone believes that including the Washington Post which put down a whole explainer of like here's all the problems we had with this poll getting Republicans to respond and trying to wait the electorate appropriately. We're putting this out for transparency but we have reason to doubt that these are actually the, you know know reflection of the public opinion in the state. However, I mean polls are pretty consistently showing Hamilton with an edge. CNN had him up 4. I just saw another poll that had him up for other polls have had him, you know it tied or 1.1 way or 1 point the other way. I mean I think blans this is very much a real possibility. So anyway Trump back on the campaign trail. You know so whether or not it's benefits the candidates he's campaigning for or maybe this is the final nail in the coffin for them. That that is, that is remains to be seen
+[116:45]Emily Jashinsky
+and and by the way, if you don't trust the polls, I know we'll talk about this a lot next week, but if you don't trust the polls, all you have to look at is where Republicans are pushing their money and where Trump is going. You don't. You can look at the fact that gas is $4 a gallon. We're in a war. You don't have to look at the polls to say things are if you don't trust polls, that's not the only blinking red light. Republicans are on the ground just as much as Democrats are on the ground. And so if there were worried about certain states, it's not just because of a CNN poll or New York Times poll. Yes.
+[117:17]Griffin
+All right, that's going to do it for us for this Friday. We will be up and doing breaking news if anything major gets hacked, if we lose more crypto or something like that. Big week next week. Huge midterm coverage. The set will be back. We'll have a bunch of all four hosts, big panels, live streams. There's never been a better time to get that free trial. So you can join Ask questions and join the live streams@breakingpoints.com and we will see you all on Monday. Happy Halloween.
+[117:52]BV
+With ChatGPT, you can do more than get answers, you can get things done. Whether you're leading a big project, planning an elaborate trip, or trying to balance work and life, chat chatgpt can help give it a goal plus things like files, notes or project plans. Develop a trip itinerary with daily updates or create a prioritized schedule so you can spend less energy sorting out the details and more on bringing your biggest ideas to life. Get started at chatgpt.com
+[118:20]BW
+today we tip our wrench to Rock Auto customer Noah. My first car
+[118:24]BX
+was a 2001 Dodge Neon with a blue wing and it happened to match my high school sweetheart who's now my wife. Her black 2005. So my uncle has been in the industry for well over 25 years. He recommended Rock Auto immediately to buy my first set of brakes. I would recommend Rock Auto just because it's simple. It's easy to find the parts you're looking for. It's all at a good price.
+[118:49]BY
+Build your front end and back end together on base 44. Describe the product logic with a managed database, authentication and host hosting included. Spend less time assembling infrastructure and more time getting your product live. Go to base44.com
+[119:04]A
+this is an iHeart podcast. Guaranteed human.
+Useful notes for your own conversations.
+Wave summarizes your meetings, calls, and voice memos.
+Explore Wave →

@@ -1,0 +1,67 @@
+[
+  {
+    "sheet": "Collection",
+    "cell": "V9",
+    "value": "excluded"
+  },
+  {
+    "sheet": "Collection",
+    "cell": "Y9",
+    "value": "Purposive medium expansion and label search; not a representative frequency sample. Researcher decision 2026-12-01: Excluded because this is a long interview in which Democratic Socialist is mentioned only in passing. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "C11",
+    "value": "excluded"
+  },
+  {
+    "sheet": "TODO review",
+    "cell": "D11",
+    "value": "Researcher decision 2026-12-01: Excluded because this is a long interview in which Democratic Socialist is mentioned only in passing. Archive and previous coding retained. No further coding required unless reopened."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "A18",
+    "value": "D-20261201-SC005"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "B18",
+    "value": "2026-12-01T12:00:00.000Z"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "C18",
+    "value": "eligibility"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "D18",
+    "value": "ME-SEN-SC-005"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "E18",
+    "value": "Interview sample exclusion"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "F18",
+    "value": "Exclude source."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "G18",
+    "value": "Long interview with only a passing mention of Democratic Socialist, per researcher."
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "H18",
+    "value": "v0.4"
+  },
+  {
+    "sheet": "Decisions",
+    "cell": "I18",
+    "value": "No further coding unless reopened."
+  }
+]

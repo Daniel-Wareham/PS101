@@ -1,0 +1,17 @@
+HTTP/2 200 
+server: nginx
+date: Mon, 30 Nov 2026 22:28:41 GMT
+content-type: image/jpeg
+content-length: 1874724
+strict-transport-security: max-age=31536000
+last-modified: Thu, 20 Aug 2026 19:56:08 GMT
+etag: "6a875bd8-1c9b24"
+expires: Sun, 28 Nov 2027 16:26:53 GMT
+cache-control: max-age=31536000
+access-control-allow-origin: *
+access-control-allow-methods: GET, HEAD
+x-ac: 2.sjc _atomic_bur HIT
+accept-ranges: bytes
+alt-svc: clear
+server-timing: a8c-cdn, dc;desc=sjc, cache;desc=HIT;dur=3.0
+

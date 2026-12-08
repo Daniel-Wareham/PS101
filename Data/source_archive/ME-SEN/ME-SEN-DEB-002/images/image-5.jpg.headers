@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: image/avif
+content-length: 12451
+date: Tue, 17 Nov 2026 08:17:13 GMT
+content-disposition: inline; filename=S97DSva-show-poster2x3-JxR2MR4.avif; filename*=UTF-8''S97DSva-show-poster2x3-JxR2MR4.avif
+cache-control: max-age=31536000
+x-cache: Hit from cloudfront
+via: 1.1 8a1208a2d41bcb097a6ed66d2eb0f79e.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+x-amz-cf-id: GMImX431E6gdwKra_RNmQGSdnDB8wjmELlDYI30zwCtstpfaO2j-zg==
+age: 1174284
+

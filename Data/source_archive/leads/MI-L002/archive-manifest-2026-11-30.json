@@ -1,0 +1,151 @@
+{
+  "id": "MI-L002",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://afpaction.com/new-afp-action-ads-put-michigans-choice-in-focus-rogers-common-sense-solutions-vs-el-sayeds-radical-socialist-agenda/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://afpaction.com/wp-content/uploads/2023/05/APFactionColor.png",
+      "http_status": "200",
+      "final_url": "https://afpaction.com/wp-content/uploads/2023/05/APFactionColor.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "bc71da0268071b12cf62259e39e510dd6b46a47f3c6e06f1319e5db47e783e37"
+    },
+    {
+      "url": "https://afpaction.com/wp-content/uploads/2024/03/AFPA-FavIcon_v1.png",
+      "http_status": "200",
+      "final_url": "https://afpaction.com/wp-content/uploads/2024/03/AFPA-FavIcon_v1.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "e8ba013294e1a123f89420518fadce2896e47eb2d9f0ec36ac8a266a792472a9"
+    },
+    {
+      "url": "https://us.vocuspr.com/Publish/3218630/vcsPRAsset_3218630_155278_9af7b960-4f45-4228-bffa-1f9594c0be12_0.png",
+      "http_status": "200",
+      "final_url": "https://us.vocuspr.com/Publish/3218630/vcsPRAsset_3218630_155278_9af7b960-4f45-4228-bffa-1f9594c0be12_0.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-3.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "a8846ab7fdca39a3725d67ee84a305118f410a77ff30271a88cf22437e881737"
+    },
+    {
+      "url": "https://us.vocuspr.com/Publish/3218630/vcsPRAsset_3218630_155280_4cd0a029-e49a-4c3a-b4db-b1dffa3f020a_0.png",
+      "http_status": "200",
+      "final_url": "https://us.vocuspr.com/Publish/3218630/vcsPRAsset_3218630_155280_4cd0a029-e49a-4c3a-b4db-b1dffa3f020a_0.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-4.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "f75cfb575cc428cdf19d6e70869e04b3b9a5822f8e0200fba78d2f389a84ac4f"
+    },
+    {
+      "url": "https://afpaction.com/wp-content/uploads/2023/05/AFPactionWhiteYellow-1024x403.png",
+      "http_status": "200",
+      "final_url": "https://afpaction.com/wp-content/uploads/2023/05/AFPactionWhiteYellow-1024x403.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-5.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "a9c47df9a096f847a95659cd239349be9469b45281ab88f6e16f306235a6b253"
+    },
+    {
+      "url": "https://afpaction.com/wp-content/uploads/2023/05/librewhite.png",
+      "http_status": "200",
+      "final_url": "https://afpaction.com/wp-content/uploads/2023/05/librewhite.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-6.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "3edc36bbc9e8ee5c3e07ac204fe5ece3492f767881e6a1b2e7cf540d019f7741"
+    },
+    {
+      "url": "https://afpaction.com/wp-content/uploads/2026/02/CVAA_Logo_Wordtype_CMYK_FullColor-2048x639-1-1024x320.png",
+      "http_status": "200",
+      "final_url": "https://afpaction.com/wp-content/uploads/2026/02/CVAA_Logo_Wordtype_CMYK_FullColor-2048x639-1-1024x320.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-7.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "e5bdcd89c6c1a33f67db3a9ffe83d4a9282877156937ea879cebdd6284efd81a"
+    },
+    {
+      "url": "https://afpaction.com/wp-content/uploads/2026/08/AFPA_Social-Thumbnail_Logo_1200x628.jpg",
+      "http_status": "200",
+      "final_url": "https://afpaction.com/wp-content/uploads/2026/08/AFPA_Social-Thumbnail_Logo_1200x628.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L002/images/image-8.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "365fdd262fc95a9ad494107f292ebe743b3f21289c95ea1073f6f2acd55aa844"
+    }
+  ],
+  "media_links": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-K5GTPC9",
+    "https://www.youtube.com/watch?v=cDROxQG7jyU",
+    "https://youtu.be/cDROxQG7jyU",
+    "https://www.youtube.com/watch?v=VV2AQcXJZ0s",
+    "https://youtu.be/VV2AQcXJZ0s",
+    "https://www.youtube.com/channel/UCb3HLWA-E4YpRTxyrNaNUGA"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://afpaction.com/new-afp-action-ads-put-michigans-choice-in-focus-rogers-common-sense-solutions-vs-el-sayeds-radical-socialist-agenda/",
+    "http_status": "200",
+    "final_url": "https://afpaction.com/new-afp-action-ads-put-michigans-choice-in-focus-rogers-common-sense-solutions-vs-el-sayeds-radical-socialist-agenda/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L002/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "ab2e1e5b485923af651036f538f7062ca3d4d834e3d3fc37792a7e5425f56f6e",
+  "page_title": "New AFP Action Ads Put Michigan's Choice in Focus: Rogers' Common-Sense Solutions vs. El-Sayed's Radical Socialist Agenda - AFP Action",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "New AFP Action Ads Put Michigan's Choice in Focus: Rogers' Common-Sense Solutions vs. El-Sayed's Radical Socialist Agenda - AFP Action",
+    "og:description": "Lansing, MI – As reported in the Detroit News, Americans for Prosperity Action (AFP Action) launched new creative in its $1.425 million digital and streaming campaign in support of Mike Rogers for U.S. Senate, bringing AFP Action’s total investment in Michigan to more than $9 million this cycle. The new ads, “Laser Focused” and “Expensive,” …",
+    "og:url": "https://afpaction.com/new-afp-action-ads-put-michigans-choice-in-focus-rogers-common-sense-solutions-vs-el-sayeds-radical-socialist-agenda/",
+    "og:site_name": "AFP Action",
+    "og:image": "https://afpaction.com/wp-content/uploads/2026/08/AFPA_Social-Thumbnail_Logo_1200x628.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "628",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Written by",
+    "twitter:data1": "Kaitlin Zurdosky",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "2 minutes"
+  },
+  "transcript_path": "Data/transcripts/MI-L002-page-text-2026-11-30.txt",
+  "transcript_sha256": "2a132c42d519780d9fd7b70a3d2cc3a692f9febcdec6166260f900691b22134d",
+  "reading_path": "Data/source_archive/leads/MI-L002/offline-reading-2026-11-30.html"
+}

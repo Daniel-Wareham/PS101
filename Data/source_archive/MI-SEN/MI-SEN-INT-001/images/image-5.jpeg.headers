@@ -1,0 +1,18 @@
+HTTP/2 200 
+content-type: image/jpeg
+content-length: 155216
+date: Sat, 28 Nov 2026 09:59:54 GMT
+x-request-id: 7292693b19455ef57b234cc8c85f930b
+x-powered-by: Express
+cache-control: public, max-age=31536000
+content-disposition: inline; filename="8f69464d-1e4c-4cbf-9585-c0bad3f01f16_1024x683.jpg"
+content-security-policy: script-src 'none'
+etag: "W89QxhrcJyCiTWX30QibzQv56vxOHqjlsAGZ2kexdnY/RImRjZmFlNmNjNWVhN2JkOTJhMGVhMzIyMjUwMjEwYWEwIg"
+x-cache: Hit from cloudfront
+via: 1.1 3a39c7c1471dfc1dead152216a37e994.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: 2dWZNCLENS8BZA8x8cPJvMD6blJUtZOugbRD5FWaFzU5oWsQ1zZU1g==
+age: 217722
+vary: Origin
+

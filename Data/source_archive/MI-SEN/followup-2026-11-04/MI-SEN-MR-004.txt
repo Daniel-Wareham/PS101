@@ -1,0 +1,9 @@
+{
+  "source": "https://rogersforsenate.com/news/rogers-announces-new-coalition-democrats-for-mike-rogers",
+  "displayed_date": "2026-08-20",
+  "speaker": "Chelsea Rebeck, quoted by campaign",
+  "short_excerpt": "I'm not a socialist. I'm not a communist.",
+  "notes": "Speaker rejects labels for herself while contrasting with Democratic nominee. Do not record as El-Sayed self-identification or a direct Rogers quote. TODO: treatment and target interpretation.",
+  "capture": "Research excerpt/notes, not full archive",
+  "retrieved": "2026-11-04"
+}

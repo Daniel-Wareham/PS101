@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:41 GMT
+content-type: image/jpeg
+content-length: 3459
+server: cloudflare
+cf-cache-status: HIT
+priority: u=1;i=?0,cf-chb=(186;u=3;i=?0 513;u=5;i=?0 1748;u=6;i=?0)
+last-modified: Mon, 07 Sep 2026 10:33:58 GMT
+etag: "6a9e9316-2b15"
+age: 141874
+cache-control: public, max-age=31536000
+vary: accept, accept-encoding
+access-control-allow-origin: *
+accept-ranges: bytes
+set-cookie: __cf_bm=45vb0aEktL9nxWxKrMdpmbLm6W0dEoNX6woYNIvxzgA-1796077721.8053331-1.0.1.1-Bqp9FJI3PmWpXD7CVxY1TQtNTPo0V06jZQMTGppDb2LKxxxIjiESBpGLI1r0Q3oRoJFT5hV97n4D1ubToz53mAg_U8y5a32VeraBBC7ZXs.qm9SyzZCfXS8FiC.RfoDq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=newlinesmag.com; Expires=Mon, 30 Nov 2026 22:58:41 GMT
+cf-polished: ok, orig_size=11029
+cf-bgj: h2pri,imgq:100
+cf-ray: a62d4961494ca295-LAX
+alt-svc: h3=":443"; ma=86400
+

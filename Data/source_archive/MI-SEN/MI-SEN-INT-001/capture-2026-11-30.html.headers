@@ -1,0 +1,21 @@
+HTTP/2 200 
+core-api-cache-key: b2f58142-c0e5-4772-ad17-ed4e274bd540 3bc54aeb-52e9-48d4-bf6b-a7a028a9c56b
+set-cookie: fly_device=desktop; path=/; domain=.cbsnews.com
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+cache-control: max-age=14400, public
+link: <https://assets1.cbsnewsstatic.com>; rel="preconnect", <https://assets2.cbsnewsstatic.com>; rel="preconnect", <https://assets3.cbsnewsstatic.com>; rel="preconnect", </fly/bundles/cbsnewscontent/fonts/ProximaNova-Regular/ProximaNova-Regular.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/ProximaNova-Bold/ProximaNova-Bold.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/PublicoHeadline-Bold/PublicoHeadline-Bold.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/PublicoHeadline-Black/PublicoHeadline-Black.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/PublicoText/PublicoText.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/css/articleV2.min.css?v=23d39d999c66c4ef5422168865d99147>; rel="preload"; as="style", </fly/bundles/cbsnewscontent/fonts/TTNorms/TTNormsProSerif_TTNormsProSerif_normal_normal_400.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/TTNorms/TTNormsProSerif_TTNormsProSerif_italic_normal_400.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/TTNorms/TTNormsProSerif_TTNormsProSerif_normal_normal_700.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/TTNorms/TTNormsProNormal_normal_normal.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/TTNorms/TTNormsProNormItalic_italic_normal.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/fonts/TTNorms/TTNormsProBold_normal_normal.woff2>; rel="preload"; as="font"; crossorigin, </fly/bundles/cbsnewscontent/css/responsiveV2.min.css?v=23d39d999c66c4ef5422168865d99147>; rel="preload"; as="style", <https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.js?v=23d39d999c66c4ef5422168865d99147>; rel="preload"; as="script", <https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.responsive.js?v=23d39d999c66c4ef5422168865d99147>; rel="preload"; as="script"
+content-type: text/html; charset=UTF-8
+last-modified: Mon, 30 Nov 2026 20:30:03 GMT
+via: 1.1 varnish, 1.1 varnish
+x-device: desktop
+x-edge-forwarded-proto: https
+accept-ranges: bytes
+age: 7112
+date: Mon, 30 Nov 2026 22:28:36 GMT
+vary: Accept-Encoding, X-Geo-Country, X-Geo-GDPR, X-Device, X-Edge-Forwarded-Proto,Origin, X-Device, X-Edge-Forwarded-Proto,Origin
+set-cookie: fly_device=desktop; expires=Mon, 30 Nov 2026 22:33:36 GMT; path=/; domain=.cbsnews.com
+set-cookie: fly_geo={"countryCode": "US", "region": "CA", "dma": "803", "connection": { "type": "broadband"}}; expires=Mon, 30 Nov 2026 22:33:36 GMT; path=/; domain=.cbsnews.com
+fastly-restarts: 0
+content-length: 659820
+

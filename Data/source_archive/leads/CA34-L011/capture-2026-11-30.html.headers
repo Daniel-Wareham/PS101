@@ -1,0 +1,17 @@
+HTTP/2 402 
+date: Mon, 30 Nov 2026 22:28:47 GMT
+content-type: application/json
+cache-control: no-store
+cdn-cache-control: no-store
+link: <https://api.thelobbynews.com/.well-known/api-catalog>; rel="api-catalog"
+link: <https://api.thelobbynews.com/.well-known/api-catalog>; rel="api-catalog", <https://www.thelobbynews.com/developers/api/documentation>; rel="service-doc"
+server: cloudflare
+strict-transport-security: max-age=63072000
+x-robots-tag: noindex
+x-vercel-id: sfo1::g4m9c-1796077727296-a99be4b0a47e
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=VU9%2FcQd4l9l7MbD1B9HbteQ7xshBKHRUZXi1DANUlSgtyzwuWYpB%2Fipl3nRpCZBMX9BqbvfbFcYp%2FcyaSaP6P3UaP1xYFN5y2ivjM%2FnDyRZapDw1Sxa7tkCmpmYUo9E9TIjRej12sg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a62d49833a2ac13f-LAX
+alt-svc: h3=":443"; ma=86400
+

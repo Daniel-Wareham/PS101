@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/jimmygomezca/reel/DfAxg0ay09Z/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/868057118_18636559528008419_4626201529151967007_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pl2WIsG005wQ7kNvwEl5zzC&_nc_oc=AdqOY8z9YN_MIga5Sx16sWYsboFD7TuSuvdBEiLB7hS0fScpnrL-jZUMBooixqnoSKg&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=tVHa7YIK9d3811mraGadQw&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWMzrW8LmN3WSOAb1u3Oe6RhU4zbwcwqLqsof_2e7QQkw&oe=6B13B844",
+  "twitter:title": "Jimmy Gomez (@jimmygomezca) • Instagram reel",
+  "description": "77 likes, 11 comments - jimmygomezca on October 27, 2026: \"ICE doesn’t want us showing up unannounced. That’s exactly why I keep coming back. I just inspected B18 in downtown LA again, and they’ve already changed some practices because they know members of Congress can drop in at any moment.\n\nWe sued Trump and ICE, and won, to protect our right to inspect these facilities. I’m going to keep showing up, asking tough questions, and checking whether they’re following the law. Accountability takes more than their word.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Jimmy Gomez on Instagram: \"ICE doesn’t want us showing up unannounced. That’s exactly why I keep coming back. I just inspected B18 in downtown LA again, and they’ve already changed some practices because they know members of Congress can drop in at any moment.\n\nWe sued Trump and ICE, and won, to protect our right to inspect these facilities. I’m going to keep showing up, asking tough questions, and checking whether they’re following the law. Accountability takes more than their word.\"",
+  "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/868057118_18636559528008419_4626201529151967007_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pl2WIsG005wQ7kNvwEl5zzC&_nc_oc=AdqOY8z9YN_MIga5Sx16sWYsboFD7TuSuvdBEiLB7hS0fScpnrL-jZUMBooixqnoSKg&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=tVHa7YIK9d3811mraGadQw&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWMzrW8LmN3WSOAb1u3Oe6RhU4zbwcwqLqsof_2e7QQkw&oe=6B13B844",
+  "og:url": "https://www.instagram.com/jimmygomezca/reel/DfAxg0ay09Z/",
+  "og:description": "77 likes, 11 comments - jimmygomezca on October 27, 2026: \"ICE doesn’t want us showing up unannounced. That’s exactly why I keep coming back. I just inspected B18 in downtown LA again, and they’ve already changed some practices because they know members of Congress can drop in at any moment.\n\nWe sued Trump and ICE, and won, to protect our right to inspect these facilities. I’m going to keep showing up, asking tough questions, and checking whether they’re following the law. Accountability takes more than their word.\". "
+}

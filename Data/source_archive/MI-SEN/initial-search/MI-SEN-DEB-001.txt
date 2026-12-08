@@ -1,0 +1,9 @@
+{
+  "id": "MI-SEN-DEB-001",
+  "source": "https://www.wxyz.com/news/national-politics/america-votes/wxyz-tv-to-host-u-s-senate-debate-between-mike-rogers-and-abdul-el-sayed",
+  "date": "2026-10-21",
+  "observed": "",
+  "notes": "Primary video located: https://www.youtube.com/watch?v=IDRVmIMy4Uo. Secondary transcript at https://semblen.com/races/mi-senate/debates/2026-10-21 searched for socialis with no match. Do not treat as proof of absence. TODO: primary captions, segmentation and user audiovisual review. Do not import third-party automated classifications.",
+  "capture": "Research notes only; not a full source archive",
+  "retrieved": "2026-11-03"
+}

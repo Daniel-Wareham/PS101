@@ -1,0 +1,19 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:40 GMT
+content-type: text/html; charset=UTF-8
+cf-ray: a62d495408912ebf-LAX
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+link: <https://afpaction.com/wp-json/>; rel="https://api.w.org/", <https://afpaction.com/wp-json/wp/v2/posts/3748>; rel="alternate"; title="JSON"; type="application/json", <https://afpaction.com/?p=3748>; rel=shortlink
+server: cloudflare
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-edge-location-klb: 1
+ki-cache-type: None
+ki-edge: v=28.6.2;mv=99.9.9
+ki-origin: o1i
+x-kinsta-cache: MISS
+set-cookie: __cf_bm=D7_TKfv4iRLI7Wo37__2nG8.ZLRCASy1U7jEM59x.tc-1796077719.6876373-1.0.1.1-OEfCSICLBxvH6CBAQo34lCgTreRn5YaiW0vYod_NNr9g4dsMq7iAwIpCF51tXFAuN4pfJheqdCAnK1fsp6TDMzx10arKtBPGPr0H_jidMPIjWUjLgR3oZgkB9ywS2X_y; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=afpaction.com; Expires=Mon, 30 Nov 2026 22:58:40 GMT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nRgDw8eSSrr5%2Bui%2Fzd9PKX2KY4azjKqbfGkHgDX9HT9cUDT7E4F2XBqGfAGkVN6kdv9x74Q8PTN8e5DLkDuP0JObHZ%2BYzT1kY3Peh1kIyoS4RaRPHuMhuIzjB783Nj4%3D"}]}
+alt-svc: h3=":443"; ma=86400
+

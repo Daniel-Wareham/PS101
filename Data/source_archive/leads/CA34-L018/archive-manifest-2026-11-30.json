@@ -1,0 +1,34 @@
+{
+  "id": "CA34-L018",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://democraticleft.dsausa.org/2026/10/22/angela-gonzales-torres-hopes-to-bring-international-solidarity-to-the-u-s-house/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [],
+  "media_links": [],
+  "legacy_files": [],
+  "limitations": [
+    "Response is unavailable/access challenge; raw response is diagnostic, not the source content.",
+    "Alternate reader text recovered; original layout/images unavailable. Reader crawl date may predate recovery date."
+  ],
+  "response": {
+    "url": "https://democraticleft.dsausa.org/2026/10/22/angela-gonzales-torres-hopes-to-bring-international-solidarity-to-the-u-s-house/",
+    "http_status": "403",
+    "final_url": "https://democraticleft.dsausa.org/2026/10/22/angela-gonzales-torres-hopes-to-bring-international-solidarity-to-the-u-s-house/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/CA34-L018/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "60f310b3fe93dd9d1e478be0c6796eae566276892bcd583d274d5ae207285d2d",
+  "page_title": "Just a moment...",
+  "status": "text recovered; original HTML blocked",
+  "metadata": {},
+  "transcript_path": "Data/transcripts/CA34-L018-recovered-page-text-2026-11-30.txt",
+  "transcript_sha256": "4c8c8e4eb07a9fd158c674af779836b3564c184ea9831bf17f13aaefe7895b61",
+  "recovered_text_path": "Data/source_archive/leads/CA34-L018/web-extraction-2026-11-30.txt",
+  "recovered_text_sha256": "0376140c8a28d54e1ba52f224c3151be6f3d0c9b9465a9123f025fce61ac20f9",
+  "reading_path": "Data/source_archive/leads/CA34-L018/offline-reading-2026-11-30.html"
+}

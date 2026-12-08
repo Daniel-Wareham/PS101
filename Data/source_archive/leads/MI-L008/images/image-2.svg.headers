@@ -1,0 +1,11 @@
+HTTP/2 404 
+date: Mon, 30 Nov 2026 22:28:41 GMT
+content-type: text/html
+server: cloudflare
+set-cookie: __cf_bm=HUunLw.nnqab8RdzOD7EGh309vjy3ELjCohREXRCaa0-1796077721.6285825-1.0.1.1-hnSr7Bf3o3iHs4Ce9EAYd.6afmGSpFrPo72O.Or3z7BA5orA2FzqalazgzOdyI0Me5vJIrjP8kqg2ffofnvNPHFqvEiYocpLGaE8_xhlc6LYgDYVbBhXAWwziqnxTDM9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=newlinesmag.com; Expires=Mon, 30 Nov 2026 22:58:41 GMT
+set-cookie: _cfuvid=YlQgnlKhY1S0dpV2jDBUy5.hGWXdhOW5Ii5BlG5zOis-1796077721.6285825-1.0.1.1-5i.pXL3KeKGHMum51Vq_NFHqoD1mGZlJmLHt7O6b8mw; HttpOnly; SameSite=None; Secure; Path=/; Domain=newlinesmag.com
+vary: Accept-Encoding
+cf-cache-status: BYPASS
+cf-ray: a62d49602d1c07b3-LAX
+alt-svc: h3=":443"; ma=86400
+

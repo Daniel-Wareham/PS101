@@ -1,0 +1,22 @@
+HTTP/2 200 
+x-cbsi-device-id: desktop
+content-type: text/html; charset=UTF-8
+link: <https://assets1.cbsnewsstatic.com>; rel="preconnect", <https://assets2.cbsnewsstatic.com>; rel="preconnect", <https://assets3.cbsnewsstatic.com>; rel="preconnect", <https://assets2.cbsnewsstatic.com/hub/i/r/2026/08/20/8d42ecbe-438e-4a88-b3a8-e46425aae122/thumbnail/1280x720/e9c8091c30ffba82740d6a0461b08b23/cbsn-fusion-democratic-socialist-looking-unseat-jimmy-gomez-priorities-if-elected-thumbnail.jpg>; rel="preload"; as="image", <https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.js?v=23d39d999c66c4ef5422168865d99147>; rel="preload"; as="script", <https://www.cbsnews.com/fly/bundles/cbsnewscore/js-build/main.videoV2.js?v=23d39d999c66c4ef5422168865d99147>; rel="preload"; as="script"
+core-api-cache-key: 95047a25-caf4-43a4-8e3e-1c634a7c0905
+x-xss-protection: 1; mode=block
+cache-control: max-age=300, public
+last-modified: Mon, 30 Nov 2026 22:28:44 GMT
+x-content-type-options: nosniff
+set-cookie: fly_device=desktop; path=/; domain=.cbsnews.com
+via: 1.1 varnish, 1.1 varnish
+x-device: desktop
+x-edge-forwarded-proto: https
+accept-ranges: bytes
+age: 0
+date: Mon, 30 Nov 2026 22:28:44 GMT
+vary: Accept-Encoding, X-Geo-GDPR, X-Device, X-Edge-Forwarded-Proto,Origin, X-Device, X-Edge-Forwarded-Proto,Origin
+set-cookie: fly_device=desktop; expires=Mon, 30 Nov 2026 22:33:44 GMT; path=/; domain=.cbsnews.com
+set-cookie: fly_geo={"countryCode": "US", "region": "CA", "dma": "803", "connection": { "type": "broadband"}}; expires=Mon, 30 Nov 2026 22:33:44 GMT; path=/; domain=.cbsnews.com
+fastly-restarts: 0
+content-length: 803786
+

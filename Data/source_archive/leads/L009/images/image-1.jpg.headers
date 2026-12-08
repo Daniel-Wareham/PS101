@@ -1,0 +1,28 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:39 GMT
+content-type: image/jpeg
+content-length: 117124
+cf-ray: a62d49546a390914-LAX
+cf-cache-status: HIT
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 2954025
+cache-control: public, max-age=31536000
+etag: "ZuwvRug5bTKPG9Oai3OvqQ=="
+expires: Tue, 30 Nov 2027 22:28:39 GMT
+last-modified: Fri, 23 Oct 2026 19:47:08 GMT
+server: cloudflare
+strict-transport-security: max-age=2592000
+vary: origin
+cross-origin-resource-policy: cross-origin
+origin-cf-ray: a513918e5b37d749-SEA
+perf: 7402827104
+timing-allow-origin: https://twitter.com, https://mobile.twitter.com, https://x.com, https://mobile.x.com, https://lite.x.com
+x-cache: HIT
+x-content-type-options: nosniff
+x-envoy-upstream-service-time: 20
+x-served-by: t4_a
+x-transaction-id: 96a11f3fe0571384
+x-tw-cdn: CF
+x-tw-cdn: CF
+

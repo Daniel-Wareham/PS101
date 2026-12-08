@@ -1,0 +1,67 @@
+{
+  "item_id": "MI-SEN-MR-004",
+  "source_url": "https://rogersforsenate.com/news/rogers-announces-new-coalition-democrats-for-mike-rogers",
+  "archive_path": "Data/source_archive/MI-SEN/MI-SEN-MR-004",
+  "html_path": "Data/source_archive/MI-SEN/MI-SEN-MR-004/capture-2026-11-12.html",
+  "transcript_path": "Data/transcripts/MI-SEN-MR-004-2026-11-12.txt",
+  "capture_date": "2026-11-12",
+  "html_sha256": "aa54dfabebeab6d22c22a4ba2790dc191332bfe4560031596b81e5b90401aaed",
+  "transcript_sha256": "4e40f72d23c7a4e5feb15d60f9c88dc9cad6b1840f035567fbef9ef243be8d39",
+  "text_chars": 5557,
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/e1847f62-f4ae-49ab-b267-192de03928a1/2913e9e8-be22-bde8-ff4f-c8cb83994476.png",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-004/images/image-1.png",
+      "alt": "",
+      "saved": true,
+      "sha256": "38710ffa02e39e102bd1372c341fa33acf0e00dcfe897ee6c82573d38f33097d"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/681506cc2b7c736e58ddc008/f62c6ce5-ff21-4566-afdf-03af72e73f5e/thirdPartyMemberAvatar-681506cc2b7c736e58ddc008-b35089dd-7bbe-4daa-89db-e9266693ec0e?format=300w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-004/images/image-2.img",
+      "alt": "",
+      "saved": true,
+      "sha256": "cb8a47f66c38072c2190a12dd25cb0919c08a909927627c87ef09d7c03408625"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/c693c745-5b35-42b6-9ac9-4b97fecc29b0/RFS_230801_Logo_OnBlue.png?format=1500w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-004/images/image-3.png",
+      "alt": "Mike Rogers for Senate",
+      "saved": true,
+      "sha256": "b100841bfb7d9f3dba021b742265ef3df5246de1c3731a1acd56f1ad8f9bebdb"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/86485890-3493-47c1-98a2-0d09f4b2b19e/RFS_230801_Logo_OnBlue+%281%29.png",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-004/images/image-4.png",
+      "alt": "",
+      "saved": true,
+      "sha256": "af9a096a20d781af48b1295145056dd9f5f7d9390e33f7b2111f47c7fc431caf"
+    }
+  ],
+  "links": [
+    {
+      "label": "Alyssa Brouillet",
+      "url": "https://rogersforsenate.com/news?author=681506cc2b7c736e58ddc008"
+    },
+    {
+      "label": "",
+      "url": "https://www.youtube.com/watch?v=FHMWgSQv2z8"
+    },
+    {
+      "label": "HERE",
+      "url": "https://drive.google.com/file/d/1bG_LrTE3UhS7-hU90LodRna2vsxUNOGL/view?usp=sharing"
+    },
+    {
+      "label": "here",
+      "url": "https://youtu.be/FHMWgSQv2z8"
+    },
+    {
+      "label": "RogersForSenate.com",
+      "url": "http://rogersforsenate.com/"
+    },
+    {
+      "label": "Alyssa Brouillet",
+      "url": "https://rogersforsenate.com/news?author=681506cc2b7c736e58ddc008"
+    }
+  ]
+}

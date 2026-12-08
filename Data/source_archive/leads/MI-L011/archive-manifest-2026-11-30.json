@@ -1,0 +1,56 @@
+{
+  "id": "MI-L011",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://pod.waveapp.ai/podcast/keeping-it-real-conversations-with-jillian-michaels-02a6beb0-ffcc-49c4-b9d2-b1dde5d20c91/hes-lying-to-our-faces-mike-rogers-exposes-what-abdul-el-sayed-is-hiding-2-weeks-before-the-election",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01536-bd71-74e5-abc5-e935fcee020d/main.jpg?1787062304854",
+      "http_status": "200",
+      "final_url": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01536-bd71-74e5-abc5-e935fcee020d/main.jpg?1787062304854",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L011/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "3ad7e7747a4ff2c980d537f635dc4117bd59ae5a996dce0eb6b1049028cfadf2"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [],
+  "limitations": [],
+  "response": {
+    "url": "https://pod.waveapp.ai/podcast/keeping-it-real-conversations-with-jillian-michaels-02a6beb0-ffcc-49c4-b9d2-b1dde5d20c91/hes-lying-to-our-faces-mike-rogers-exposes-what-abdul-el-sayed-is-hiding-2-weeks-before-the-election",
+    "http_status": "200",
+    "final_url": "https://pod.waveapp.ai/podcast/keeping-it-real-conversations-with-jillian-michaels-02a6beb0-ffcc-49c4-b9d2-b1dde5d20c91/hes-lying-to-our-faces-mike-rogers-exposes-what-abdul-el-sayed-is-hiding-2-weeks-before-the-election",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L011/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "1f689af6b79076b7fd881c44556956f1bd1ef527ce5239c85075e45d408bcf3f",
+  "page_title": "\"He’s LYING To Our Faces” Mike Rogers EXPOSES What Abdul El Sayed Is Hiding 2 Weeks Before the Election - Keeping It Real: Conversations with Jillian Michaels | Wave AI Podcast Notes",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Mike Rogers interview, the Abdul El-Sayed Muslim Brotherhood denial, and why Tucker Carlson and the Democratic Socialists of America both want Rogers gone befor",
+    "og:title": "\"He’s LYING To Our Faces” Mike Rogers EXPOSES What Abdul El Sayed Is Hiding 2 Weeks Before the Election | Keeping It Real: Conversations with Jillian Michaels",
+    "og:description": "Mike Rogers interview, the Abdul El-Sayed Muslim Brotherhood denial, and why Tucker Carlson and the Democratic Socialists of America both want Rogers gone befor",
+    "og:site_name": "Wave AI Podcast Notes",
+    "og:image": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01536-bd71-74e5-abc5-e935fcee020d/main.jpg?1787062304854",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "\"He’s LYING To Our Faces” Mike Rogers EXPOSES What Abdul El Sayed Is Hiding 2 Weeks Before the Election - Keeping It Real: Conversations with Jillian Michaels",
+    "og:type": "article",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "\"He’s LYING To Our Faces” Mike Rogers EXPOSES What Abdul El Sayed Is Hiding 2 Weeks Before the Election | Keeping It Real: Conversations with Jillian Michaels",
+    "twitter:description": "Mike Rogers interview, the Abdul El-Sayed Muslim Brotherhood denial, and why Tucker Carlson and the Democratic Socialists of America both want Rogers gone befor",
+    "twitter:image": "https://cdn-media.speakeasystudio.ai/uploads/general/01a01536-bd71-74e5-abc5-e935fcee020d/main.jpg?1787062304854"
+  },
+  "transcript_path": "Data/transcripts/MI-L011-page-text-2026-11-30.txt",
+  "transcript_sha256": "25af33e979e89b8db420632013f5167b0aceb439777306f9e78f2d50698b581b",
+  "reading_path": "Data/source_archive/leads/MI-L011/offline-reading-2026-11-30.html"
+}

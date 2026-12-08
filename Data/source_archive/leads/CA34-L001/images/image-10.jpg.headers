@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "z8/x5MlfPLlGHY9K1hBFqLzSY0jZwumoKQXcGqDpnOQ"
+fastly-io-transform-stats: ifsz=149149 ofsz=42476 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/r/2026/11/30/b952a0ab-7d5c-4ea6-9e4c-206ea8255164/thumbnail/640x360/91f2ce730fb5f5c9d5f78fddca5313e0/cbsn-fusion-they-were-strangers-on-a-train-now-they-talk-nearly-every-day-thumbnail.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 23427
+date: Mon, 30 Nov 2026 22:28:45 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 42476
+

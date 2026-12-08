@@ -1,0 +1,75 @@
+{
+  "item_id": "MI-SEN-MR-003",
+  "source_url": "https://rogersforsenate.com/news/rogers-message-to-disenfranchised-democrats-you-have-a-home-here",
+  "archive_path": "Data/source_archive/MI-SEN/MI-SEN-MR-003",
+  "html_path": "Data/source_archive/MI-SEN/MI-SEN-MR-003/capture-2026-11-12.html",
+  "transcript_path": "Data/transcripts/MI-SEN-MR-003-2026-11-12.txt",
+  "capture_date": "2026-11-12",
+  "html_sha256": "ed538769c7a4b52a13b5073f85452199cba8aeab48abe8bf675c0b0bd47cf74c",
+  "transcript_sha256": "805c5028b8daa1f5bcd23febaad3420f3c3aaa14e2e110d8c6562165e83840b1",
+  "text_chars": 2320,
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/bc97d088-23b9-415d-a80f-9b11919f3dc7/Untitled+design+2.jpg",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-003/images/image-1.jpg",
+      "alt": "",
+      "saved": true,
+      "sha256": "d91c79465c3f35d8069a0f34de2733db92acf031c4b23afe90044e3555e972af"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/6a1061e1a27847426bbe8bd4/090d65ea-e204-4969-bd4d-8e3a3929371f/thirdPartyMemberAvatar-6a1061e1a27847426bbe8bd4-481f4629-401c-4d32-a4f9-1374bc91d076?format=300w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-003/images/image-2.img",
+      "alt": "",
+      "saved": true,
+      "sha256": "4f4a4ac699b93d22ef3133fc96e84314f6ab351096696d96c32dc44331dff5ef"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/c693c745-5b35-42b6-9ac9-4b97fecc29b0/RFS_230801_Logo_OnBlue.png?format=1500w",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-003/images/image-3.png",
+      "alt": "Mike Rogers for Senate",
+      "saved": true,
+      "sha256": "b100841bfb7d9f3dba021b742265ef3df5246de1c3731a1acd56f1ad8f9bebdb"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/86485890-3493-47c1-98a2-0d09f4b2b19e/RFS_230801_Logo_OnBlue+%281%29.png",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-MR-003/images/image-4.png",
+      "alt": "",
+      "saved": true,
+      "sha256": "af9a096a20d781af48b1295145056dd9f5f7d9390e33f7b2111f47c7fc431caf"
+    }
+  ],
+  "links": [
+    {
+      "label": "Hinson Peed",
+      "url": "https://rogersforsenate.com/news?author=6a1061e1a27847426bbe8bd4"
+    },
+    {
+      "label": "",
+      "url": "https://x.com/MikeRogersForMI/status/2085694224285212728?s=20"
+    },
+    {
+      "label": "Adam, a proud Obama and Biden supporter, is purchasing a Mike Rogers law sign.",
+      "url": "https://us.list-manage.com/15ggJLjqjaG?e=212a43d91a&c2id=05ae98cbd1ffd2f1980ddced546057c0"
+    },
+    {
+      "label": "Jake is supporting Mike Rogers and sounding the alarm on Abdul El-Sayed\u2019s dangerous socialist agenda.",
+      "url": "https://us.list-manage.com/QKmQwkaT6ZH?e=212a43d91a&c2id=05ae98cbd1ffd2f1980ddced546057c0"
+    },
+    {
+      "label": "David, a Democrat voter from West Bloomfield, is now voting Republican.",
+      "url": "https://us.list-manage.com/tZEVBP2EkbQ?e=212a43d91a&c2id=05ae98cbd1ffd2f1980ddced546057c0"
+    },
+    {
+      "label": "Julian, a former staffer for various House Democrats, is supporting Mike Rogers.",
+      "url": "https://us.list-manage.com/IOcXSAkKdPh?e=212a43d91a&c2id=05ae98cbd1ffd2f1980ddced546057c0"
+    },
+    {
+      "label": "RogersForSenate.com",
+      "url": "https://us.list-manage.com/3oiJuDPFP12?e=212a43d91a&c2id=05ae98cbd1ffd2f1980ddced546057c0"
+    },
+    {
+      "label": "Hinson Peed",
+      "url": "https://rogersforsenate.com/news?author=6a1061e1a27847426bbe8bd4"
+    }
+  ]
+}

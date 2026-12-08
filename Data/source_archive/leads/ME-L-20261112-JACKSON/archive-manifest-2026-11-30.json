@@ -1,0 +1,70 @@
+{
+  "id": "ME-L-20261112-JACKSON",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://www.jacksonformaine.com/news",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/42f16114-0215-4d44-959c-144940eb3d3c/42f16114-0215-4d44-959c-144940eb3d3c.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=8a24779cf0a64276b0ebd184a9e33e1c",
+      "http_status": "200",
+      "final_url": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/42f16114-0215-4d44-959c-144940eb3d3c/42f16114-0215-4d44-959c-144940eb3d3c.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=8a24779cf0a64276b0ebd184a9e33e1c",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/ME-L-20261112-JACKSON/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "af0f0894edee269c07d0af762ddb6e01e91a83e575030a2b1c8c5aefbdfae5fa"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/@troyjacksonformaine",
+    "https://www.youtube.com/@troyjacksonformaine",
+    "https://youtu.be/AczECvFrqPc?si=3PuC8kE1AbvzSigs",
+    "https://www.youtube.com/watch?v=D3MBrz5tqak",
+    "https://youtu.be/k-HjyQYE_a8?si=VO4_a8wuKMP9NUdn",
+    "https://youtu.be/xWTVeTPOduw",
+    "https://youtu.be/VHl-Ya8ReME?si=Pb25Wz9UMNBXvX9l&t=1587",
+    "https://www.youtube.com/watch?v=YXO4xGw55fY",
+    "https://youtu.be/W47D0Ah0ODM",
+    "https://youtu.be/BxR1APFP9HA",
+    "https://youtu.be/uUMdiEoLo4g",
+    "https://youtu.be/D3P22EaBCJk",
+    "https://youtu.be/EzkK3RkOgKY?si=Vq_K2iav8EGM6B1b",
+    "https://www.youtube.com/@troyjacksonformaine"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.jacksonformaine.com/news",
+    "http_status": "200",
+    "final_url": "https://www.jacksonformaine.com/news",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/ME-L-20261112-JACKSON/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "6d0c9adcbef1f0669cac40548f7c463b216f5bf1c4e5bde4769d04f29201d398",
+  "page_title": "News & press about Troy Jackson for U.S. Senate",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Find the latest news stories and press releases about Troy Jackson, the Democratic nominee for U.S. Senate in Maine.",
+    "og:title": "News & press about Troy Jackson for U.S. Senate",
+    "og:description": "Find the latest news stories and press releases about Troy Jackson, the Democratic nominee for U.S. Senate in Maine.",
+    "og:type": "website",
+    "og:site_name": "Troy Jackson for Maine",
+    "og:image": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/42f16114-0215-4d44-959c-144940eb3d3c/42f16114-0215-4d44-959c-144940eb3d3c.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=8a24779cf0a64276b0ebd184a9e33e1c",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "News & press about Troy Jackson for U.S. Senate",
+    "twitter:description": "Find the latest news stories and press releases about Troy Jackson, the Democratic nominee for U.S. Senate in Maine.",
+    "twitter:image": "https://run.imgix.net/61cfa6b5-77cc-468d-b36c-b302654b60f4/42f16114-0215-4d44-959c-144940eb3d3c/42f16114-0215-4d44-959c-144940eb3d3c.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C1%2C1200%2C628&s=8a24779cf0a64276b0ebd184a9e33e1c"
+  },
+  "transcript_path": "Data/transcripts/ME-L-20261112-JACKSON-page-text-2026-11-30.txt",
+  "transcript_sha256": "a359c2648a8bab490de3f28421169e790435276cfd933ca1104c7e64b2d55155",
+  "reading_path": "Data/source_archive/leads/ME-L-20261112-JACKSON/offline-reading-2026-11-30.html"
+}

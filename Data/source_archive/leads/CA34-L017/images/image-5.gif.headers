@@ -1,0 +1,17 @@
+HTTP/2 200 
+accept-ranges: bytes
+cross-origin-resource-policy: cross-origin
+cross-origin-opener-policy-report-only: same-origin; report-to="blogger-tech"
+report-to: {"group":"blogger-tech","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/blogger-tech"}]}
+content-length: 162
+x-content-type-options: nosniff
+server: sffe
+x-xss-protection: 0
+date: Thu, 26 Nov 2026 14:37:13 GMT
+expires: Thu, 03 Dec 2026 14:37:13 GMT
+cache-control: public, max-age=604800
+last-modified: Thu, 26 Nov 2026 03:12:34 GMT
+content-type: image/gif
+age: 373896
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

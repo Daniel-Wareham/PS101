@@ -1,0 +1,175 @@
+{
+  "id": "ME-SEN-DEB-002",
+  "race": "ME-SEN",
+  "sheet": "Collection",
+  "url": "https://video.mainepublic.org/video/us-senate-debate-61dc0o/",
+  "legacy": [
+    "Data/source_archive/ME-SEN/broader-search",
+    "Data/source_archive/ME-SEN/broader-search/debate-oct15-pbs.html"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://image.pbs.org/contentchannels/MYiLdqn-show-white-logo-FV2gZsK.png?format=avif&resize=200x",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/MYiLdqn-show-white-logo-FV2gZsK.png?format=avif&resize=200x",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "bbf2c19b30bf8c4abb5c2e03b1324989338d66f166177fcae4f5fd65edf300af"
+    },
+    {
+      "url": "https://image.pbs.org/video-assets/ThSsLBt-asset-mezzanine-16x9-5uJuMPZ.jpg?format=avif&resize=185x104",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/video-assets/ThSsLBt-asset-mezzanine-16x9-5uJuMPZ.jpg?format=avif&resize=185x104",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-2.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "760659c71c090ca7fb2c8243fb7400023c7a8e5e58f809906664b07fb2829692"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/k1Gwt8I-show-poster2x3-EWWT8oy.jpg?format=avif&crop=227x341",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/k1Gwt8I-show-poster2x3-EWWT8oy.jpg?format=avif&crop=227x341",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-3.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "7426f2baee097a4365c170639908ae0c038f73a6cbb2eaa9f4e08942d000d62f"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/ReSXiaU-white-logo-41-xYfzfok.png?format=avif&resize=240x",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/ReSXiaU-white-logo-41-xYfzfok.png?format=avif&resize=240x",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-4.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "0b4f870d10f34db0e65eea5b45b3e9da913e7dea3f308932ef4fc164a0e7362b"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/S97DSva-show-poster2x3-JxR2MR4.jpg?format=avif&crop=227x341",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/S97DSva-show-poster2x3-JxR2MR4.jpg?format=avif&crop=227x341",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-5.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ae49b8654e3485422338526b320b8ea3d28ceabcf481548d1883c9774cb09a1d"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/iI2MeO8-white-logo-41-SeKQrCG.png?format=avif&resize=240x",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/iI2MeO8-white-logo-41-SeKQrCG.png?format=avif&resize=240x",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-6.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ab9dcb35979d5eb75a6793736af84eb496afbd292ece7f33371fff64e5d86738"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/u40knQ8-show-poster2x3-eXEGdeJ.png?format=avif&crop=227x341",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/u40knQ8-show-poster2x3-eXEGdeJ.png?format=avif&crop=227x341",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-7.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "6ed1499096b77700e32876e911567578ec6a8fcb3d6c753be309b7fd979778e1"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/dPXg3dS-show-poster2x3-24fZ2Ik.png?format=avif&crop=227x341",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/dPXg3dS-show-poster2x3-24fZ2Ik.png?format=avif&crop=227x341",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-8.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "d82b3613113879bc30a22c6af1c761c0f1b723e14dabc54a938e3fa65f2c2595"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/caaKdty-show-poster2x3-3CgwiKh.jpg?format=avif&crop=227x341",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/caaKdty-show-poster2x3-3CgwiKh.jpg?format=avif&crop=227x341",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-9.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "433d5120c8a99408fca35307e1df68d1b1a52c68ec767915b32aa8a548df3f26"
+    },
+    {
+      "url": "https://image.pbs.org/contentchannels/06Qi8sV-show-poster2x3-2qYELwZ.jpg?format=avif&crop=227x341",
+      "http_status": "200",
+      "final_url": "https://image.pbs.org/contentchannels/06Qi8sV-show-poster2x3-2qYELwZ.jpg?format=avif&crop=227x341",
+      "content_type": "image/avif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/images/image-10.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "a06c79e791a14fad59c76b133cbcc69e0989b377f525f06ef0ad3a68070d2bd6"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/debate-oct15-pbs.html",
+      "sha256": "ee475e19d998df9e8d553714d8d613d56d97c8a8dfd678021551ba39751bdb14"
+    }
+  ],
+  "limitations": [
+    "More than 10 image URLs; remaining image references retained in original HTML."
+  ],
+  "response": {
+    "url": "https://video.mainepublic.org/video/us-senate-debate-61dc0o/",
+    "http_status": "200",
+    "final_url": "https://video.mainepublic.org/video/us-senate-debate-61dc0o/",
+    "content_type": "text/html; charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "e2ee25ba7c540707f94e8215b11fe9faea7bbb92a4993107906e185f733b9b19",
+  "page_title": "Your Vote | U.S. Senate Candidate Debate | Season 2026 | Episode 7 | Maine PBS",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "A debate between the candidates vying for the U.S. Senate seat held by Susan Collins (R).",
+    "og:title": "Your Vote | U.S. Senate Candidate Debate | Season 2026 | Episode 7",
+    "og:description": "A debate between the candidates vying for the U.S. Senate seat held by Susan Collins (R).",
+    "og:url": "https://video.mainepublic.org/video/us-senate-debate-61dc0o/",
+    "og:image": "https://image.pbs.org/video-assets/ThSsLBt-asset-mezzanine-16x9-5uJuMPZ.jpg?focalcrop=1200x630x50x10&format=auto",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:type": "video.tv_show",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Your Vote | U.S. Senate Candidate Debate | Season 2026 | Episode 7",
+    "twitter:description": "A debate between the candidates vying for the U.S. Senate seat held by Susan Collins (R).",
+    "twitter:image": "https://image.pbs.org/video-assets/ThSsLBt-asset-mezzanine-16x9-5uJuMPZ.jpg?focalcrop=1200x630x50x10&format=auto",
+    "twitter:image:width": "1200",
+    "twitter:image:height": "630"
+  },
+  "transcript_path": "Data/transcripts/ME-SEN-DEB-002-page-text-2026-11-30.txt",
+  "transcript_sha256": "54d5e0ddca7401592c54385ea01c863b92276b678cbe33b1691240a5dce376ab",
+  "reading_path": "Data/source_archive/ME-SEN/ME-SEN-DEB-002/offline-reading-2026-11-30.html"
+}

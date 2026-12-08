@@ -1,0 +1,40 @@
+HTTP/2 301 
+date: Mon, 30 Nov 2026 22:28:37 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+expires: Mon, 30 Nov 2026 23:28:37 GMT
+cache-control: max-age=3600
+x-redirect-by: redirection
+location: /
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: BYPASS
+strict-transport-security: max-age=31536000
+speculation-rules: "/cdn-cgi/speculation"
+vary: accept-encoding
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=PC0BTpls%2B2mFvV0tWvhHR03JpbAIFms9ik6x%2BCH7cs8Z%2B1tQYgh4euibvvjWV3OZxkNv%2BHFEH7W1KxiMc8jvjEivcmUJ8RIllvJp9aS5%2BA7F8ONRKcc22%2BJcmZRRkj6i%2FPxUmgwhzbZIns4R"}]}
+cf-ray: a62d49436c8a3f13-LAX
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:37 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+vary: Accept-Encoding
+link: <https://jimmygomezforcongress.com/wp-json/>; rel="https://api.w.org/"
+link: <https://jimmygomezforcongress.com/wp-json/wp/v2/pages/543>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://jimmygomezforcongress.com/>; rel=shortlink
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MIC05uzML5A0AwBnk6H%2FOejUZlA2%2BebUOmOW2eZFHv50EEbaAWUD4f6BLE34bbrNXmXcoJhNGPcXcds958sxEqGRDGGrOg99OlVy5exwQwhY3fwfkrQW%2BjaAs2qvRKR9uy6J6x%2FLqNGR82%2F2"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 30 Nov 2026 22:28:37 GMT
+cf-cache-status: HIT
+strict-transport-security: max-age=31536000
+speculation-rules: "/cdn-cgi/speculation"
+cf-ray: a62d494509c73f13-LAX
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,140 @@
+{
+  "id": "ME-SEN-TJ-006",
+  "race": "ME-SEN",
+  "sheet": "Collection",
+  "url": "https://commons.wikimedia.org/wiki/File:Political_yard_signs_Scarborough_ME_September_2026_01.jpg",
+  "legacy": [
+    "Data/source_archive/ME-SEN/broader-search",
+    "Data/source_archive/ME-SEN/broader-search/jackson-yard-sign.jpg"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Political_yard_signs_Scarborough_ME_September_2026_01.jpg/500px-Political_yard_signs_Scarborough_ME_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260929151550",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Political_yard_signs_Scarborough_ME_September_2026_01.jpg/500px-Political_yard_signs_Scarborough_ME_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260929151550",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "991b23bdefd1beef7249f77ac342f2e8cdb028f408181adfb34b2b205104ef56"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Compass-icon_bb_WNW.svg/40px-Compass-icon_bb_WNW.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Compass-icon_bb_WNW.svg/40px-Compass-icon_bb_WNW.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "dfee5f3ee5644bdad553e1fdf866d01d628a12311ccc3e43691b8116f95b38ad"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Openstreetmap_logo.svg/20px-Openstreetmap_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Openstreetmap_logo.svg/20px-Openstreetmap_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-3.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "fbcc1efc8a9bf5c365c639747d1b7692d647aee979e241003c568581170ded91"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/OOjs_UI_icon_help.svg/20px-OOjs_UI_icon_help.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/OOjs_UI_icon_help.svg/20px-OOjs_UI_icon_help.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-4.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "a3b276d4779ba1e9ae6d9c88eb859e0e0208527a8a3d3b556b702f916b88b3e2"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-5.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "f974eb4468d60d2303aa519985f14d6c649ec58318613799afdc61b82f75e7e5"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-6.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "f848255ae524a7fc1310571bc90dc8ff9d9c07d0cd9d7e2f1859dc30c4ca3b1a"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Political_yard_signs_Scarborough_ME_September_2026_01.jpg/120px-Political_yard_signs_Scarborough_ME_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260929151550",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Political_yard_signs_Scarborough_ME_September_2026_01.jpg/120px-Political_yard_signs_Scarborough_ME_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260929151550",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-7.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "1e9500230fb3a484f7f4ef760f186582185e7c239a04793b1e6ef90fcff21add"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Political_yard_signs_Scarborough_ME_September_2026_01.jpg/960px-Political_yard_signs_Scarborough_ME_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "http_status": "200",
+      "final_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Political_yard_signs_Scarborough_ME_September_2026_01.jpg/960px-Political_yard_signs_Scarborough_ME_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/images/image-8.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "8cde579c8631294da97a029ac5db28e0d9965c9b0ccb35c64d6fa340aaa5832c"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/jackson-yard-sign.jpg",
+      "sha256": "485592914e539ab7dfce0c42a0f03e8f52c21859f00770d0b0a6d2b57fd156b1"
+    }
+  ],
+  "limitations": [],
+  "response": {
+    "url": "https://commons.wikimedia.org/wiki/File:Political_yard_signs_Scarborough_ME_September_2026_01.jpg",
+    "http_status": "200",
+    "final_url": "https://commons.wikimedia.org/wiki/File:Political_yard_signs_Scarborough_ME_September_2026_01.jpg",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "03a7576cdc3b7ab26ae17846f80a242bc8616a917a186a7ceca0add854443d97",
+  "page_title": "File:Political yard signs Scarborough ME September 2026 01.jpg - Wikimedia Commons",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Political_yard_signs_Scarborough_ME_September_2026_01.jpg/960px-Political_yard_signs_Scarborough_ME_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "og:image:width": "900",
+    "og:image:height": "1200",
+    "og:title": "File:Political yard signs Scarborough ME September 2026 01.jpg - Wikimedia Commons",
+    "og:type": "website"
+  },
+  "transcript_path": "Data/transcripts/ME-SEN-TJ-006-page-text-2026-11-30.txt",
+  "transcript_sha256": "53575fdaf9958b1f5f0a15ff8b5e8d73040c6af11432ad2524c999ced2683d89",
+  "reading_path": "Data/source_archive/ME-SEN/ME-SEN-TJ-006/offline-reading-2026-11-30.html"
+}

@@ -1,0 +1,13 @@
+ITEM: MI-SEN-MR-002
+REVIEWER: Daniel Wareham (user-supplied transcription/review)
+RECEIVED: 2026-11-12
+IMAGE FILE(S): image-1.png
+
+USER-SUPPLIED WORDING (unaltered):
+Fox news headline "El-Sayed says he's more America first than Trump"
+
+SCOPE / ATTRIBUTION NOTES:
+Visible headline: El-Sayed says he's more America first than Trump
+Attribution: Fox headline, as identified by the researcher. This is not independently verified direct speech by El-Sayed. No socialist label in supplied image text.
+
+Researcher identifies image 2 and image 3 in the review index as campaign logos and directs they be ignored. Those index labels correspond to files images/image-3.png and images/image-4.png, not images/image-2.img (an author avatar). Logo files are retained, excluded from substantive image transcription.

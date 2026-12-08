@@ -1,0 +1,12 @@
+HTTP/2 200 
+server: openresty
+date: Mon, 30 Nov 2026 22:28:36 GMT
+content-type: text/html; charset=utf-8
+vary: Accept-Encoding
+content-security-policy: default-src 'self' *.pbs.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.pbs.org *.googlesyndication.com *.adtrafficquality.google adservice.google.com adservice.google.co.in connect.facebook.net fundingchoicesmessages.google.com *.2mdn.net *.nr-data.net sb.scorecardresearch.com securepubads.g.doubleclick.net www.google-analytics.com analytics.google.com www.googletagmanager.com *.googletagservices.com 'unsafe-inline' 'unsafe-eval' *.cookielaw.org www.redditstatic.com alb.reddit.com analytics.tiktok.com s.pinimg.com *.ketchcdn.com *.ketchjs.com static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' *.pbs.org *.ketchcdn.com *.ketchjs.com; img-src 'self' blob: data: *.pbs.org *.doubleclick.net *.cookielaw.org *.googlesyndication.com *.adtrafficquality.google sb.scorecardresearch.com www.googletagmanager.com www.facebook.com graph.facebook.com platform-lookaside.fbsbx.com *.2mdn.net *.agkn.com *.fbsbx.com *.fbcdn.net www.google-analytics.com www.google.com *.googleusercontent.com tags.w55c.net www.redditstatic.com alb.reddit.com analytics.tiktok.com ct.pinterest.com impressions.onelink.me *.ketchcdn.com *.ketchjs.com; connect-src 'self' *.pbs.org *.pbs.org:7000 *.pbs.org:3000 *.localhost:3010 *.localhost:3020 *.localhost:3030 *.doubleclick.net *.googlesyndication.com *.adtrafficquality.google *.2mdn.net *.nr-data.net *.eloqua.com *.cookielaw.org *.onetrust.com csi.gstatic.com fundingchoicesmessages.google.com www.google-analytics.com analytics.google.com www.redditstatic.com alb.reddit.com analytics.tiktok.com ct.pinterest.com *.sentry.io *.ketchcdn.com *.ketchjs.com http://localhost:7777; frame-src 'self' *.pbs.org player.localhost:8000 *.doubleclick.net *.2mdn.net *.googlesyndication.com *.googleadservices.com *.adtrafficquality.google www.facebook.com www.google.com *.googletagservices.com *.youtube.com ct.pinterest.com *.ketchcdn.com *.ketchjs.com; upgrade-insecure-requests;
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+link: </_next/static/chunks/3b1x62pk0w207.css>; rel=preload; as="style", </_next/static/chunks/3u4nz63r5fmra.css>; rel=preload; as="style", </_next/static/chunks/34s3kibxste5d.css>; rel=preload; as="style", </_next/static/chunks/2xqu6iehbrrum.css>; rel=preload; as="style"
+x-powered-by: Next.js
+x-cache-fs-status: MISS
+x-pbs-fwsrvname: ip-10-193-128-217.ec2.internal
+

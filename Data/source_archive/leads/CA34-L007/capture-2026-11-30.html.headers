@@ -1,0 +1,15 @@
+HTTP/2 200 
+accept-ranges: bytes
+age: 65422
+content-type: text/html;charset=utf-8
+date: Mon, 30 Nov 2026 04:18:22 GMT
+etag: W/"2b0e042692eb533fab946cac5963d1e6--gzip"
+expires: Thu, 01 Jan 1970 00:00:00 GMT
+server: Squarespace
+set-cookie: crumb=BYf7YIf6FopsODViNTllNmFlYjdiYWE4MjQzZGZmODNmYWYxMjgw;Secure;Path=/
+strict-transport-security: max-age=15552000
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-contextid: wSFkKlq2/I9B7xFRt
+x-frame-options: SAMEORIGIN
+

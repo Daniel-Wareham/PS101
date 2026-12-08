@@ -1,0 +1,8 @@
+{
+  "url": "https://www.angela4congress.com/media",
+  "displayed_date": "2026-09-17",
+  "summary_or_excerpt": "democratic socialist",
+  "notes": "Printed UPDATED date, not original publication. Campaign self-label alongside affordability, Medicare for All and ICE positions. Messaging/asset page, not proof an ad was distributed. Duplicate wording with biography: final unit/duplicate review TODO. Campaign allegations about opponent are not independently verified.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

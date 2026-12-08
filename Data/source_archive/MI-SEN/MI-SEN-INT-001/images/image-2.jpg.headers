@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "IlDm8pvCsW1VZBkal5to3AjqfUXRKp1dQhnDHQE/lD4"
+fastly-io-transform-stats: ifsz=88532 ofsz=2961 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/r/2026/11/29/a612c09f-e0ef-4956-8e4a-227acfad1246/thumbnail/96x96/4748af5051d3238441a6037a43951c8a/pedro-pascal-b-1280.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 112507
+date: Mon, 30 Nov 2026 22:28:36 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 2961
+

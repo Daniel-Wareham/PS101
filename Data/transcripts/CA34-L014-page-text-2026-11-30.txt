@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/jimmygomezca/reel/De9tiSAKJuN/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/870113240_18636127252008419_822709308812652424_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=L4WQ0yLNotMQ7kNvwGHyKk2&_nc_oc=AdpRPbGJAj6Gj7FjEvHeXAxtKVOVS6G5_jMXEIw8OAg9bknbJkMqpLXwvfTW0k2gt3A&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=U16NRf8eSCfTcAnIXJEzWQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQW5Gv3arrnfWH-mGNwGg9x-su0McxCkq72S7lz0wNqdFA&oe=6B13BD15",
+  "twitter:title": "Jimmy Gomez (@jimmygomezca) • Instagram reel",
+  "description": "28 likes, 7 comments - jimmygomezca on October 26, 2026: \"I helped secure $1.5 million in federal funding for our local YMCAs to launch learning pods where young people can explore careers in STEM, robotics, rocketry, Youth and Government, and so much more.\n\nI stopped by to see how these programs are opening doors to new careers and helping kids see what’s possible: they can go to college, change their communities, and shape their own futures.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Jimmy Gomez on Instagram: \"I helped secure $1.5 million in federal funding for our local YMCAs to launch learning pods where young people can explore careers in STEM, robotics, rocketry, Youth and Government, and so much more.\n\nI stopped by to see how these programs are opening doors to new careers and helping kids see what’s possible: they can go to college, change their communities, and shape their own futures.\"",
+  "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/870113240_18636127252008419_822709308812652424_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=L4WQ0yLNotMQ7kNvwGHyKk2&_nc_oc=AdpRPbGJAj6Gj7FjEvHeXAxtKVOVS6G5_jMXEIw8OAg9bknbJkMqpLXwvfTW0k2gt3A&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=U16NRf8eSCfTcAnIXJEzWQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQW5Gv3arrnfWH-mGNwGg9x-su0McxCkq72S7lz0wNqdFA&oe=6B13BD15",
+  "og:url": "https://www.instagram.com/jimmygomezca/reel/De9tiSAKJuN/",
+  "og:description": "28 likes, 7 comments - jimmygomezca on October 26, 2026: \"I helped secure $1.5 million in federal funding for our local YMCAs to launch learning pods where young people can explore careers in STEM, robotics, rocketry, Youth and Government, and so much more.\n\nI stopped by to see how these programs are opening doors to new careers and helping kids see what’s possible: they can go to college, change their communities, and shape their own futures.\". "
+}

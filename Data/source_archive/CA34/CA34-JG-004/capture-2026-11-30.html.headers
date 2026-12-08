@@ -1,0 +1,13 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:38 GMT
+content-type: text/html; charset=UTF-8
+vary: Accept-Encoding
+x-sucuri-id: 11002
+cache-control: no-cache
+wpo-cache-status: cached
+last-modified: Sun, 29 Nov 2026 23:26:04 GMT
+vary: User-Agent
+server: Sucuri/Cloudproxy
+x-sucuri-cache: MISS
+alt-svc: h3=":443"; ma=86400
+

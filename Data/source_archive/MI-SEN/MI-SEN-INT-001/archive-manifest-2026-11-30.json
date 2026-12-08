@@ -1,0 +1,161 @@
+{
+  "id": "MI-SEN-INT-001",
+  "race": "MI-SEN",
+  "sheet": "Collection",
+  "url": "https://www.cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+  "legacy": [
+    "Data/source_archive/MI-SEN/initial-search/MI-SEN-INT-001.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/26/2e69fe44-8b5b-44fe-834f-2473c41b58eb/thumbnail/96x96/c954299d3817170714b2e7dc1dc5b441/gettyimages-86207344.jpg",
+      "http_status": "200",
+      "final_url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/26/2e69fe44-8b5b-44fe-834f-2473c41b58eb/thumbnail/96x96/c954299d3817170714b2e7dc1dc5b441/gettyimages-86207344.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "cf7a8f18b540ff1c2f4b8ab3b9f4f4a80a4d1a92050a245ce71f8b351aaafdf0"
+    },
+    {
+      "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/29/a612c09f-e0ef-4956-8e4a-227acfad1246/thumbnail/96x96/4748af5051d3238441a6037a43951c8a/pedro-pascal-b-1280.jpg",
+      "http_status": "200",
+      "final_url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/29/a612c09f-e0ef-4956-8e4a-227acfad1246/thumbnail/96x96/4748af5051d3238441a6037a43951c8a/pedro-pascal-b-1280.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/images/image-2.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "b1b2747c36d8d049c87053802db4c5b6df97f17c60b45668b87b34f0b278f74b"
+    },
+    {
+      "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/28/a7d22334-03cf-47a9-86d2-e27021716df8/thumbnail/96x96/98ab02ecf0ddaf7ea3ea109f2c3e0ed2/david-corenswet-mr-irrelevant-1280.jpg",
+      "http_status": "200",
+      "final_url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/28/a7d22334-03cf-47a9-86d2-e27021716df8/thumbnail/96x96/98ab02ecf0ddaf7ea3ea109f2c3e0ed2/david-corenswet-mr-irrelevant-1280.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/images/image-3.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "3cede9f009dffaa0950bae61fb5b6728fa7ecd75ae1c61525c7b298b302cbd21"
+    },
+    {
+      "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/29/a4ea6577-3e41-40bd-9900-d8ed104a1089/thumbnail/96x96/10943ef6abc5d7bf26c714673792b25e/ukraine-video-whitaker.jpg",
+      "http_status": "200",
+      "final_url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/29/a4ea6577-3e41-40bd-9900-d8ed104a1089/thumbnail/96x96/10943ef6abc5d7bf26c714673792b25e/ukraine-video-whitaker.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/images/image-4.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "48a70ea0313ccd99dcc417907bfb3352d0219c991f6d8e7837bc218d4b0e1f29"
+    },
+    {
+      "url": "https://substackcdn.com/image/fetch/%24s_!_KQc!,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f69464d-1e4c-4cbf-9585-c0bad3f01f16_1024x683.jpeg",
+      "http_status": "200",
+      "final_url": "https://substackcdn.com/image/fetch/%24s_!_KQc!,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f69464d-1e4c-4cbf-9585-c0bad3f01f16_1024x683.jpeg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/images/image-5.jpeg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "268bcc03eb4ecb1e8648a1a03ac840a2702219b19154199df2c6096d99aad6ca"
+    },
+    {
+      "url": "https://substackcdn.com/image/fetch/%24s_!USYI!,w_200,h_200,c_fill,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8d9538-a77b-4512-8216-956bbb54691d_1900x1069.jpeg",
+      "http_status": "200",
+      "final_url": "https://substackcdn.com/image/fetch/%24s_!USYI!,w_200,h_200,c_fill,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8d9538-a77b-4512-8216-956bbb54691d_1900x1069.jpeg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/images/image-6.jpeg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "3076aa107afe7b26e98f5352b27987e1678725df8fdb6ced4d650c5e0913c5c5"
+    },
+    {
+      "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/01/5c62d8f0-8e25-44c3-b14c-ce80c3be6946/thumbnail/1200x630/250354e67b8b5bbee7bb2ee5c9cf8051/full-episode-and-transcript-gettyimages-2300813662.jpg",
+      "http_status": "200",
+      "final_url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/01/5c62d8f0-8e25-44c3-b14c-ce80c3be6946/thumbnail/1200x630/250354e67b8b5bbee7bb2ee5c9cf8051/full-episode-and-transcript-gettyimages-2300813662.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/images/image-7.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "cefbb99ad336bbceb0892e820335f82ebdd4401e88e19f3791928b9d161ed71e"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/CBSNews/"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/MI-SEN/initial-search/MI-SEN-INT-001.txt",
+      "sha256": "f4012722e7b987461dfed9a464756236cbe2a6a0e25e6f5072aa18fdb8357663"
+    }
+  ],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+    "http_status": "200",
+    "final_url": "https://www.cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "a55a6120f640460aa60800e78712400b9bcca4aa0afa7b987c6d1279267bef5c",
+  "page_title": "\n    60 Minutes Transcript: Candidates Abdul El-Sayed and Mike Rogers on the Michigan Senate race - CBS News",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "description": "Control of the Senate may be decided in Michigan, where Democrat Abdul El-Sayed is facing Republican Mike Rogers in a tight race. They spoke with 60 Minutes about President Trump, Israel and more.",
+    "og:site_name": "CBS News",
+    "og:type": "article",
+    "og:url": "https://www.cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+    "og:title": "60 Minutes Transcript: Candidates Abdul El-Sayed and Mike Rogers on the Michigan Senate race",
+    "og:description": "Control of the Senate may be decided in Michigan, where Democrat Abdul El-Sayed is facing Republican Mike Rogers in a tight race. They spoke with 60 Minutes about President Trump, Israel and more.",
+    "og:image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/01/5c62d8f0-8e25-44c3-b14c-ce80c3be6946/thumbnail/1200x630/250354e67b8b5bbee7bb2ee5c9cf8051/full-episode-and-transcript-gettyimages-2300813662.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "twitter:dnt": "on",
+    "twitter:app:country": "US",
+    "twitter:app:name:iphone": "CBS News",
+    "twitter:app:id:iphone": "334256223",
+    "twitter:app:url:iphone": "cbsnewsapp://cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+    "twitter:app:name:ipad": "CBS News",
+    "twitter:app:id:ipad": "334256223",
+    "twitter:app:url:ipad": "cbsnewsapp://cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+    "twitter:app:name:googleplay": "CBS News",
+    "twitter:app:id:googleplay": "com.treemolabs.apps.cbsnews",
+    "twitter:app:url:googleplay": "cbsnewsapp://cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/",
+    "twitter:site": "@60minutes",
+    "twitter:title": "60 Minutes Transcript: Candidates Abdul El-Sayed and Mike Rogers on the Michigan Senate race",
+    "twitter:description": "Control of the Senate may be decided in Michigan, where Democrat Abdul El-Sayed is facing Republican Mike Rogers in a tight race. They spoke with 60 Minutes about President Trump, Israel and more.",
+    "twitter:image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/01/5c62d8f0-8e25-44c3-b14c-ce80c3be6946/thumbnail/1200x630/250354e67b8b5bbee7bb2ee5c9cf8051/full-episode-and-transcript-gettyimages-2300813662.jpg",
+    "og:video:url": "https://prod.vodvideo.cbsnews.com/cbsnews/vr/hls/4938334_hls/master.m3u8",
+    "og:video:secure_url": "https://prod.vodvideo.cbsnews.com/cbsnews/vr/hls/4938334_hls/master.m3u8",
+    "og:video:type": "application/x-mpegURL",
+    "og:video:width": "1920",
+    "og:video:height": "1080",
+    "twitter:player": "https://www.cbsnews.com/video/michican-senate-abdul-el-sayed-mike-rogers-60-minutes-video-2026-11-01/?embed=1&ftag=CNM-00-10aag7j",
+    "twitter:player:width": "640",
+    "twitter:player:height": "360",
+    "twitter:player:stream": "https://prod.vodvideo.cbsnews.com/cbsnews/vr/hls/4938334_hls/master.m3u8",
+    "twitter:player:stream:content_type": "application/x-mpegURL",
+    "twitter:card": "summary_large_image"
+  },
+  "transcript_path": "Data/transcripts/MI-SEN-INT-001-page-text-2026-11-30.txt",
+  "transcript_sha256": "49bfb8933a1fb7e5866eae08e03b616a8aeb7358a9de530b39fd0e2387de45f6",
+  "reading_path": "Data/source_archive/MI-SEN/MI-SEN-INT-001/offline-reading-2026-11-30.html"
+}

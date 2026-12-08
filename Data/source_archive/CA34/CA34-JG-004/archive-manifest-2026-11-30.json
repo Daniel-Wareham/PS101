@@ -1,0 +1,106 @@
+{
+  "id": "CA34-JG-004",
+  "race": "CA34",
+  "sheet": "Collection",
+  "url": "https://www.theoccidentalnews.com/community/2026/10/28/jimmy-gomez-seeks-sixth-term-as-ca-34-representative/2919029",
+  "legacy": [
+    "Data/source_archive/CA34/search-2026-11-04/CA34-JG-004.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://www.theoccidentalnews.com/wp-content/uploads/2023/02/IMG_2291-696x523.jpg",
+      "http_status": "200",
+      "final_url": "https://www.theoccidentalnews.com/wp-content/uploads/2023/02/IMG_2291-696x523.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-JG-004/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ef2b96a672e28cf796b5e444e0316d8063673705efc3e9db554ca2dd554a933e"
+    },
+    {
+      "url": "https://www.theoccidentalnews.com/wp-content/plugins/page-views-count/ajax-loader-2x.gif",
+      "http_status": "200",
+      "final_url": "https://www.theoccidentalnews.com/wp-content/plugins/page-views-count/ajax-loader-2x.gif",
+      "content_type": "image/gif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-JG-004/images/image-2.gif",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "89171f21f49440d3552c36e6a001b96b8c0e53a01b02e52328e7684030d94812"
+    },
+    {
+      "url": "https://secure.gravatar.com/avatar/784bb11c0d0e3362b3f182354b8ab1bad05cf21e136ad754dac091fad428951a?s=100&d=mm&r=g",
+      "http_status": "200",
+      "final_url": "https://secure.gravatar.com/avatar/784bb11c0d0e3362b3f182354b8ab1bad05cf21e136ad754dac091fad428951a?s=100&d=mm&r=g",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-JG-004/images/image-3.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "b1c3f06221807e9ce39ae5ddc6a0f3d370179568aa5bb2ab50f3d077725a1dc8"
+    },
+    {
+      "url": "https://www.theoccidentalnews.com/wp-content/uploads/2023/02/IMG_2291.jpg",
+      "http_status": "200",
+      "final_url": "https://www.theoccidentalnews.com/wp-content/uploads/2023/02/IMG_2291.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-JG-004/images/image-4.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "45e08ac13104e263c42da5a0e7574bdc19b4a5f179985cc3f61302bf91899206"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/channel/UCjTnrJkSoYRfHp5ugh-Tobw",
+    "https://www.youtube.com/channel/UCjTnrJkSoYRfHp5ugh-Tobw"
+  ],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/CA34/search-2026-11-04/CA34-JG-004.txt",
+      "sha256": "27affbc97c43920f8f49cfd64c98dd6f649d5fd9e2f314d8663bd5c27a45b794"
+    }
+  ],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://www.theoccidentalnews.com/community/2026/10/28/jimmy-gomez-seeks-sixth-term-as-ca-34-representative/2919029",
+    "http_status": "200",
+    "final_url": "https://www.theoccidentalnews.com/community/2026/10/28/jimmy-gomez-seeks-sixth-term-as-ca-34-representative/2919029",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/CA34/CA34-JG-004/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "f76e1e0d3103c6a393bacc43319cb83af08d7495b34d5063c92802c5ebd86e92",
+  "page_title": "Jimmy Gomez seeks sixth term as CA-34 representative - The Occidental",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Jimmy Gomez seeks sixth term as CA-34 representative - The Occidental",
+    "og:description": "Nov. 3, California’s 34th Congressional District (CA-34) will be asked to cast their vote for either Democratic incumbent U.S. Rep. Jimmy Gomez (D-34) or Democratic challenger Angela Gonzales-Torres. Gonzalez-Torres has publicized a community-focused campaign but has faced criticism from several community members regarding her time as president of the Historic Highland Park Neighborhood Council. Gomez […]",
+    "og:url": "https://www.theoccidentalnews.com/community/2026/10/28/jimmy-gomez-seeks-sixth-term-as-ca-34-representative/2919029",
+    "og:site_name": "The Occidental",
+    "og:image": "https://www.theoccidentalnews.com/wp-content/uploads/2023/02/IMG_2291.jpg",
+    "og:image:width": "1156",
+    "og:image:height": "869",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Written by",
+    "twitter:data1": "Sadie Maguire",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "5 minutes"
+  },
+  "transcript_path": "Data/transcripts/CA34-JG-004-page-text-2026-11-30.txt",
+  "transcript_sha256": "9dffcbcf190c0089b1820ecebb8147b34b94b5598de8e577c81c348c337cafd0",
+  "reading_path": "Data/source_archive/CA34/CA34-JG-004/offline-reading-2026-11-30.html"
+}

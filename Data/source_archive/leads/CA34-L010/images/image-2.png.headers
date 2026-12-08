@@ -1,0 +1,29 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:49 GMT
+content-type: image/png
+x-content-type-options: nosniff
+x-fw-version: 5.0.0
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+x-fw-hash: ddh44myk7z
+x-xss-protection: 1
+etag: W/"6553c1cc-e2bf"
+x-fw-server: Flywheel/5.1.0
+last-modified: Tue, 14 Nov 2023 18:51:56 GMT
+referrer-policy: no-referrer-when-downgrade
+cache-control: public, max-age=31536000
+server: cloudflare
+x-cacheable: YES
+fastly-restarts: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rYd22w3ztWN6ocFk2GgDT24UnqM%2FkfTtQTUrEWUM6gEKbkXstpN5ONHCqB6eeBc8hR9W3AHfHrDub3Lhpxn3ROcqgVcl4Pel5%2FNE84QveyLN7yRlcDLJJQ%2BZrsUTmKrEkNPVJCEap8Mt"}]}
+x-served-by: cache-lax-kwhp1940105-LAX, cache-lax-kwhp1940083-LAX
+x-cache: MISS, MISS
+x-cache-hits: 0, 0
+x-timer: S1796077730.514659,VS0,VE302
+vary: Accept-Encoding, Authorization
+x-fw-serve: TRUE
+x-fw-static: YES
+x-fw-type: FLYWHEEL_BOT
+cf-cache-status: MISS
+cf-ray: a62d49913b821876-LAX
+alt-svc: h3=":443"; ma=86400
+

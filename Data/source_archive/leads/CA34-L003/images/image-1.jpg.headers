@@ -1,0 +1,18 @@
+HTTP/2 200 
+accept-ranges: bytes
+content-type: image/jpeg
+access-control-allow-origin: *
+cross-origin-resource-policy: cross-origin
+cross-origin-opener-policy-report-only: same-origin; report-to="youtube"
+report-to: {"group":"youtube","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube"}]}
+timing-allow-origin: *
+content-length: 25731
+date: Mon, 30 Nov 2026 22:28:46 GMT
+expires: Tue, 01 Dec 2026 00:28:46 GMT
+cache-control: public, max-age=7200
+etag: "1793010626"
+x-content-type-options: nosniff
+server: sffe
+x-xss-protection: 0
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

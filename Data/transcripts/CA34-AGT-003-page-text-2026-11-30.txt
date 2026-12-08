@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/angela4congress/p/DfRH4JKlEKh/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/880208876_18649871884031091_8792996670135929511_n.webp?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VKcqqUQ1C2EQ7kNvwEZIXNg&_nc_oc=AdrLYWEqzehLEdn_r9bXmpt3k8x5SXyEINqc9xIVRbWqTa7kEllhFQB0pPjlU1DhJ9M&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=pOostLzMFfx1luu7bsdNEQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXIlyRmfXcGsQ-aWzG5zVO8Bc6ZSHVGvdHYsRtftxpUGA&oe=6B13B68E",
+  "twitter:title": "Angela Gonzales-Torres (@angela4congress) • Instagram photos and videos",
+  "description": "4,487 likes, 39 comments - angela4congress on November 2, 2026: \"The people of Los Angeles are worth a Congresswoman who works just as hard as they do. We are so proud of this coalition we have built (full list of endorsements at angela4congress.com) and we are ready to get to work.\n\nBut we need everyone to vote by 8PM tomorrow, November 3rd.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Angela Gonzales-Torres on Instagram: \"The people of Los Angeles are worth a Congresswoman who works just as hard as they do. We are so proud of this coalition we have built (full list of endorsements at angela4congress.com) and we are ready to get to work.\n\nBut we need everyone to vote by 8PM tomorrow, November 3rd.\"",
+  "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/880208876_18649871884031091_8792996670135929511_n.webp?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VKcqqUQ1C2EQ7kNvwEZIXNg&_nc_oc=AdrLYWEqzehLEdn_r9bXmpt3k8x5SXyEINqc9xIVRbWqTa7kEllhFQB0pPjlU1DhJ9M&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=pOostLzMFfx1luu7bsdNEQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXIlyRmfXcGsQ-aWzG5zVO8Bc6ZSHVGvdHYsRtftxpUGA&oe=6B13B68E",
+  "og:url": "https://www.instagram.com/angela4congress/p/DfRH4JKlEKh/",
+  "og:description": "4,487 likes, 39 comments - angela4congress on November 2, 2026: \"The people of Los Angeles are worth a Congresswoman who works just as hard as they do. We are so proud of this coalition we have built (full list of endorsements at angela4congress.com) and we are ready to get to work.\n\nBut we need everyone to vote by 8PM tomorrow, November 3rd.\". "
+}

@@ -1,0 +1,195 @@
+{
+  "sources": {
+    "excluded": 25,
+    "included": 8
+  },
+  "included_label_occurrences": 11,
+  "campaign_counts": {
+    "Troy Jackson": {
+      "excluded": 5
+    },
+    "Susan Collins": {
+      "excluded": 6,
+      "included": 1
+    },
+    "Joint debate or interview": {
+      "included": 3,
+      "excluded": 1
+    },
+    "Unknown sponsor": {
+      "excluded": 1
+    },
+    "Mike Rogers": {
+      "included": 3,
+      "excluded": 1
+    },
+    "Abdul El-Sayed": {
+      "excluded": 3
+    },
+    "Angela Gonzales-Torres": {
+      "included": 1,
+      "excluded": 4
+    },
+    "Jimmy Gomez": {
+      "excluded": 4
+    }
+  },
+  "no_label_exclusions_by_group": {
+    "Focal candidates": 11,
+    "Opponents": 9,
+    "Joint": 1,
+    "Unassigned": 1
+  },
+  "excluded_item_audit": [
+    {
+      "item": "ME-SEN-TJ-001",
+      "campaign": "Troy Jackson",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-TJ-002",
+      "campaign": "Troy Jackson",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-TJ-003",
+      "campaign": "Troy Jackson",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-SC-001",
+      "campaign": "Susan Collins",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-SC-002",
+      "campaign": "Susan Collins",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-SC-003",
+      "campaign": "Susan Collins",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-SC-005",
+      "campaign": "Susan Collins",
+      "side": "Opponents",
+      "reason": "Passing mention"
+    },
+    {
+      "item": "ME-SEN-TJ-004",
+      "campaign": "Troy Jackson",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-SC-006",
+      "campaign": "Susan Collins",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-TJ-005",
+      "campaign": "Troy Jackson",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-SC-007",
+      "campaign": "Susan Collins",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-DEB-002",
+      "campaign": "Joint debate or interview",
+      "side": "Joint",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "ME-SEN-TJ-006",
+      "campaign": "Unknown sponsor",
+      "side": "Unassigned",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "MI-SEN-AE-001",
+      "campaign": "Abdul El-Sayed",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "MI-SEN-AE-002",
+      "campaign": "Abdul El-Sayed",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "MI-SEN-AE-003",
+      "campaign": "Abdul El-Sayed",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "MI-SEN-MR-004",
+      "campaign": "Mike Rogers",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "CA34-AGT-002",
+      "campaign": "Angela Gonzales-Torres",
+      "side": "Focal candidates",
+      "reason": "Media guidance"
+    },
+    {
+      "item": "CA34-JG-001",
+      "campaign": "Jimmy Gomez",
+      "side": "Opponents",
+      "reason": "Media guidance"
+    },
+    {
+      "item": "CA34-AGT-003",
+      "campaign": "Angela Gonzales-Torres",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "CA34-AGT-004",
+      "campaign": "Angela Gonzales-Torres",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "CA34-JG-002",
+      "campaign": "Jimmy Gomez",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "CA34-JG-003",
+      "campaign": "Jimmy Gomez",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "CA34-AGT-005",
+      "campaign": "Angela Gonzales-Torres",
+      "side": "Focal candidates",
+      "reason": "No explicit label in reviewed unit"
+    },
+    {
+      "item": "CA34-JG-004",
+      "campaign": "Jimmy Gomez",
+      "side": "Opponents",
+      "reason": "No explicit label in reviewed unit"
+    }
+  ]
+}

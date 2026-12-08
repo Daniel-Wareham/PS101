@@ -1,0 +1,8 @@
+{
+  "url": "https://www.angela4congress.com/about",
+  "displayed_date": "TODO",
+  "summary_or_excerpt": "democratic socialist",
+  "notes": "Explicit campaign self-description in opening biography. Paid for by Angela for CA-34. Undated supplementary page; publication date TODO.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

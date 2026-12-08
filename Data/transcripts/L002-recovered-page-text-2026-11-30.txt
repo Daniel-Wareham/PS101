@@ -1,0 +1,141 @@
+SOURCE: https://www.nplusonemag.com/online-only/election-special/send-some-of-these-guys-packing/
+RECOVERY DATE: 2026-11-30
+SCOPE: Alternate web-reader extraction, potentially cached. Not original HTML or a new audiovisual transcript. Reader line markers removed; navigation may remain. Raw reader output and crawl metadata retained in source folder.
+
+[Input]
+
+  * 【0†Magazine】
+  * 【1†Online Only】
+  * 【2†Bookstore†shop.nplusonemag.com】
+  * 【3†Events】
+  * 【4†Donate】
+
+[Input: Search n+1]
+
+Sign In
+
+Email Address [Input] Password [Input]
+
+[Input] 【5†Forgot Password】
+card-default flavor-online-only type-online-only term-election-special format-with_image tax-online-only featured- 【6†Election Special Rally for Hallie Olivia Paschal】 card-event flavor-online-only type-online-only term-events format-pullquote tax-online-only featured- 【7†How We Can Build a World for All NOV 11 2026 New visions for US foreign policy】 card-default flavor-online-only type-online-only term-online-only format-with_image tax-online-only featured- 【8†Online Only Playing Roulette in the Archives Amelia Soth】
+card-default flavor-online-only type-online-only term-online-only format-with_image tax-online-only featured- 【9†Online Only Blue Power in New York Stuart Schrader, Colin Vanderburg】
+
+【10†Election Special】
+
+【11†Miles Berry】
+# Send Some of These Guys Packing
+
+## Jackson is what Platner claimed to be: an imperfect, working-class guy who’s learned—and is still learning—from his mistakes.
+
+In Maine
+
+【12†Image】An October 2026 No Kings protest on the Damariscotta–Newcastle bridge. Photo courtesy of the author.
+
+October 30, 2026
+
+#### Tags
+
+  * 【13†American Politics】
+  * 【14†My Life and Times】
+  * 【15†Politics】
+### Email Newsletter
+
+Get n+1 in your inbox.
+
+Email Address [Input: email address] [Input] [Input] [Input]
+
+This fall, at the urging of a college friend who lives in Maine, I hopped on a couple phonebanks for the Troy Jackson campaign. At first I was hesitant: I wasn’t born or raised in Maine, I’m no longer a Maine voter, and although a lot of my family lives there now, I didn’t love the idea of being a 24-year-old in Brooklyn telling Mainers who they should vote for.^{【16†1】}
+I shouldn’t have been so self-conscious, at least not for my own sake. Signing on for my first Zoom session, I quickly realized that I was surrounded by fellow carpetbaggers of the digital age. While it was still mostly Mainers on the call, messages like “Logging on from San Diego, CA. Let’s flip the Senate Blue!!!!” soon filled the chat.
+I assumed that some of these people had maybe been to Maine once or twice on vacation, if that, and I wondered if hearing from these out-of-staters would help or hurt Jackson’s chances. Among the campaign employees facilitating the Zoom, I recognized a former classmate from Bowdoin, someone I knew was, like me, originally from elsewhere.
+I wasn’t exactly a diehard supporter of the candidate, either. My formal introduction to Jackson came a little over a year ago, last Labor Day, when he spoke at Bernie Sanders’s Fighting Oligarchy Tour at the Cross Insurance Arena in Portland, one of the few venues in the state big enough to host such an event. I was there less to see Jackson or even Sanders, than the rally’s third speaker, Graham Platner: veteran, oysterman, and newly announced Senate candidate.
+I had just spent the summer working on a Midcoast oyster farm on the Damariscotta River, and Platner’s unpolished, hand-hewn leftism reminded me of my male coworkers, guys who would spend most of the day on the water talking fishing equipment, cars, or off-color innuendo, only to turn around and make a searingly astute joke about our “technological overlords” or the rigged economy.
+As Platner’s videos started really blowing up on my feed and his name became commonplace in conversations on the oyster boat, I started to think he might actually have a shot—both to win the Democratic nomination and to steal enough voters from five-term incumbent Republican Susan Collins to go all the way.
+Collins has been in office since the ’90s, and her continued appeal can be roughly summarized in three points: She’s a true Mainer who grew up picking potatoes in rural northern Aroostook County (known affectionately as “the county”); she’s a centrist who votes independently of her party; and, as chair of the Senate Appropriations Committee, she brings a lot of money back home. Nowadays, some of these things are truer than others.
+Collins continues to wield significant power in the Senate and, as she’s repeatedly highlighted on the debate stage, uses it to protect Mainers, negotiating softer tariffs on imports the state relies on, like road salt and forest products. But the veil has worn thin.
+The state is reeling from the economic effects of the Trump agenda: As winter looms, prices for heating oil are sky-high because of the Iran war; many Mainers have suffered cuts to Medicaid and other public benefits as a result of the Big Beautiful Bill; and the University of Maine system has been throttled by reduced federal funding. Collins has largely rubber-stamped this agenda, even as she occasionally puts up token resistance to parts of it.
+After Johan Sebastián Guerrero was killed by ICE in Biddeford earlier this summer, Collins petitioned DHS to change their tactics; but while ICE may now be operating more quietly, it still maintains a significant presence in the state.
+At the arena in Portland that night, the crowd was energized, raucous. Platner came on first, railing in his deep, gravelly voice against the healthcare system, ICE detentions, the price of foreign wars and supporting Israel, and the rising cost of living, all thanks to the Trump Administration. He was bold, angry, and unfettered by the advice of DC consultants. You would have thought he had been stumping for years, and he received a standing ovation after almost every other sentence.
+It all felt too good to be true—which, we would soon learn, it most definitely was.
+Within a couple weeks, the parade of almost laughably terrible scandals and exposés began, but Platner didn’t go away, largely because of the irksome fact that Maine primaries are decided by voters in Maine, not writers or pundits in New York and DC. To the media, Platner hemmed, hawed, and apologized over and over, but in Maine, he kept running a dogged, brute-force campaign, cramming in as many town halls, potlucks, and meet-and-greets as possible.
+He also built a formidable ground network of over fifteen thousand volunteers, forcing his main opponent, Governor Janet Mills, to drop out over a month before the Democratic primary. In the June 9 election, Platner received over 150,000 votes—more than any Democratic senatorial candidate in the state’s primary history.
+Then a second round of scandals emerged, this time based on Platner’s actions rather than his tattoos or decade-old internet posts. A number of ex-girlfriends and other women with whom he had been involved came forward, accusing Platner of rape, sexual misconduct, and generally treating women like shit in every way imaginable. On July 8, a little less than a month after the primary, Platner finally announced he would be dropping out of the race.
+
+* * *
+After Platner walked offstage at the 2025 rally I attended, Jackson dutifully assumed the podium, with much of the crowd still on its feet. Noticeably older, Jackson cut a humble, unremarkable figure in his gray plaid jacket and wire-rimmed glasses. If Platner is what a lot of men in Maine want to look like, Jackson is closer to what they actually look like. I knew Jackson’s name, but it struck me that I probably had never seen a photo of him before.
+Straining to match the force of Platner’s address, the former State Senate president exaggerated his hand gestures and pushed his normally soft, monotone voice to its limits.
+Jackson is more authentically working class than Platner—like Collins, he grew up poor in “the county,” while Platner briefly attended Hotchkiss, a tony boarding school in Connecticut—and he has powerful stories to tell about his logger family’s struggles and his experiences as a union organizer and activist in the industry. But he isn’t a man made for arenas, and his halting, everyday cadence doesn’t immediately grab your attention.
+His speech that night felt like a welcome but unremarkable interlude, and a similar fate would befall him in this year’s crowded gubernatorial primary, where he finished third. As Platner’s campaign fell apart, however, Jackson emerged as a natural successor, their shared economic populism making up for their tremendous difference in charisma.
+Jackson is undoubtedly an insider in Augusta, as Susan Collins and the PACs supporting her will have you know. He first won a seat in the Maine House of Representatives in 2002 before moving to the State Senate in 2008, where he held a seat until 2014, and again from 2016 to 2024. Jackson was deep enough in the inner circles of the state Democratic Party to represent Maine at the 2016 DNC, where he was one of the few superdelegates to vote for Sanders instead of Hillary Clinton.
+But all those years in public office don’t mean Jackson is polished. He first ran for office, unsuccessfully, as an anti-abortion Republican in 2000, and has faced criticism for a number of angry outbursts in his time as Senate President, including an incident where he threw a plastic bottle at a female lawmaker during an argument.
+Most recently, in the final debate before the election, Jackson told Collins to “shut up,” a minor but unseemly gaffe that her campaign has already used in new ads portraying Jackson as a rampant misogynist.
+Unlike Platner, who was a political newcomer, Jackson has had time to show that he’s changed. In 2023, he played a key part in passing the law that gave Maine some of the most stalwart abortion protections in the nation. And if anything, his past as a Republican, along with his union credentials, lends credibility to his oft-repeated saying: “We are not from the left. We are not from the right.
+We’re from the bottom, and we are rising.” In this respect Jackson is what Platner claimed to be: an imperfect, working-class guy who’s learned—and is still learning—from his mistakes.
+* * *
+Still, going from a primary election with record turnout to a candidate chosen by six hundred party delegates leaves a putrid, undemocratic taste in your mouth. But it’s unclear what more could’ve been done to salvage the situation, and Sara Coughlin, who was covering the state party convention as a reporter for the Kennebec Journal, told me the event was surprisingly hopeful, given the chaos and embarrassment of the final days of the Platner campaign.
+“It felt very optimistic, and people seemed to know how important it was to act fast in that moment,” she said. Troy Jackson was the nominee, and after a month-long interregnum, the campaign could get back to defeating Susan Collins.
+A new round of media coverage over the last month or so speaks to the last-minute nature of Jackson’s nomination, as well as the growing rift between the grassroots organizers from the Platner campaign, who were largely left behind during the transition, and a new group of career advisers brought in by the national and state Democratic Parties to run Jackson’s effort.
+This latter group, New York’s Rebecca Traister reported, aimed to smooth over Jackson’s rough edges, limited the number of audience questions he answers, and prioritized stump speeches over town halls and meet-and-greets. In other words, they rejected the tactics that built a broad base of support for Platner—tactics that Jackson excels at too. Meanwhile, the fifteen-thousand strong organizing network built by Platner watched from the sidelines.^{【17†2】}
+But since early fall, Traister noted, Jackson has been questioning this strategy, fighting for more events that allow him to speak casually and directly with voters—like a karaoke night he forced through, which the consultants apparently despised. Watching a video of “Students vs. Billionaires,” Jackson’s recent Portland town hall for young people with Alexandria Ocasio-Cortez, I saw this conflict out in the open.
+After responding to an audience question, Ocasio-Cortez speaks directly to Jackson: “I have to give you so much credit for the courage you’ve already shown. . . . There are a lot of consultants out here in Washington that would tell him, ‘Do not sit on a stage next to her.’ I’m sure you’ve heard some variation of that.” Jackson doesn’t speak, but gives a hearty, knowing chuckle, while the camera pans away from Ocasio-Cortez’s smile to the audience. Everyone seems to be cheering.
+* * *
+
+A few weeks after the phonebank, I made a trip back to Maine to visit my parents and some friends living in Portland, hoping I would also be able to see the Jackson campaign in action. It turned out to be poor timing: I arrived too late to make it to Jackson’s outdoor rally with Elizabeth Warren on October 17, and left two days before the town hall with AOC.
+But the amount of political energy and money poured into the race, both locally and nationwide, made sure that I ran into the election everywhere I went—including my family’s kitchen counter, where I found a pile of glossy mailers from both sides of the Senate race. The overwhelming majority were garish, AI-rendered attacks on Jackson. One depicted him as “corrupt Augusta insider,” gleefully smirking in a gilded ballroom and holding an ornate glass of champagne.
+Another—my personal favorite—showed Jackson’s face at the center of a vast and pernicious communist conspiracy: Mao, Lenin, Marx, Sanders, Ocasio-Cortez, Zohran Mamdani. they desperately want troy jackson to join them, it read.
+Susan Collins is handily winning the fundraising battle, as these ads, many sent by out-of-state super PACs, made clear. Collins has made much of the Jackson campaign’s eleventh-hour financial disclosure, strategically submitted just hours before the final debate—thanks, consultants—which revealed that a total of four billionaires had donated to his campaign, after he originally claimed there were none.
+Recent reporting by the Maine Monitor, however, revealed that more than one hundred billionaires and their spouses, headlined by Elon Musk, are responsible for a sizable portion of Collins’s own funding, buttressed by over $126 million in dark money, as detailed by the Bangor Daily News.
+Even with with all the internal conflict and consultants mucking everything up, the Jackson campaign’s ground game has far outpaced Collins’s, even if it doesn’t quite match Platner’s. According to Jackson’s website, organizers and volunteers have knocked on over 230,000 doors and made over 790,000 calls, figures that friends of mine who have worked with the campaign attest to.
+Among many voters I spoke to during my couple of phonebank stints, there was an acute political fatigue; I got the sense some of them had been receiving multiple calls a day. But there were uplifting moments, too. I was put on speakerphone with one family who had just sat down to dinner, and heard their middle schooler squeakily exclaim that his parents would be voting for Jackson.
+Ham Niles, a family friend in Belfast who has been out knocking doors, likewise seemed unsure how effective his canvassing had been, but described a positive outlook among voters. “People were like, ‘I think we can make some real changes here and send some of these guys packing,’” he told me. “It feels genuinely hopeful to me, and I was surprised, frankly.”
+Collins’s voter outreach efforts are far more opaque. A friend in Portland who was looking for work told me that he had applied to an apparently nonpartisan canvassing job through a third-party website, only to learn that it was for Collins’s campaign when a recruiter contacted him. Curious, I looked up the website myself, and saw that the only sign of any political affiliation was a photo of a row of suspiciously tidy suburban houses, all proudly displaying American flags.
+The only news I could find about Collins canvassers was an article about a door-knocker who got caught stealing an Amazon package in Woolwich.
+* * *
+It could have something to do with missing the rallies, but the most politically inspiring moments I witnessed in Maine took place far from the campaigns themselves.
+On a Monday night, a friend brought me to a storytelling event in Portland called “We Are Your Neighbors,” where an array of community members recounted the ways the Trump administration had disrupted or upended their lives: a fired EPA administrator, a cheesemonger affected by tariffs, a social worker impacted by healthcare cuts, an ICE watcher, a recent immigrant who had been detained by ICE.
+There were no direct mentions of Collins, and no endorsements for Jackson, but the point was powerfully clear: Our community is hurting, and we need things to change.
+After the event, I asked the ICE watcher what her organization of fellow activists was called. “Oh, it’s just me and a couple friends,” she replied.
+While the friend who brought me to the event was formally involved with the Jackson campaign, this interaction followed a heartening pattern I had noticed over the past few days: Friends, acquaintances, and new people I met were just as likely to be involved in independent political collectives or casual protest groups, built on friendships and community ties, as they were to be organizing with the Jackson campaign or another Democratic Party effort.
+Anna Brown, a Freeport resident and climate organizer for Maine Conservation Voters, told me that her efforts have been far from limited to the Senate race: Since the 2024 election, she had been “cohosting potlucks and sharing information and trying to get folks out and about. There’re a lot of people in Freeport who stand out [on the street] every week, and on the overpasses, trying to visibly show dissent.”
+Talking with protestors at a No Kings rally held on the bridge between the twin villages of Damariscotta and Newcastle, I got the sense that a lot of them had, in fact, been out there every week. When I went to the first anti-Trump protests held on that same bridge in the summer of 2025, I felt disappointed: the messaging was too broad, and people seemed unsure what to do or say. It all felt a bit weak, watered down.
+This time, however, the signs were funnier, the crowd larger, the chants louder. Several elderly men wore wool hats with fuck ice fuck trump knit around the sides. (Lincoln County is has the oldest median age in Maine, which is in turn has the oldest median age of any state.) Most importantly, the people seemed to know each other better, laughing with one another and openly reveling in the time spent together. Watching them, I saw that this election wasn’t really about Troy Jackson.
+In many ways he made more sense standing alongside protestors at a picket like this than he did speaking from a stage. At the very least, I felt people would keep coming out and standing on the bridge, even in the cold Maine winter, whether he won or lost.
+  1. The classical definition of a Mainer is best articulated in Jaws, when Chief Brody’s wife asks, “When do I get to become an islander?” and her friend the councilwoman responds “Ellen, never! Never! You’re not born here, you’re not an islander.” While this attitude makes sense when aimed at wealthy summerers from Massachusetts, it can morph into something uglier and more nativist when levied against Maine’s many recent immigrants from Somalia and other East African countries. 【18†↩】
+  2. In response, a number of the Platner organizers excluded from Jackson’s campaign have formed their own movement, People Powered Maine. While PPM is backing the Jackson campaign, the group’s real ambition is to build a permanent grassroots network for progressive organizing in the state, one that will last long past November 3. 【19†↩】
+
+* * *
+
+If you like this article, please 【20†subscribe】 or leave a tax-deductible tip below to support n+1.
+
+  * 【6†Rally for Hallie】
+### Related Articles
+card-default flavor-tag type-online-only term-online-only format-pullquote tax-online-only featured- 【21†The number of well-known American literary writers who are even rumored to be politically conservative is very, very small.Online Only Why Don't Republicans Write Fiction?Benjamin Nugent】 card-default flavor-tag type-online-only term-online-only format-with_image tax-online-only featured- 【22†Online Only Teenage Riot Jedediah Purdy】 card-default flavor-tag type-magazine term-issue-16 format-with_image tax-issue featured- 【23†Issue 16 Double Bind Sandy Hook Rachel Basch】 card-default flavor-tag type-online-only term-online-only format-with_image tax-online-only featured- 【24†Online Only Old Donkeys, New Tricks Daniel Schlozman】
+【25†n+1】
+
+n+1 is a print and digital magazine of literature, culture, and politics published three times a year. We also post new online-only work several times each week and publish books expanding on the interests of the magazine.
+###### About n+1
+
+  * 【26†About】
+  * 【27†Masthead】
+  * 【28†Foundation】
+  * 【3†Events】
+  * 【29†Jobs & Internships】
+  * 【30†Submissions】
+  * 【31†Contact】
+  * 【32†Advertise】
+  * 【33†RSS】
+
+###### The Magazine
+
+  * 【34†Current Issue】
+
+  * 【35†Subscribe】
+  * 【36†Renew Subscription】
+  * 【37†Gift Subscriptions†shop.nplusonemag.com】
+  * 【38†Back Issues†shop.nplusonemag.com】
+  * 【39†Bookstores】
+  * 【40†Libraries】
+  * 【41†Your Account】
+
+Copyright © 2026 n+1 Foundation
+
+【42†Terms & Conditions】 | 【43†Privacy Policy】

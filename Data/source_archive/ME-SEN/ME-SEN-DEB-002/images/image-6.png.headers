@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: image/avif
+content-length: 4256
+date: Mon, 09 Nov 2026 04:02:48 GMT
+content-disposition: inline; filename=iI2MeO8-white-logo-41-SeKQrCG.avif; filename*=UTF-8''iI2MeO8-white-logo-41-SeKQrCG.avif
+cache-control: max-age=31536000
+x-cache: Hit from cloudfront
+via: 1.1 027d7c2c01950cb207b92f672f76fe64.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P13
+x-amz-cf-id: lbYSKzzc3WAAlXVDhlERYkfJRqYUd5NQO2PU1T58715aVvAP0DJfIA==
+age: 1880749
+

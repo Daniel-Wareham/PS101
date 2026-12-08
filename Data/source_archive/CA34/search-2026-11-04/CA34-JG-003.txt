@@ -1,0 +1,8 @@
+{
+  "url": "https://www.instagram.com/jimmygomezca/reel/De3Hir_K3yx/",
+  "displayed_date": "2026-10-23",
+  "summary_or_excerpt": "Caption addresses Medicare, Social Security and costs.",
+  "notes": "Mixed campaign/office account. Campaign eligibility TODO: no explicit vote request in inspected caption. Video not transcribed. Do not count as core campaign item until reviewed. Date from post metadata.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

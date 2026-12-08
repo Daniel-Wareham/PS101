@@ -1,0 +1,20 @@
+HTTP/2 200 
+server: nginx
+date: Mon, 30 Nov 2026 22:28:50 GMT
+content-type: image/jpeg
+content-length: 100006
+last-modified: Mon, 30 Nov 2026 22:28:50 GMT
+expires: Thu, 30 Nov 2028 10:28:50 GMT
+cache-control: public, max-age=63115200
+link: <https://prospect.org/wp-content/uploads/2026/09/Dayen-CA-dems-092826-2.jpg>; rel="canonical"
+x-content-type-options: nosniff
+etag: "96b0e00146af27c8"
+x-bytes-saved: 6947
+vary: Accept
+alt-svc: clear
+x-nc: MISS sjc 3
+server-timing: a8c-cdn, dc;desc=sjc, cache;desc=MISS;dur=121.0
+access-control-allow-origin: *
+access-control-allow-methods: GET, HEAD
+timing-allow-origin: *
+

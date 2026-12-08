@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: max-age=5184000s
+content-type: image/jpeg
+etag: "0P1nCgSqJSxoZHjG4Az+ZcsKmZpaPG2ulg5VDPchi04"
+fastly-io-transform-stats: ifsz=353359 ofsz=33301 ofmt=jpeg
+fastly-stats: io=1
+link: <https://assets1.cbsnewsstatic.com/hub/hub/i/2026/11/30/6eeadce9-16b9-49d7-af77-577298424ad4/cbsn-fusion-musk-denies-iran-used-starlink-during-war-trump-says-its-possible-thumbnail.jpg>; rel="canonical"
+timing-allow-origin: *
+via: 1.1 varnish, 1.1 varnish
+accept-ranges: bytes
+age: 8794
+date: Mon, 30 Nov 2026 22:28:44 GMT
+vary: Accept
+fastly-restarts: 0
+content-length: 33301
+

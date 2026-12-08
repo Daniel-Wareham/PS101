@@ -1,0 +1,33 @@
+{
+  "item_id": "ME-SEN-SC-002",
+  "source_url": "https://susancollins.com/press-release/press-release-chief-nicholas-of-passamaquoddy-tribe-at-indian-township-endorses-u-s-senator-susan-collins/",
+  "archive_path": "Data/source_archive/ME-SEN/ME-SEN-SC-002",
+  "html_path": "Data/source_archive/ME-SEN/ME-SEN-SC-002/original.html",
+  "transcript_path": "Data/transcripts/ME-SEN-SC-002.txt",
+  "capture_date": "2026-11-03",
+  "html_sha256": "81dfe99b02b44d8be39264fb883b5506f73ff1294a83c40d654a9869ba43f871",
+  "transcript_sha256": "ff41619a87ab60fb7c5df1b22a10561a86a4445502c0c42eef823791ba626eb4",
+  "text_chars": 1865,
+  "images": [
+    {
+      "url": "https://susancollins.com/wp-content/uploads/2025/08/SusanCollins_Horizinal-White_Logo-1024x180.png",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-002/images/image-1.png",
+      "alt": "Collins for Senator",
+      "saved": true,
+      "sha256": "b24bf50880d31cde0d973e7d08b09125ad452df2b032bc1ee2fba0dc9b1c2d85"
+    },
+    {
+      "url": "https://susancollins.com/wp-content/uploads/2026/01/Collins_MooseEmailGIF-Headturn_720x720_v1.gif",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-002/images/image-2.gif",
+      "alt": "TV Starter 3.0",
+      "saved": true,
+      "sha256": "662b7e65c950f125ab3d40f8fe139930ae8aa074bd45f62c8e5573ded964f966"
+    }
+  ],
+  "links": [
+    {
+      "label": "endorsement",
+      "url": "https://susancollins.com/press-release/press-release-pleasant-point-passamaquoddy-tribe-endorses-u-s-senator-susan-collins/"
+    }
+  ]
+}

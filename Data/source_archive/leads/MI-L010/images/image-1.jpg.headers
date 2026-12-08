@@ -1,0 +1,21 @@
+HTTP/2 200 
+perf: 7402827104
+cache-control: max-age=604800, must-revalidate
+last-modified: Fri, 10 Nov 2023 00:00:50 GMT
+x-transaction-id: d9c909f7c5454b67
+timing-allow-origin: https://twitter.com, https://mobile.twitter.com
+access-control-allow-origin: *
+access-control-expose-headers: Content-Length
+cross-origin-resource-policy: cross-origin
+strict-transport-security: max-age=631138519; includeSubdomains
+x-content-type-options: nosniff
+content-type: image/jpeg
+accept-ranges: bytes
+date: Mon, 30 Nov 2026 22:28:42 GMT
+x-cache: HIT, HIT
+vary: origin
+x-tw-cdn: FT
+x-served-by: t4_a, cache-pdk-kfty8610085-PDK, cache-bur-kbur8200134-BUR, cache-tw-ZZZ1
+server-timing: x-cache;desc=HIT, x-tw-cdn;desc=FT
+content-length: 2111
+

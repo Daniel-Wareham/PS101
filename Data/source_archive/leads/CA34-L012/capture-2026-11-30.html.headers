@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:48 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+vary: Accept-Encoding
+vary: X-Forwarded-Proto,Accept-Encoding
+cache-control: max-age=0, must-revalidate, public, s-maxage=300
+turbolinks-location: https://politicalemails.org/organizations/78?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xMyAxNDoyNzoxOSIsImlkIjoyNDA4NzQ5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOnRydWV9
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=v%2FeoQ%2FzAsdjMglVy7%2BaAhfFKbghTCfIFkJG71xDvNG8%2Ffk33mIfI3GncI6YuBW5kKPCL1FFWv7nbz6xsO2MdIn8A7DTzVmr3eYK1ZvTqpWZmqQbu2We5pZWShWfR2RG23TjGmpRS"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+last-modified: Mon, 30 Nov 2026 22:28:48 GMT
+cf-cache-status: MISS
+cf-ray: a62d49852d78ad7f-LAX
+alt-svc: h3=":443"; ma=86400
+

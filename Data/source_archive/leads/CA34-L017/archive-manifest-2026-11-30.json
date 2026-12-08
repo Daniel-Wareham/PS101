@@ -1,0 +1,107 @@
+{
+  "id": "CA34-L017",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://jasonthought.blogspot.com/2026/08/meet-angela-gonzales-torres.html",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://lwd.cdn.actionkit.com/images/leaders_we_deserve-logo-a.png",
+      "http_status": "200",
+      "final_url": "https://lwd.cdn.actionkit.com/images/leaders_we_deserve-logo-a.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L017/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "7a336e4c25fab597f24dd52f8a3af701ff0a064a68d325e6ab6a94c2f2339088"
+    },
+    {
+      "url": "https://lwd.cdn.actionkit.com/images/editor-2026-08-27.jpg",
+      "http_status": "200",
+      "final_url": "https://lwd.cdn.actionkit.com/images/editor-2026-08-27.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L017/images/image-2.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "31a1da08cafe630bafccbed6774ef0880cd87b7588f18e82f11628b95de3a1a5"
+    },
+    {
+      "url": "https://act.leaderswedeserve.com/o.gif?akid=3929.1242356.SaWdkp",
+      "http_status": "200",
+      "final_url": "https://act.leaderswedeserve.com/o.gif?akid=3929.1242356.SaWdkp",
+      "content_type": "image/gif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L017/images/image-3.gif",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "89fe0ee6020314794fc2cfeacf3d10c31050cfe56f8ebddf1ed0a33fbe941fa7"
+    },
+    {
+      "url": "https://track.sp.actionkit.com/q/zu60YbnntKyyGX-a6hEgHw~~/AAAAARA~/LC7mh6_7KCC0evDAe0nYk8M6m8x8IoC7gEiORHMPdtMltZXi7JkkXthchN-hyU6SbpJi5XKXPz3fFcHD02UNGCTGUc1kXJBY0824X8kymcM~",
+      "http_status": "200",
+      "final_url": "https://track.sp.actionkit.com/q/zu60YbnntKyyGX-a6hEgHw~~/AAAAARA~/LC7mh6_7KCC0evDAe0nYk8M6m8x8IoC7gEiORHMPdtMltZXi7JkkXthchN-hyU6SbpJi5XKXPz3fFcHD02UNGCTGUc1kXJBY0824X8kymcM~",
+      "content_type": "image/gif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L017/images/image-4.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629"
+    },
+    {
+      "url": "https://resources.blogblog.com/img/icon18_edit_allbkg.gif",
+      "http_status": "200",
+      "final_url": "https://resources.blogblog.com/img/icon18_edit_allbkg.gif",
+      "content_type": "image/gif",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L017/images/image-5.gif",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "ca9848e6006cfec8f9ffa29433ade8152204bdb95579200831c6dc0f53dff70b"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tsn5s2TWCzDfwFtHRm7T0_xVBrHIZMFsNfdyvaMz72P1AcOsifD9WViYQO1KJ2htQXk4QJ3L6cNcFXIdZsaVXzdLd8RgXhYIuX6p1TY8ozeO_lXm4JTVFkVlWJM1YTGJ-JrJhS=w1200-h630-p-k-no-nu",
+      "http_status": "200",
+      "final_url": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tsn5s2TWCzDfwFtHRm7T0_xVBrHIZMFsNfdyvaMz72P1AcOsifD9WViYQO1KJ2htQXk4QJ3L6cNcFXIdZsaVXzdLd8RgXhYIuX6p1TY8ozeO_lXm4JTVFkVlWJM1YTGJ-JrJhS=w1200-h630-p-k-no-nu",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/CA34-L017/images/image-6.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "17dd83743e89fa0b6c509014ffae73ff03fe36b63ed0ee907489dafb3c888a74"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [],
+  "limitations": [],
+  "response": {
+    "url": "https://jasonthought.blogspot.com/2026/08/meet-angela-gonzales-torres.html",
+    "http_status": "200",
+    "final_url": "https://jasonthought.blogspot.com/2026/08/meet-angela-gonzales-torres.html",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/CA34-L017/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "b568ddafab2530597f308ebd1d24e5448b1599b6bec08d25957ff36d13d23598",
+  "page_title": "Don't Do It: Meet Angela Gonzales-Torres",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:url": "http://jasonthought.blogspot.com/2026/08/meet-angela-gonzales-torres.html",
+    "og:title": "Meet Angela Gonzales-Torres",
+    "og:description": "  Angela Gonzales-Torres is exactly the kind of fearless, people-powered leader we were built to back.  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌...",
+    "og:image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tsn5s2TWCzDfwFtHRm7T0_xVBrHIZMFsNfdyvaMz72P1AcOsifD9WViYQO1KJ2htQXk4QJ3L6cNcFXIdZsaVXzdLd8RgXhYIuX6p1TY8ozeO_lXm4JTVFkVlWJM1YTGJ-JrJhS=w1200-h630-p-k-no-nu"
+  },
+  "transcript_path": "Data/transcripts/CA34-L017-page-text-2026-11-30.txt",
+  "transcript_sha256": "b7b73fbdc88c388022a44854e0a78a832461a23115141187e71e016c6c78358b",
+  "reading_path": "Data/source_archive/leads/CA34-L017/offline-reading-2026-11-30.html"
+}

@@ -1,0 +1,31 @@
+HTTP/2 200 
+content-type: image/jpeg
+content-disposition: inline;filename*=UTF-8''Political_yard_signs_Scarborough_ME_September_2026_01.jpg
+etag: 4fcb5e464c2ccb9ebd6745c3bbf40eda
+last-modified: Sat, 28 Nov 2026 16:15:34 GMT
+content-length: 9950
+date: Mon, 30 Nov 2026 22:28:37 GMT
+x-ratelimit-limit: 600000, 600000;w=60
+x-ratelimit-remaining: 599830
+x-ratelimit-reset: 23
+server: envoy
+age: 0
+accept-ranges: bytes
+x-cache: cp4043 miss, cp4043 miss
+x-cache-status: miss
+strict-transport-security: max-age=106384710; includeSubDomains; preload
+report-to: { "group": "wm_nel", "max_age": 604800, "endpoints": [{ "url": "https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0" }] }
+nel: { "report_to": "wm_nel", "max_age": 604800, "failure_fraction": 0.05, "success_fraction": 0.0}
+x-client-ip: 131.215.220.165
+x-content-type-options: nosniff
+reporting-endpoints: csp_endpoint="https://commons.wikimedia.org/w/api.php?reportonly=1&source=image&action=cspreport&format=json"
+content-security-policy-report-only: default-src 'none'; script-src 'none'; style-src 'unsafe-inline' data:; font-src data:; img-src data: https://upload.wikimedia.org/favicon.ico https://thumb.wikimedia.org/favicon.ico; connect-src https://upload.wikimedia.org/favicon.ico https://thumb.wikimedia.org/favicon.ico; media-src data: 'self'; object-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; report-uri https://commons.wikimedia.org/w/api.php?reportonly=1&source=image&action=cspreport&format=json; report-to csp_endpoint
+access-control-allow-origin: *
+access-control-expose-headers: Age, Date, Content-Length, Content-Range, X-Content-Duration, X-Cache
+timing-allow-origin: *
+set-cookie: GeoIP=US:CA:Pasadena:34.14:-118.13:v4; Path=/; secure; Domain=.wikimedia.org
+set-cookie: NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600
+set-cookie: WMF-Uniq=l_rx72eZd7GMWxZzxmXAQgQoAAAAAFvd13XZYxZpHpiwjsxtBRd76VCBNcjQQFuQ;Domain=thumb.wikimedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 30 Nov 2027 00:00:00 GMT
+x-request-id: b0bf385c-c2c1-48e8-a385-df8239dba1ff
+server-timing: cache;desc="miss", host;desc="cp4043",co_id;desc="CBA6E1A1AD625396A4924187B42D4B7CF8218BD5"
+

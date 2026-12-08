@@ -1,0 +1,107 @@
+{
+  "id": "MI-L001",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://rogersforsenate.com/news/rogers-drops-new-ads-contrasts-law-enforcement-background-with-abduls-soft-on-crime-agenda",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/5c20152e-b273-4851-a209-a4151879cd5d/Screenshot+2026-09-24+at+6.04.57%E2%80%AFPM.png",
+      "http_status": "200",
+      "final_url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/5c20152e-b273-4851-a209-a4151879cd5d/Screenshot+2026-09-24+at+6.04.57%E2%80%AFPM.png",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L001/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "c697b02ee3b965d14532b4a5cd0e289c8e84f0aafa373ace9b6014b3af1098fe"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/fbf780e7-f94b-48e7-821c-07b6627d79c7/Screenshot+2026-09-24+at+6.06.25%E2%80%AFPM.png",
+      "http_status": "200",
+      "final_url": "https://images.squarespace-cdn.com/content/v1/65ef633c0132364ea5b0285f/fbf780e7-f94b-48e7-821c-07b6627d79c7/Screenshot+2026-09-24+at+6.06.25%E2%80%AFPM.png",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L001/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "12c883e37b17453b5c83cca18856655867ddbad32684bd1782f89e4e7d3bef7d"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/6a1061e1a27847426bbe8bd4/090d65ea-e204-4969-bd4d-8e3a3929371f/thirdPartyMemberAvatar-6a1061e1a27847426bbe8bd4-481f4629-401c-4d32-a4f9-1374bc91d076?format=300w",
+      "http_status": "200",
+      "final_url": "https://images.squarespace-cdn.com/content/v2/namespaces/memberAccountAvatars/libraries/6a1061e1a27847426bbe8bd4/090d65ea-e204-4969-bd4d-8e3a3929371f/thirdPartyMemberAvatar-6a1061e1a27847426bbe8bd4-481f4629-401c-4d32-a4f9-1374bc91d076?format=300w",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L001/images/image-3.img",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "4f4a4ac699b93d22ef3133fc96e84314f6ab351096696d96c32dc44331dff5ef"
+    },
+    {
+      "url": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6ab5a2e26b9d084c4a3e3e23/1790289017331/Screenshot+2026-09-24+at+6.04.57%E2%80%AFPM.png?format=1500w",
+      "http_status": "200",
+      "final_url": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6ab5a2e26b9d084c4a3e3e23/1790289017331/Screenshot+2026-09-24+at+6.04.57%E2%80%AFPM.png?format=1500w",
+      "content_type": "image/webp",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L001/images/image-4.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "c697b02ee3b965d14532b4a5cd0e289c8e84f0aafa373ace9b6014b3af1098fe"
+    }
+  ],
+  "media_links": [
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/@MikeRogersForMI",
+    "https://www.youtube.com/watch?v=czmlOz5TfpM",
+    "https://www.youtube.com/watch?v=czmlOz5TfpM",
+    "https://www.youtube.com/watch?v=sW4LVC_p2zg",
+    "https://www.youtube.com/watch?v=sW4LVC_p2zg",
+    "https://www.youtube.com/@MikeRogersForMI"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://rogersforsenate.com/news/rogers-drops-new-ads-contrasts-law-enforcement-background-with-abduls-soft-on-crime-agenda",
+    "http_status": "200",
+    "final_url": "https://rogersforsenate.com/news/rogers-drops-new-ads-contrasts-law-enforcement-background-with-abduls-soft-on-crime-agenda",
+    "content_type": "text/html;charset=utf-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L001/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "8f0357ea5cc45d0c8d6985b3aa8d1a30cab42755efb4679ec695a118276ecb6b",
+  "page_title": "ROGERS DROPS NEW ADS, CONTRASTS LAW ENFORCEMENT BACKGROUND WITH ABDUL’S SOFT-ON-CRIME AGENDA — Mike Rogers for Senate",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:site_name": "Mike Rogers for Senate",
+    "og:title": "ROGERS DROPS NEW ADS, CONTRASTS LAW ENFORCEMENT BACKGROUND WITH ABDUL’S SOFT-ON-CRIME AGENDA — Mike Rogers for Senate",
+    "og:latitude": "40.7207559",
+    "og:longitude": "-74.0007613",
+    "og:locality": "",
+    "og:url": "https://rogersforsenate.com/news/rogers-drops-new-ads-contrasts-law-enforcement-background-with-abduls-soft-on-crime-agenda",
+    "og:type": "article",
+    "og:description": "DETROIT, MI —  Team Rogers and the National Republican Senatorial Committee yesterday released two new ads as part of a coordinated seven-figure buy, which contrasts Mike’s law enforcement background with Abdul’s soft-on-crime, empty prisons agenda. The ads will run in the Detroit Market across TV, ",
+    "og:image": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6ab5a2e26b9d084c4a3e3e23/1790289017331/Screenshot+2026-09-24+at+6.04.57%E2%80%AFPM.png?format=1500w",
+    "og:image:width": "1500",
+    "og:image:height": "818",
+    "twitter:title": "ROGERS DROPS NEW ADS, CONTRASTS LAW ENFORCEMENT BACKGROUND WITH ABDUL’S SOFT-ON-CRIME AGENDA — Mike Rogers for Senate",
+    "twitter:image": "http://static1.squarespace.com/static/65ef633c0132364ea5b0285f/65fc3300c51c0d23e8c35cf5/6ab5a2e26b9d084c4a3e3e23/1790289017331/Screenshot+2026-09-24+at+6.04.57%E2%80%AFPM.png?format=1500w",
+    "twitter:url": "https://rogersforsenate.com/news/rogers-drops-new-ads-contrasts-law-enforcement-background-with-abduls-soft-on-crime-agenda",
+    "twitter:card": "summary",
+    "twitter:description": "DETROIT, MI —  Team Rogers and the National Republican Senatorial Committee yesterday released two new ads as part of a coordinated seven-figure buy, which contrasts Mike’s law enforcement background with Abdul’s soft-on-crime, empty prisons agenda. The ads will run in the Detroit Market across TV, ",
+    "description": ""
+  },
+  "transcript_path": "Data/transcripts/MI-L001-page-text-2026-11-30.txt",
+  "transcript_sha256": "a8b2da9bb205fb30b93cc3041ba6dcf79c3911e67f7ed84c2afc8364c093c1ff",
+  "reading_path": "Data/source_archive/leads/MI-L001/offline-reading-2026-11-30.html"
+}

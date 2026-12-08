@@ -1,0 +1,14 @@
+HTTP/2 200 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Mon, 30 Nov 2026 22:28:45 GMT
+link: </_next/static/media/07c7676b89ed2778-s.p.45535valc9rzk.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/73c8302d2fdfe340-s.p.21ll88aq_0oyg.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/a036da9e181f7bda-s.p.3b4nq-163zziz.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/c6a5c2fdc12da45c-s.p.13rul5q9jl2r0.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2"
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-matched-path: /podcast/[id]/[episode-id]
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: sfo1::iad1::dd2pl-1796077725717-9828f75c7b1c
+

@@ -1,0 +1,9 @@
+{
+  "source": "https://rogersforsenate.com/news/rogers-message-to-disenfranchised-democrats-you-have-a-home-here",
+  "displayed_date": "2026-08-07",
+  "speaker": "Rogers campaign",
+  "short_excerpt": "dangerous socialist agenda",
+  "notes": "Label occurs in campaign-written bullet describing supporter Jake; not in displayed Rogers speech. TODO: linked original supporter post and final codes.",
+  "capture": "Research excerpt/notes, not full archive",
+  "retrieved": "2026-11-04"
+}

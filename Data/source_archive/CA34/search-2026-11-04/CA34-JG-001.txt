@@ -1,0 +1,8 @@
+{
+  "url": "https://jimmygomezforcongress.com/media/",
+  "displayed_date": "2026-10-23",
+  "summary_or_excerpt": "No socialist label in extracted page text; attacks positions as extreme.",
+  "notes": "Paid for by Jimmy Gomez for Congress. Latest retrieval displays Updated October 23, 2026; earlier retrieval appeared September 27 with different text. Preserve version uncertainty. Messaging page, not authenticated mailer. Full visual review TODO; no inference of absence across campaign.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

@@ -1,0 +1,31 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 10:27:30 GMT
+etag: 4ca03ecfb4b730107f701b733203c347
+server: ATS/9.2.16
+content-type: image/png
+content-disposition: inline;filename*=UTF-8''Openstreetmap_logo.svg.png
+last-modified: Sat, 05 Sep 2026 19:40:40 GMT
+content-length: 1410
+x-ratelimit-limit: 600000, 600000;w=60
+x-ratelimit-remaining: 599998
+x-ratelimit-reset: 6
+age: 43266
+accept-ranges: bytes
+x-cache: cp4043 hit, cp4043 hit/1282
+x-cache-status: hit-front
+strict-transport-security: max-age=106384710; includeSubDomains; preload
+report-to: { "group": "wm_nel", "max_age": 604800, "endpoints": [{ "url": "https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0" }] }
+nel: { "report_to": "wm_nel", "max_age": 604800, "failure_fraction": 0.05, "success_fraction": 0.0}
+x-client-ip: 131.215.220.165
+x-content-type-options: nosniff
+reporting-endpoints: csp_endpoint="https://commons.wikimedia.org/w/api.php?reportonly=1&source=image&action=cspreport&format=json"
+content-security-policy-report-only: default-src 'none'; script-src 'none'; style-src 'unsafe-inline' data:; font-src data:; img-src data: https://upload.wikimedia.org/favicon.ico https://thumb.wikimedia.org/favicon.ico; connect-src https://upload.wikimedia.org/favicon.ico https://thumb.wikimedia.org/favicon.ico; media-src data: 'self'; object-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; report-uri https://commons.wikimedia.org/w/api.php?reportonly=1&source=image&action=cspreport&format=json; report-to csp_endpoint
+access-control-allow-origin: *
+access-control-expose-headers: Age, Date, Content-Length, Content-Range, X-Content-Duration, X-Cache
+timing-allow-origin: *
+set-cookie: GeoIP=US:CA:Pasadena:34.14:-118.13:v4; Path=/; secure; Domain=.wikimedia.org
+set-cookie: NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600
+set-cookie: WMF-Uniq=CRg-nfQNaZZEQHYPBgbLTQQoAAAAAFvdYvlfOXOcTT4hJ3q2An0vkaJubtkApgAc;Domain=thumb.wikimedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 30 Nov 2027 00:00:00 GMT
+x-request-id: 2028f3a7-fd6f-4cca-84a8-beba657eb40e
+server-timing: cache;desc="hit-front", host;desc="cp4043",co_id;desc="D9252405472040BF17C2C7A8D7D2C73EC53D4544"
+

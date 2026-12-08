@@ -1,0 +1,91 @@
+{
+  "id": "MI-L006",
+  "race": "leads",
+  "sheet": "Access and leads",
+  "url": "https://bridgemi.com/michigan-politics/watch-live-abdul-el-sayed-mike-rogers-debate-in-michigan-us-senate-race/",
+  "legacy": [],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://bridgemi.com/wp-content/plugins/republication-tracker-tool/assets/img/cc-by-nd-4.0.png",
+      "http_status": "200",
+      "final_url": "https://bridgemi.com/wp-content/plugins/republication-tracker-tool/assets/img/cc-by-nd-4.0.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L006/images/image-1.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "61b18b7f40716f7310314e7d0117209a802b47b022d8b4e0e498f5cbc737deca"
+    },
+    {
+      "url": "https://licensebuttons.net/l/by-nd/4.0/88x31.png",
+      "http_status": "200",
+      "final_url": "https://licensebuttons.net/l/by-nd/4.0/88x31.png",
+      "content_type": "image/png",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L006/images/image-2.png",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "c1c2dacbd64cb861a5d8808ea1e82e23218920e55242f6b93f6a3cbedd8af5bd"
+    },
+    {
+      "url": "https://bridgemi.com/wp-content/uploads/2026/08/mike-rogers-abdul-el-sayed-split.jpg",
+      "http_status": "200",
+      "final_url": "https://bridgemi.com/wp-content/uploads/2026/08/mike-rogers-abdul-el-sayed-split.jpg",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/leads/MI-L006/images/image-3.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "37d3e14476f46473755678e9067c5abec5f9a260ebd600ecdc2beae414f71581"
+    }
+  ],
+  "media_links": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-P7RQ2LD5",
+    "https://www.youtube.com/@bridge.michigan",
+    "https://www.youtube.com/embed/XHvWDkko23U?si=UfQ2DhjHrDjjb_FP",
+    "https://www.youtube.com/@bridge.michigan"
+  ],
+  "legacy_files": [],
+  "limitations": [
+    "Linked audio/video/files were not bundled; URLs are retained in the manifest."
+  ],
+  "response": {
+    "url": "https://bridgemi.com/michigan-politics/watch-live-abdul-el-sayed-mike-rogers-debate-in-michigan-us-senate-race/",
+    "http_status": "200",
+    "final_url": "https://bridgemi.com/michigan-politics/watch-live-abdul-el-sayed-mike-rogers-debate-in-michigan-us-senate-race/",
+    "content_type": "text/html; charset=UTF-8",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/leads/MI-L006/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "24378a08074118cb3537272c1c115a4e1d1f9d6c15fdc33228edaa4b16307812",
+  "page_title": "Full video: Abdul El-Sayed, Mike Rogers debate in Michigan US Senate race - Bridge Michigan",
+  "status": "page captured; completeness review needed",
+  "metadata": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Full video: Abdul El-Sayed, Mike Rogers debate in Michigan US Senate race - Bridge Michigan",
+    "og:description": "Abdul El-Sayed and Mike Rogers debated for the first time Michigan’s fiercely contested US Senate race. Watch it here.",
+    "og:url": "https://bridgemi.com/michigan-politics/watch-live-abdul-el-sayed-mike-rogers-debate-in-michigan-us-senate-race/",
+    "og:site_name": "Bridge Michigan",
+    "og:image": "https://bridgemi.com/wp-content/uploads/2026/08/mike-rogers-abdul-el-sayed-split.jpg",
+    "og:image:width": "2000",
+    "og:image:height": "1300",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:creator": "@bridgemichigan",
+    "twitter:site": "@bridgemichigan",
+    "twitter:label1": "Written by",
+    "twitter:data1": "Bridge Staff",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "1 minute"
+  },
+  "transcript_path": "Data/transcripts/MI-L006-page-text-2026-11-30.txt",
+  "transcript_sha256": "cf087e74e7b42ec84b01b2bb42bd92ca8aa84ca5bae329ad39a2e43fc8e40317",
+  "reading_path": "Data/source_archive/leads/MI-L006/offline-reading-2026-11-30.html"
+}

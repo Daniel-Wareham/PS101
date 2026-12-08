@@ -1,0 +1,19 @@
+HTTP/2 200 
+content-type: image/jpeg
+content-length: 1207355
+date: Fri, 23 Oct 2026 19:13:56 GMT
+cf-ray: a4f30fda0b6a3d49-PDX
+server: cloudflare
+accept-ranges: bytes
+access-control-allow-origin: *
+cache-control: public, max-age=5184000
+etag: "0x8DDAA91CCFE9650"
+last-modified: Fri, 13 Jun 2025 15:48:54 GMT
+cf-cache-status: HIT
+x-cache: Hit from cloudfront
+via: 1.1 0bb718701d18fa15e55d41332dc987fe.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX54-P1
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: PGpQaJinx7ME-D7KCxFG1TjJPWihst6bAmSOonAelhMbdeZXr5QzHA==
+age: 3759143
+

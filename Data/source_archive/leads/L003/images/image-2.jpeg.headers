@@ -1,0 +1,21 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:39 GMT
+content-type: image/jpeg
+content-length: 11324
+server: cloudflare
+last-modified: Fri, 21 Mar 2025 23:59:05 GMT
+etag: "67ddfd49-2c3c"
+expires: Sat, 13 Nov 2027 19:54:09 GMT
+cache-control: public, max-age=31536000
+pragma: public
+vary: Accept, accept-encoding
+accept-ranges: bytes
+cf-polished: vary_header_present
+cf-bgj: h2pri,imgq:85
+age: 1478069
+cf-cache-status: HIT
+strict-transport-security: max-age=15552000
+speculation-rules: "/cdn-cgi/speculation"
+cf-ray: a62d494fcf210158-LAX
+alt-svc: h3=":443"; ma=86400
+

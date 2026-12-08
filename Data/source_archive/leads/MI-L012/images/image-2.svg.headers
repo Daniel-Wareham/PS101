@@ -1,0 +1,23 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:43 GMT
+content-type: image/svg+xml
+content-length: 723
+access-control-allow-origin: *
+x-cff: B
+content-md5: WXOFmzm7VODNBktCEtDS8A==
+last-modified: Tue, 14 Apr 2020 03:28:27 GMT
+etag: 0x8D7E023E532E6C3
+x-ms-request-id: 06b2a30b-101e-00bb-1997-462a15000000
+x-ms-version: 2009-09-19
+x-ms-lease-status: unlocked
+x-ms-blob-type: BlockBlob
+x-cf3: H
+cf4age: 62594
+x-cf-tsc: 1789707152
+cf4ttl: 2615805.500
+x-cf2: H
+accept-ranges: bytes
+server: CFS 1124
+x-cf1: 34176:fP.lax1:co:1771519997:cacheN.lax1-01:M
+x-cf-reqid: f7f152bf5fe98ed129ffc2359c275fe4
+

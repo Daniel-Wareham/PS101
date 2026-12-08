@@ -1,0 +1,69 @@
+{
+  "id": "ME-SEN-TJ-004",
+  "race": "ME-SEN",
+  "sheet": "Collection",
+  "url": "https://www.instagram.com/troyjackson207/p/DdMfMtsFDOk/",
+  "legacy": [
+    "Data/source_archive/ME-SEN/broader-search",
+    "Data/source_archive/ME-SEN/broader-search/jackson-instagram-pledge.jpg"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/806299391_18131608738736862_4462876183886897084_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H9hXY9DlYdQQ7kNvwH-62SC&_nc_oc=Adpmk9SnVzNRXclELyJ3fK0DiDmz1M0Fc2NQwBJU49mhWGsd1r_8xqrhnTdR7ha6K5s&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=tbbdfYQT1PJL-HjQ1-gkMQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV5agAgnqrY2RZ_zGEcfosmDgYf9gmrX9Fe7ln_v443zA&oe=6B13B659",
+      "http_status": "200",
+      "final_url": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/806299391_18131608738736862_4462876183886897084_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H9hXY9DlYdQQ7kNvwH-62SC&_nc_oc=Adpmk9SnVzNRXclELyJ3fK0DiDmz1M0Fc2NQwBJU49mhWGsd1r_8xqrhnTdR7ha6K5s&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=tbbdfYQT1PJL-HjQ1-gkMQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV5agAgnqrY2RZ_zGEcfosmDgYf9gmrX9Fe7ln_v443zA&oe=6B13B659",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-004/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "3a5921641de7b7fb0af47bd6674513ba9924ec5bfae28536d7010853fcf13d00"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/jackson-instagram-pledge.jpg",
+      "sha256": "5363c64566798e5d7df0e6b87c923adec8f8a5fcd92d9cf16eb25e54b9b087bb"
+    },
+    {
+      "path": "Data/source_archive/ME-SEN/broader-search/jackson-instagram-caption.txt",
+      "sha256": "d465c0bc3439c219abd6065411ff6f8138c225fff55ffd1db1e8c0e04ae07c66"
+    }
+  ],
+  "limitations": [
+    "Social HTML/metadata may omit carousel slides, comments, or full caption. No image OCR or video transcription performed."
+  ],
+  "response": {
+    "url": "https://www.instagram.com/troyjackson207/p/DdMfMtsFDOk/",
+    "http_status": "200",
+    "final_url": "https://www.instagram.com/troyjackson207/p/DdMfMtsFDOk/",
+    "content_type": "text/html; charset=\"utf-8\"",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/ME-SEN/ME-SEN-TJ-004/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "5a6a45a8938de6deb774724fe2d104f2d1ecab05b37a0a8ae7a2bea2b4199bc7",
+  "page_title": "Instagram Instagram Down chevron icon",
+  "status": "social page captured; post completeness TODO",
+  "metadata": {
+    "og:type": "article",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@instagram",
+    "twitter:maxage": "86400",
+    "twitter:image": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/806299391_18131608738736862_4462876183886897084_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H9hXY9DlYdQQ7kNvwH-62SC&_nc_oc=Adpmk9SnVzNRXclELyJ3fK0DiDmz1M0Fc2NQwBJU49mhWGsd1r_8xqrhnTdR7ha6K5s&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=tbbdfYQT1PJL-HjQ1-gkMQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV5agAgnqrY2RZ_zGEcfosmDgYf9gmrX9Fe7ln_v443zA&oe=6B13B659",
+    "twitter:title": "Troy Jackson (@troyjackson207) • Instagram photo",
+    "description": "1,433 likes, 150 comments - troyjackson207 on September 12, 2026: \"Folks… what this campaign is about is pretty simple.\n\nIf you work hard, you ought to be able to take your kid to the doctor.\n\nYou oughta be able to buy groceries without doing math in the damn aisle.\n\nYou oughta be able to retire with the Social Security and Medicare you paid into.\n\nAnd you oughta be able to keep more of what you earn.\n\nBillionaires shouldn't be paying less in taxes than a teacher or a logger.\n\nIt's time your hard work pays off.\n\nA union if you want one.\n\nA secure retirement.\n\nAnd a government that answers to you instead of billionaires and corporations.\n\nThat's my pledge to working Mainers.\". ",
+    "og:site_name": "Instagram",
+    "og:title": "Troy Jackson on Instagram: \"Folks… what this campaign is about is pretty simple.\n\nIf you work hard, you ought to be able to take your kid to the doctor.\n\nYou oughta be able to buy groceries without doing math in the damn aisle.\n\nYou oughta be able to retire with the Social Security and Medicare you paid into.\n\nAnd you oughta be able to keep more of what you earn.\n\nBillionaires shouldn't be paying less in taxes than a teacher or a logger.\n\nIt's time your hard work pays off.\n\nA union if you want one.\n\nA secure retirement.\n\nAnd a government that answers to you instead of billionaires and corporations.\n\nThat's my pledge to working Mainers.\"",
+    "og:image": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/806299391_18131608738736862_4462876183886897084_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H9hXY9DlYdQQ7kNvwH-62SC&_nc_oc=Adpmk9SnVzNRXclELyJ3fK0DiDmz1M0Fc2NQwBJU49mhWGsd1r_8xqrhnTdR7ha6K5s&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=tbbdfYQT1PJL-HjQ1-gkMQ&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV5agAgnqrY2RZ_zGEcfosmDgYf9gmrX9Fe7ln_v443zA&oe=6B13B659",
+    "og:url": "https://www.instagram.com/troyjackson207/p/DdMfMtsFDOk/",
+    "og:description": "1,433 likes, 150 comments - troyjackson207 on September 12, 2026: \"Folks… what this campaign is about is pretty simple.\n\nIf you work hard, you ought to be able to take your kid to the doctor.\n\nYou oughta be able to buy groceries without doing math in the damn aisle.\n\nYou oughta be able to retire with the Social Security and Medicare you paid into.\n\nAnd you oughta be able to keep more of what you earn.\n\nBillionaires shouldn't be paying less in taxes than a teacher or a logger.\n\nIt's time your hard work pays off.\n\nA union if you want one.\n\nA secure retirement.\n\nAnd a government that answers to you instead of billionaires and corporations.\n\nThat's my pledge to working Mainers.\". "
+  },
+  "transcript_path": "Data/transcripts/ME-SEN-TJ-004-page-text-2026-11-30.txt",
+  "transcript_sha256": "f85e02c660225afdaca38ab74d37188810bb9a9b5eec67e9768ac350cfe35d5c",
+  "reading_path": "Data/source_archive/ME-SEN/ME-SEN-TJ-004/offline-reading-2026-11-30.html"
+}

@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=240
+Content-Security-Policy: frame-ancestors 'self' https://cms.scrippsdigital.com
+Date: Mon, 30 Nov 2026 22:28:36 GMT
+Server: N/A
+Set-Cookie: ews-origin=https://www.wxyz.com; Domain=wxyz.com; Path=/_scripps/api/v2; Secure; HttpOnly
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+X-Powered-By: Brightspot
+Vary: Accept-Encoding
+X-Cache: Miss from cloudfront
+Via: 1.1 ecddf7c2880cdca1fc448f578fd6d1d8.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: LAX53-P3
+X-Amz-Cf-Id: mIcvRZpsYounOu1wtixd_FJ4rD4BF-pfi066QZs7XSUrNBZkc2PwgA==
+

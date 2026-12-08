@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/jimmygomezca/reel/De3Hir_K3yx/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/864073664_18635128279008419_8388969522511515131_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3zg49y6ai_AQ7kNvwHiHYP5&_nc_oc=AdovfucNvB7O4wSvFotDgISzp0jQimfcZ8yYJmksqNMY8exC2u0JOBuwuJnKPTQxgzo&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=OLyXP9JOS5Uw_HwWM-1v7g&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUPI7oh40ooiTVp7B0WJjbmYZ9Jqn3MUg5a9-lhnekjyg&oe=6B13BD54",
+  "twitter:title": "Jimmy Gomez (@jimmygomezca) • Instagram reel",
+  "description": "17 likes, 6 comments - jimmygomezca on October 23, 2026: \"As cost continue to go up because of Trump, vulnerable communities like our seniors are impacted most. That’s why I’m committed to reversing Republican cuts to Medicare and stopping attempts to gut Social Security. Our seniors spent a lifetime working and supporting their communities. They deserve to retire with dignity.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Jimmy Gomez on Instagram: \"As cost continue to go up because of Trump, vulnerable communities like our seniors are impacted most. That’s why I’m committed to reversing Republican cuts to Medicare and stopping attempts to gut Social Security. Our seniors spent a lifetime working and supporting their communities. They deserve to retire with dignity.\"",
+  "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/864073664_18635128279008419_8388969522511515131_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3zg49y6ai_AQ7kNvwHiHYP5&_nc_oc=AdovfucNvB7O4wSvFotDgISzp0jQimfcZ8yYJmksqNMY8exC2u0JOBuwuJnKPTQxgzo&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=OLyXP9JOS5Uw_HwWM-1v7g&_nc_ss=72b02&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUPI7oh40ooiTVp7B0WJjbmYZ9Jqn3MUg5a9-lhnekjyg&oe=6B13BD54",
+  "og:url": "https://www.instagram.com/jimmygomezca/reel/De3Hir_K3yx/",
+  "og:description": "17 likes, 6 comments - jimmygomezca on October 23, 2026: \"As cost continue to go up because of Trump, vulnerable communities like our seniors are impacted most. That’s why I’m committed to reversing Republican cuts to Medicare and stopping attempts to gut Social Security. Our seniors spent a lifetime working and supporting their communities. They deserve to retire with dignity.\". "
+}

@@ -1,0 +1,20 @@
+HTTP/2 200 
+server: nginx
+date: Mon, 30 Nov 2026 22:28:50 GMT
+content-type: image/png
+content-length: 232601
+last-modified: Fri, 20 Nov 2026 22:48:41 GMT
+expires: Mon, 20 Nov 2028 10:48:41 GMT
+cache-control: public, max-age=63115200
+link: <https://prospect.org/wp-content/uploads/2025/10/Mitch_Grummon_circle.png>; rel="canonical"
+x-content-type-options: nosniff
+etag: "ce7302f35c934fdd"
+x-bytes-saved: 64281
+vary: Accept
+alt-svc: clear
+x-nc: HIT sjc 5
+server-timing: a8c-cdn, dc;desc=sjc, cache;desc=HIT;dur=2.0
+access-control-allow-origin: *
+access-control-allow-methods: GET, HEAD
+timing-allow-origin: *
+

@@ -1,0 +1,57 @@
+{
+  "changed_cells": [
+    [
+      "Collection",
+      "V9"
+    ],
+    [
+      "Collection",
+      "Y9"
+    ],
+    [
+      "Decisions",
+      "A18"
+    ],
+    [
+      "Decisions",
+      "B18"
+    ],
+    [
+      "Decisions",
+      "C18"
+    ],
+    [
+      "Decisions",
+      "D18"
+    ],
+    [
+      "Decisions",
+      "E18"
+    ],
+    [
+      "Decisions",
+      "F18"
+    ],
+    [
+      "Decisions",
+      "G18"
+    ],
+    [
+      "Decisions",
+      "H18"
+    ],
+    [
+      "Decisions",
+      "I18"
+    ],
+    [
+      "TODO review",
+      "C11"
+    ],
+    [
+      "TODO review",
+      "D11"
+    ]
+  ],
+  "unrelated_values_and_styles_preserved": true
+}

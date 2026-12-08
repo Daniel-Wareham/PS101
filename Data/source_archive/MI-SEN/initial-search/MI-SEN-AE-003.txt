@@ -1,0 +1,9 @@
+{
+  "id": "MI-SEN-AE-003",
+  "source": "https://abdulforsenate.com/2026/10/mike%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Frogers-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fis-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fwatching-%F0%9F%91%81%EF%B8%8F%F0%9F%91%81%EF%B8%8Fyou/",
+  "date": "2026-10-06",
+  "observed": "",
+  "notes": "Campaign announcement supplies billboard design and links mikeiswatching.com; digital release across social channels and billboard placement announced. This record is announcement, not a captured physical billboard. TODO: creative capture, placement verification, label and coding.",
+  "capture": "Research notes only; not a full source archive",
+  "retrieved": "2026-11-03"
+}

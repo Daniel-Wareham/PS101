@@ -1,0 +1,58 @@
+{
+  "item_id": "CA34-AGT-002",
+  "source_url": "https://www.angela4congress.com/media",
+  "archive_path": "Data/source_archive/CA34/CA34-AGT-002",
+  "html_path": "Data/source_archive/CA34/CA34-AGT-002/capture-2026-11-12.html",
+  "transcript_path": "Data/transcripts/CA34-AGT-002-2026-11-12.txt",
+  "capture_date": "2026-11-12",
+  "html_sha256": "5e764f352752602c21ee5edca58e25a82db0d873d1cb63b52f217b332a9ad380",
+  "transcript_sha256": "0aabc6564c66670cbed8794c78d789ede019cd1e53b727c23dde81bdf152a079",
+  "text_chars": 1658,
+  "images": [
+    {
+      "url": "https://run.imgix.net/06be24b2-0f79-4e8b-946c-e788fb89576f/84c92d23-7aec-4145-8b78-aa889f872286/84c92d23-7aec-4145-8b78-aa889f872286.png?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=35&rect=126%2C50%2C3916%2C2671&auto=compress%2Cformat&fit=fillmax&w=2048&q=75&s=2aa547312072796348d40bab11d9d862",
+      "path": "Data/source_archive/CA34/CA34-AGT-002/images/image-1.png",
+      "alt": "undefined logo",
+      "saved": true,
+      "sha256": "564dd11dfec06ab9c3cf38d8c934d3e1b272617778a2b18cd6b5eb9f55015e94"
+    }
+  ],
+  "links": [
+    {
+      "label": "a corporate AI super PAC funded by some of Donald Trump\u2019s biggest donors.",
+      "url": "https://newrepublic.com/post/215341/anthropic-ai-regulate-money-extinction"
+    },
+    {
+      "label": "more than $2.5 million spent by pro-Israel PACs",
+      "url": "https://www.trackaipac.com/states/california?rq=Jimmy"
+    },
+    {
+      "label": "over $374,000 directly he has directly taken from AIPAC",
+      "url": "https://www.trackaipac.com/states/california?rq=Jimmy"
+    },
+    {
+      "label": "real estate developers",
+      "url": "https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00629659&contributor_name=C00004812&contributor_name=C00030718&contributor_name=C00033779&contributor_name=C00130773&contributor_name=C00303339&contributor_name=C00358663&contributor_name=C00364455&contributor_name=C00426874&contributor_name=rock+holdings&two_year_transaction_period=2018&two_year_transaction_period=2020&two_year_transaction_period=2022&two_year_transaction_period=2024&two_year_transaction_period=2026"
+    },
+    {
+      "label": "big Pharma",
+      "url": "https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00629659&contributor_name=C00010983&contributor_name=C00016683&contributor_name=C00082792&contributor_name=C00097485&two_year_transaction_period=2026&two_year_transaction_period=2024&two_year_transaction_period=2022&two_year_transaction_period=2020&two_year_transaction_period=2018"
+    },
+    {
+      "label": "House Ethics Committee investigation over sexual misconduct allegations",
+      "url": "https://www.politico.com/news/2026/08/19/jimmy-gomez-house-ethics-sexual-misconduct-staffer-01041651"
+    },
+    {
+      "label": "Jimmy Gomez\u2019s accuser told the House Ethics Committee he sexually assaulted her.",
+      "url": "https://www.cnn.com/2026/08/19/us/video/rep-jimmy-gomez-accuser-told-house-ethics-committee-he-sexually-assaulted-her-attorneys-say-the-lead-jake-tapper"
+    },
+    {
+      "label": "Angela Gonzales-Torres stills",
+      "url": "https://drive.google.com/drive/folders/1SjOVfMqQKFt4tL6qmIopm4GBqsyJmUGA?usp=drive_link"
+    },
+    {
+      "label": "Angela Gonzales-Torres B-Roll",
+      "url": "https://drive.google.com/drive/folders/1eCKoSX7urNZMSNXJGBimk8uaGa4jZdYN?usp=drive_link"
+    }
+  ]
+}

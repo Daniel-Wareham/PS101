@@ -1,0 +1,23 @@
+SOURCE: https://x.com/andrewperezdc/status/2106152582573854793/photo/1
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+·5,093
+Views
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:site_name": "X (formerly Twitter)",
+  "og:locale": "en_US",
+  "og:image": "https://abs.twimg.com/x-web/assets/og/default-og.a2e144f0cf66.jpg",
+  "og:image:secure_url": "https://abs.twimg.com/x-web/assets/og/default-og.a2e144f0cf66.jpg",
+  "og:url": "https://x.com/andrewperezdc/status/2106152582573854793",
+  "og:type": "article",
+  "og:title": "X on X",
+  "twitter:title": "X on X",
+  "og:description": "X on X",
+  "description": "X on X",
+  "twitter:description": "X on X",
+  "twitter:card": "summary",
+  "twitter:site": "@x"
+}

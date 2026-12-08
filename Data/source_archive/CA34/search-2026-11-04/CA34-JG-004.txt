@@ -1,0 +1,8 @@
+{
+  "url": "https://www.theoccidentalnews.com/community/2026/10/28/jimmy-gomez-seeks-sixth-term-as-ca-34-representative/2919029",
+  "displayed_date": "2026-10-28",
+  "summary_or_excerpt": "Reporter quotes Gomez email statement on rights, ICE, costs and experience.",
+  "notes": "Candidate statement within news article, not campaign-authored article. Original email unavailable. Separate journalist, student and opponent comments from candidate words. Final eligibility, response units and complete label status TODO.",
+  "retrieved": "2026-11-04",
+  "capture": "Research notes and limited excerpts; not a full source archive"
+}

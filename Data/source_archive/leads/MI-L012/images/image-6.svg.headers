@@ -1,0 +1,19 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:43 GMT
+content-type: image/svg+xml
+content-length: 6133
+server: cloudflare
+accept-ranges: bytes
+etag: "1dd8127621179f5"
+last-modified: Tue, 01 Dec 2026 00:03:24 GMT
+x-soup: no
+strict-transport-security: max-age=2592000
+x-powered-by: ASP.NET
+expires: Mon, 30 Nov 2026 22:29:13 GMT
+cache-control: public, max-age=30
+x-cfdevicetype: desktop
+cf-cache-status: HIT
+vary: accept-encoding
+set-cookie: __cf_bm=0wJWaBYrOX0DP_luk.SIqjjJp_oWyHC23SVmJ6MYTJE-1796077723.7146072-1.0.1.1-I2C5Br.JqGYQqRc0dWrXhWy98.OPVQBpVA1loGh.6RfLQfWgzEU_TXxUAjh.jp..LbSZh4X0JrQkpEyqNKLoIiyHv4muzFeQ2DecnN2k9JobHVOZEtB2P3UoNVpAZbB.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=townhall.com; Expires=Mon, 30 Nov 2026 22:58:43 GMT
+cf-ray: a62d496d38e23b32-LAX
+

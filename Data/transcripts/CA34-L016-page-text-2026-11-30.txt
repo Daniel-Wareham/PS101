@@ -1,0 +1,21 @@
+SOURCE: https://www.instagram.com/jimmygomezca/p/DfN7Y5mv7tD/
+CAPTURE DATE: 2026-11-30
+SCOPE: Machine-extracted article/main page text. Image text and audio not transcribed; completeness requires review. Social metadata is explicitly separated.
+
+
+
+PAGE METADATA (not additional spoken text):
+{
+  "og:type": "article",
+  "twitter:card": "summary_large_image",
+  "twitter:site": "@instagram",
+  "twitter:maxage": "86400",
+  "twitter:image": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/885224099_18638506975008419_8800909800756934031_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NacQ6iKjIiQQ7kNvwEKTkaM&_nc_oc=AdqEjMLAdcQ9-cJy6yGaw3W-FeyLZZJV84J79aGGwvaU7cxRpBdfRTut3WkNLpT3TQM&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=FIXeHi4MpcQZaK6L8ZY9Eg&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVwm8HvITdVqu_P0cGIjUkEu0qVU_bynS9Yvr7tLZK7Hg&oe=6B13CF67",
+  "twitter:title": "Jimmy Gomez (@jimmygomezca) • Instagram photo",
+  "description": "41 likes, 3 comments - jimmygomezca on November 1, 2026: \"Since coming to Congress, I’ve secured more than $64 million in federal funding for community projects across California’s 34th District, including more than $17 million in 2026 alone.\n\nThese investments start with listening to our neighbors and working alongside community leaders and local organizations to turn their priorities into funded projects. Delivering takes experience, strong partnerships, and follow-through, and I’m proud to bring these federal dollars home to Los Angeles every year.\". ",
+  "og:site_name": "Instagram",
+  "og:title": "Jimmy Gomez on Instagram: \"Since coming to Congress, I’ve secured more than $64 million in federal funding for community projects across California’s 34th District, including more than $17 million in 2026 alone.\n\nThese investments start with listening to our neighbors and working alongside community leaders and local organizations to turn their priorities into funded projects. Delivering takes experience, strong partnerships, and follow-through, and I’m proud to bring these federal dollars home to Los Angeles every year.\"",
+  "og:image": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/885224099_18638506975008419_8800909800756934031_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NacQ6iKjIiQQ7kNvwEKTkaM&_nc_oc=AdqEjMLAdcQ9-cJy6yGaw3W-FeyLZZJV84J79aGGwvaU7cxRpBdfRTut3WkNLpT3TQM&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=FIXeHi4MpcQZaK6L8ZY9Eg&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVwm8HvITdVqu_P0cGIjUkEu0qVU_bynS9Yvr7tLZK7Hg&oe=6B13CF67",
+  "og:url": "https://www.instagram.com/jimmygomezca/p/DfN7Y5mv7tD/",
+  "og:description": "41 likes, 3 comments - jimmygomezca on November 1, 2026: \"Since coming to Congress, I’ve secured more than $64 million in federal funding for community projects across California’s 34th District, including more than $17 million in 2026 alone.\n\nThese investments start with listening to our neighbors and working alongside community leaders and local organizations to turn their priorities into funded projects. Delivering takes experience, strong partnerships, and follow-through, and I’m proud to bring these federal dollars home to Los Angeles every year.\". "
+}

@@ -1,0 +1,31 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 22:28:49 GMT
+content-type: image/svg+xml
+last-modified: Wed, 06 Jul 2022 05:39:14 GMT
+x-xss-protection: 1
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+x-fw-hash: ddh44myk7z
+x-fw-version: 5.0.0
+referrer-policy: no-referrer-when-downgrade
+etag: W/"62c52002-6876"
+x-fw-server: Flywheel/5.1.0
+x-content-type-options: nosniff
+cache-control: public, max-age=31536000
+server: cloudflare
+x-cacheable: YES
+fastly-restarts: 1
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=G6qp3Qi1u3evLNoaez3%2FXN6P7BIue%2Fk%2F%2B2IsYtZ8WgGUO%2Bnja2Etz%2FnxMzxYHoXrL%2FH%2B2ZYm9q%2F9sot1yut7CqE6o2sMmsa0hM7AGger%2BmuFeLoM9eUCQsZinhKLaWfYhR6fW9a8vUNB"}]}
+x-served-by: cache-bur-kbur8200057-BUR, cache-bur-kbur8200063-BUR
+x-cache: MISS, MISS
+x-cache-hits: 0, 0
+x-timer: S1791497295.148272,VS0,VE179
+vary: Accept-Encoding, Authorization
+x-fw-serve: TRUE
+x-fw-static: YES
+access-control-allow-origin: *
+x-fw-type: VISIT
+age: 4580434
+cf-cache-status: HIT
+cf-ray: a62d4990b8542868-LAX
+alt-svc: h3=":443"; ma=86400
+

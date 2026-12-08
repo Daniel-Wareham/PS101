@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: image/gif
+content-length: 42
+date: Mon, 30 Nov 2026 22:28:48 GMT
+server: msys-et
+x-robots-tag: noindex
+cache-control: no-cache, max-age=0
+x-cache: Miss from cloudfront
+via: 1.1 dea310182adc0039c16f39c12748a7f4.cloudfront.net (CloudFront)
+x-amz-cf-pop: LAX50-P2
+x-amz-cf-id: 3EkezUOZ5eui5BkZauoFEpBd2thP5Y6WPsqp8stFo0cB4JH-GqaQUA==
+

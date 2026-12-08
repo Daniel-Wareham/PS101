@@ -1,0 +1,28 @@
+{
+  "item_id": "ME-SEN-SC-003",
+  "source_url": "https://susancollins.com/press-release/press-release-maine-professional-fire-fighters-and-international-association-of-fire-fighters-endorse-u-s-senator-susan-collins/",
+  "archive_path": "Data/source_archive/ME-SEN/ME-SEN-SC-003",
+  "html_path": "Data/source_archive/ME-SEN/ME-SEN-SC-003/original.html",
+  "transcript_path": "Data/transcripts/ME-SEN-SC-003.txt",
+  "capture_date": "2026-11-03",
+  "html_sha256": "3d29148b8016e614f2932eb1afaa9cd7b6238c4634b944b996c75e4a14c2701c",
+  "transcript_sha256": "9fe74493457015b39bb5959b06ffeccbb4aa5ff9583777e962efe3c921cea1ac",
+  "text_chars": 4459,
+  "images": [
+    {
+      "url": "https://susancollins.com/wp-content/uploads/2025/08/SusanCollins_Horizinal-White_Logo-1024x180.png",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-003/images/image-1.png",
+      "alt": "Collins for Senator",
+      "saved": true,
+      "sha256": "b24bf50880d31cde0d973e7d08b09125ad452df2b032bc1ee2fba0dc9b1c2d85"
+    },
+    {
+      "url": "https://susancollins.com/wp-content/uploads/2026/01/Collins_MooseEmailGIF-Headturn_720x720_v1.gif",
+      "path": "Data/source_archive/ME-SEN/ME-SEN-SC-003/images/image-2.gif",
+      "alt": "TV Starter 3.0",
+      "saved": true,
+      "sha256": "662b7e65c950f125ab3d40f8fe139930ae8aa074bd45f62c8e5573ded964f966"
+    }
+  ],
+  "links": []
+}

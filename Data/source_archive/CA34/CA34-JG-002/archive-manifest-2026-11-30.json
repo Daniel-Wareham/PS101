@@ -1,0 +1,64 @@
+{
+  "id": "CA34-JG-002",
+  "race": "CA34",
+  "sheet": "Collection",
+  "url": "https://www.instagram.com/jimmygomezca/p/DfSN0UMKDIF/",
+  "legacy": [
+    "Data/source_archive/CA34/search-2026-11-04/CA34-JG-002.txt"
+  ],
+  "capture_date": "2026-11-30",
+  "images": [
+    {
+      "url": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/884550699_18639002254008419_4054472394867561386_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4mq-NewGkXkQ7kNvwHvA1mH&_nc_oc=Ado4paUyZON7VjJ6PR13-wbpCVLmA-BsPAMphUhgAh_Oc9DdFocjEJxfaRJBtCqbApk&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=3477doPV3tShCjZI9YlMIw&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU1bJK675v776oaK1nV1d4hAZMoLJkUOEhEfndmi-83Ww&oe=6B13D9D5",
+      "http_status": "200",
+      "final_url": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/884550699_18639002254008419_4054472394867561386_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4mq-NewGkXkQ7kNvwHvA1mH&_nc_oc=Ado4paUyZON7VjJ6PR13-wbpCVLmA-BsPAMphUhgAh_Oc9DdFocjEJxfaRJBtCqbApk&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=3477doPV3tShCjZI9YlMIw&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU1bJK675v776oaK1nV1d4hAZMoLJkUOEhEfndmi-83Ww&oe=6B13D9D5",
+      "content_type": "image/jpeg",
+      "curl_code": 0,
+      "error": "",
+      "path": "Data/source_archive/CA34/CA34-JG-002/images/image-1.jpg",
+      "reused_capture": true,
+      "saved": true,
+      "sha256": "5ab5463e39a88b6f55e95ce9c48927f96319b9f64a9169287c9f7d79fac5d7ab"
+    }
+  ],
+  "media_links": [],
+  "legacy_files": [
+    {
+      "path": "Data/source_archive/CA34/search-2026-11-04/CA34-JG-002.txt",
+      "sha256": "d54eb61569fedff682399cb8add4cda33c52d36e21648e7a0573073f1a922410"
+    }
+  ],
+  "limitations": [
+    "Social HTML/metadata may omit carousel slides, comments, or full caption. No image OCR or video transcription performed."
+  ],
+  "response": {
+    "url": "https://www.instagram.com/jimmygomezca/p/DfSN0UMKDIF/",
+    "http_status": "200",
+    "final_url": "https://www.instagram.com/jimmygomezca/p/DfSN0UMKDIF/",
+    "content_type": "text/html; charset=\"utf-8\"",
+    "curl_code": 0,
+    "error": "",
+    "path": "Data/source_archive/CA34/CA34-JG-002/capture-2026-11-30.html",
+    "reused_capture": true
+  },
+  "html_sha256": "b2392f35508e9e792f9d53cac7b9399cedda8660209e16f246ac7ab2f0e80bf6",
+  "page_title": "Instagram Instagram Down chevron icon",
+  "status": "social page captured; post completeness TODO",
+  "metadata": {
+    "og:type": "article",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@instagram",
+    "twitter:maxage": "86400",
+    "twitter:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/884550699_18639002254008419_4054472394867561386_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4mq-NewGkXkQ7kNvwHvA1mH&_nc_oc=Ado4paUyZON7VjJ6PR13-wbpCVLmA-BsPAMphUhgAh_Oc9DdFocjEJxfaRJBtCqbApk&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=3477doPV3tShCjZI9YlMIw&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU1bJK675v776oaK1nV1d4hAZMoLJkUOEhEfndmi-83Ww&oe=6B13D9D5",
+    "twitter:title": "Jimmy Gomez (@jimmygomezca) • Instagram photo",
+    "description": "86 likes, 19 comments - jimmygomezca on November 3, 2026: \"I’m the only candidate endorsed by the California Democratic Party, Planned Parenthood, Women’s March Action, California Federation of Labor, Sierra Club, End Citizens United, Nurses, Teachers and Firefighters. \n\nTime to vote and make your voice heard. It is an honor to serve the people of California's 34th Congressional District. I'll never stop fighting for you and the city and county we call home.\". ",
+    "og:site_name": "Instagram",
+    "og:title": "Jimmy Gomez on Instagram: \"I’m the only candidate endorsed by the California Democratic Party, Planned Parenthood, Women’s March Action, California Federation of Labor, Sierra Club, End Citizens United, Nurses, Teachers and Firefighters. \n\nTime to vote and make your voice heard. It is an honor to serve the people of California's 34th Congressional District. I'll never stop fighting for you and the city and county we call home.\"",
+    "og:image": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/884550699_18639002254008419_4054472394867561386_n.jpg?stp=c217.0.653.652a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4mq-NewGkXkQ7kNvwHvA1mH&_nc_oc=Ado4paUyZON7VjJ6PR13-wbpCVLmA-BsPAMphUhgAh_Oc9DdFocjEJxfaRJBtCqbApk&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=3477doPV3tShCjZI9YlMIw&_nc_ss=72b02&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU1bJK675v776oaK1nV1d4hAZMoLJkUOEhEfndmi-83Ww&oe=6B13D9D5",
+    "og:url": "https://www.instagram.com/jimmygomezca/p/DfSN0UMKDIF/",
+    "og:description": "86 likes, 19 comments - jimmygomezca on November 3, 2026: \"I’m the only candidate endorsed by the California Democratic Party, Planned Parenthood, Women’s March Action, California Federation of Labor, Sierra Club, End Citizens United, Nurses, Teachers and Firefighters. \n\nTime to vote and make your voice heard. It is an honor to serve the people of California's 34th Congressional District. I'll never stop fighting for you and the city and county we call home.\". "
+  },
+  "transcript_path": "Data/transcripts/CA34-JG-002-page-text-2026-11-30.txt",
+  "transcript_sha256": "3b7ca802e9ae0b13d76f7f237ed4c712f926e9ea38ab6f294eee72901ad86e16",
+  "reading_path": "Data/source_archive/CA34/CA34-JG-002/offline-reading-2026-11-30.html"
+}
